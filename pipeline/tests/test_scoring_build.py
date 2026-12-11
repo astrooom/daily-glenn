@@ -35,9 +35,10 @@ def test_clustering_and_window_selection(cfg):
     T = edition_time(date(2026, 12, 11), cfg)
     start, end = window_bounds(T, cfg)
     inwin, early, late = start + timedelta(hours=2), start - timedelta(hours=3), end + timedelta(hours=3)
-    arts = [art(0, "national", "svt", inwin, "A"), art(1, "national", "dn", late, "A follow-up"),
-            art(2, "national", "svd", early, "B"), art(3, "local", "gp", inwin, "C"),
-            art(4, "local", "gt", inwin, "A local")]
+    A, A2, AL = "Spårvagnshallen Majorna", "Spårvagnshallen Majorna uppdatering", "Spårvagnshallen Majorna lokalt"
+    arts = [art(0, "national", "svt", inwin, A), art(1, "national", "dn", late, A2),
+            art(2, "national", "svd", early, "Budget"), art(3, "local", "gp", inwin, "Cykelbana"),
+            art(4, "local", "gt", inwin, AL)]
     e = np.eye(4, dtype=np.float32)
     vecs = np.stack([e[0], e[0], e[1], e[2], e[0] * 0.999 + e[3] * 0.01])
     vecs /= np.linalg.norm(vecs, axis=1, keepdims=True)
@@ -45,9 +46,9 @@ def test_clustering_and_window_selection(cfg):
     cands = preselect(clusters, cfg, start, end)
     titles = sorted(tuple(sorted(a["title"] for a in c["articles"])) for c in cands)
     # A + follow-up (and local A joined) is a candidate; B started before the window; C is local.
-    assert ("A", "A follow-up", "A local") in titles
-    assert not any("B" in t for t in titles)
-    assert any(t == ("C",) for t in titles) and any(t == ("A local",) for t in titles)  # local A recorded in both
+    assert tuple(sorted((A, A2, AL))) in titles
+    assert not any("Budget" in t for t in titles)
+    assert (("Cykelbana",) in titles) and ((AL,) in titles)  # local A recorded in both
 
 
 def test_story_assembly_and_schema(cfg):
@@ -65,3 +66,13 @@ def test_story_assembly_and_schema(cfg):
            "window": {"from": "a", "to": "b", "delay_hours": 24}, "pipeline_version": "0.1.0",
            "llm": {"backend": "fake", "model": "fake"}, "stories": [s]}
     validate_edition(doc)
+
+
+def test_no_shared_word_penalty_splits_unrelated_teasers():
+    from clustering import agglomerate, keywords
+    assert keywords("Spårvagnshallen i Majorna") & keywords("spårvagnshallens framtid")
+    v = np.array([[1.0, 0.0], [0.94, 0.341]], dtype=np.float32)  # cosine distance ≈ 0.06
+    v /= np.linalg.norm(v, axis=1, keepdims=True)
+    texts = ["Putin frös under tal", "Kyliga stämningen efter budgetbråket"]
+    assert len(agglomerate(v, 0.12, "complete", texts, 0.0)) == 1   # embeddings alone merge them
+    assert len(agglomerate(v, 0.12, "complete", texts, 0.08)) == 2  # no shared word → split

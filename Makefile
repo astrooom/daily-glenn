@@ -45,8 +45,8 @@ check-llm:       ## Prove the LLM works from inside the running scheduler contai
 agy-login:       ## Re-copy the agy login after `agy` sign-in on the host (see README)
 	./deploy/agy-login.sh
 
-inspect:         ## Print clusters for tuning: make inspect DATE=2026-12-11
-	$(RUN) python tools/inspect_clusters.py $(if $(DATE),--date $(DATE))
+inspect:         ## Print clusters for tuning: make inspect DATE=2026-12-11 ARGS="--threshold 0.12"
+	$(RUN) python tools/inspect_clusters.py $(if $(DATE),--date $(DATE)) $(ARGS)
 
 psql:            ## Open a psql shell on the database
 	$(COMPOSE) exec db psql -U glenn dailyglenn

@@ -89,3 +89,9 @@ def test_cli_error_classification():
     assert isinstance(classify("agy", "Error: not logged in, please sign in"), LoginError)
     assert isinstance(classify("agy", "429 RESOURCE_EXHAUSTED"), QuotaError)
     assert isinstance(classify("agy", "flag provided but not defined: -print"), CLIMissingError)
+
+
+def test_extra_data_after_json_is_ignored():
+    raw = json.dumps({"stories": [FakeSummarizer.story("a")]}) + "\n" + json.dumps({"note": "x"})
+    ok, _, _ = parse_results(raw, ["a"])
+    assert "a" in ok

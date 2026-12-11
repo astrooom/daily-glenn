@@ -184,6 +184,7 @@ def write_atomic(path: Path, data: dict) -> None:
     with os.fdopen(fd, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
+    os.chmod(tmp, 0o644)
     os.replace(tmp, path)
 
 
@@ -209,7 +210,9 @@ def build(day: date, cfg: Config, summarizer=None, out_dir: Path | None = None) 
         raise RuntimeError("no articles in the window; is ingest running? (docker compose logs scheduler)")
 
     vectors = embed_articles(articles, cfg["clustering"]["model"])
-    clusters = build_clusters(articles, vectors, cfg["clustering"]["distance_threshold"], cfg["clustering"]["local_join_national_threshold"])
+    clusters = build_clusters(articles, vectors, cfg["clustering"]["distance_threshold"], cfg["clustering"]["local_join_national_threshold"],
+                              cfg["clustering"].get("linkage", "complete"),
+                              cfg["clustering"].get("no_overlap_penalty", 0.08))
     cands = preselect(clusters, cfg, start, end)
     log.info("clusters=%d candidates=%d (national=%d local=%d)", len(clusters), len(cands),
              sum(c["scope"] == "national" for c in cands), sum(c["scope"] == "local" for c in cands))

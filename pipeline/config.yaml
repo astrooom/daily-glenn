@@ -26,7 +26,9 @@ scoring:
 
 clustering:
   model: intfloat/multilingual-e5-base   # DECISIONS D-000
-  distance_threshold: 0.10               # cosine distance, average linkage; tuned 2026-12-11 (DECISIONS D-004)
+  linkage: complete                      # complete linkage: no chaining (DECISIONS D-004)
+  distance_threshold: 0.12               # cosine distance (+ penalty below); tuned 2026-12-11
+  no_overlap_penalty: 0.08               # added when two articles share no content word
   local_join_national_threshold: 0.07    # a local article joins a national cluster if this close
 
 llm:
@@ -50,6 +52,8 @@ ingest:
     - {name: opinion-category, category: "^(ledare|debatt|krönika|kolumn|åsikt|opinion|kultur ?debatt)$"}
     - {name: quiz, link: "quiz", title: "\\bquiz\\b"}
     - {name: horoscope, link: "horoskop", title: "horoskop"}
+    - {name: reader-letters, title: "^insändare\\b", link: "/insandare"}
+    - {name: live-chat, title: "^chatt\\b"}
     - {name: live-ticker, link: "/live/|/direkt/|-live-|livesandning|direktsandning", title: "^(live|just nu|direkt)\\b|\\bLIVE\\b"}
   # TV4: skip video-only entries (no description, or video link/title patterns)
   video_only:

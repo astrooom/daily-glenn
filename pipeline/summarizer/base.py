@@ -72,6 +72,12 @@ def extract_json(text: str):
         return json.loads(t)
     except json.JSONDecodeError:
         pass
+    # First complete JSON value, ignoring anything after it ("Extra data").
+    for start in sorted(i for i in (t.find("["), t.find("{")) if i >= 0):
+        try:
+            return json.JSONDecoder().raw_decode(t[start:])[0]
+        except json.JSONDecodeError:
+            continue
     # Find the outermost array/object in surrounding prose.
     starts = [i for i in (t.find("["), t.find("{")) if i >= 0]
     if not starts:

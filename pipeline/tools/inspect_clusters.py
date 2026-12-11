@@ -23,6 +23,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
     ap.add_argument("--threshold", type=float)
+    ap.add_argument("--linkage")
+    ap.add_argument("--penalty", type=float)
     ap.add_argument("--all", action="store_true", help="also print single-article clusters")
     args = ap.parse_args()
     setup_logging()
@@ -33,10 +35,13 @@ def main() -> int:
     start, end = window_bounds(T, cfg)
     arts = load_articles(cfg, T)
     vecs = embed_articles(arts, cfg["clustering"]["model"])
-    clusters = build_clusters(arts, vecs, thr, cfg["clustering"]["local_join_national_threshold"])
+    clusters = build_clusters(arts, vecs, thr, cfg["clustering"]["local_join_national_threshold"],
+                              args.linkage or cfg["clustering"].get("linkage", "complete"),
+                              args.penalty if args.penalty is not None else cfg["clustering"].get("no_overlap_penalty", 0.08))
     cands = preselect(clusters, cfg, start, end)
     sizes = Counter(len(c["articles"]) for c in cands)
     print(f"\nedition {day}  threshold {thr}  articles {len(arts)}  clusters {len(clusters)}  candidates {len(cands)}")
+    print("max cluster size:", max(len(c["articles"]) for c in cands))
     print("candidate sizes:", dict(sorted(sizes.items())))
     print("outlets per candidate:", dict(sorted(Counter(distinct_outlets(c) for c in cands).items())))
     for c in sorted(cands, key=lambda c: (-distinct_outlets(c), -len(c["articles"]))):

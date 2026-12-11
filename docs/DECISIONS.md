@@ -45,8 +45,10 @@ Proven 2026-12-11: `check_llm.py` in a container returned valid JSON for a two-c
 ## D-003 Model: `gemini-4-neon-low`
 Timed on the same 2-cluster check: neon-low 14 s OK, carbon-low 11 s OK, hydrogen-low failed (no usable output; the fallback path handled it). Neon-low is the default; change `llm.model` or set `DG_LLM_MODEL`.
 
-## D-004 Clustering threshold 0.10 (not 0.18)
-e5 vectors of unrelated Swedish headlines are already ~0.8 cosine-similar. On 365 real articles (edition 2026-12-12): 0.18 merged unrelated crime stories; 0.12 merged a kidnapping with a restaurant brawl; **0.10** kept clean multi-outlet clusters (phone-fraud raid ×4 outlets, Eisenkot ×3, GTA VI ×3). Local→national join: 0.07. Re-tune with `make inspect DATE=…`.
+## D-004 Clustering: complete linkage, 0.12, keyword penalty
+e5 vectors of unrelated Swedish headlines are already ~0.8 cosine-similar. On real articles: 0.18 merged unrelated crime stories, and average linkage at 0.10 chained a 14-article cluster of TV4 teasers. Settled on **complete linkage, threshold 0.12, plus a 0.08 distance penalty when two articles share no keyword** (5-letter stems, generic news words stop-listed). Result on 2026-12-11: 82 stories, max 2 outlets per cluster, no unrelated merges seen. Local→national join: 0.07 *and* a shared keyword. Re-tune with `make inspect DATE=… ARGS="--threshold … --penalty …"`.
+
+Also excluded at ingest: reader letters (`^insändare`) and live chats (`^chatt`).
 
 ## D-005 Outlets that share a newsroom count once
 `brand` in `config.yaml` groups svt + svtvast, dn + dngbg, ex + gt, so "distinct outlets" (coverage) isn't inflated when one newsroom's national and local feeds carry the same item.

@@ -24,7 +24,8 @@ def test_malformed_xml_still_parses(cfg, fixture_bytes):
 
 def test_real_feed_parses_with_times(cfg, fixture_bytes):
     res = parse_feed(cfg, cfg.feed("svt"), fixture_bytes("svt.xml"))
-    assert len(res.rows) == 6
+    assert len(res.rows) == 5
+    assert res.excluded["live-chat"] == 1  # the real fixture holds one "Chatt:" item
     assert all(r["published_at"].tzinfo is not None for r in res.rows)
 
 
@@ -56,7 +57,7 @@ def test_duplicate_links_are_ignored(sqlite_db, cfg, fixture_bytes):
     dup = dict(rows[0], link=rows[0]["link"] + "/?utm_source=x")
     dup["link"] = normalise_link(dup["link"])
     with session_scope() as s:
-        assert insert_articles_ignore_duplicates(s, rows + [dup]) == 6
+        assert insert_articles_ignore_duplicates(s, rows + [dup]) == 5
     with session_scope() as s:
         assert insert_articles_ignore_duplicates(s, rows) == 0
-        assert s.execute(select(func.count()).select_from(Article)).scalar() == 6
+        assert s.execute(select(func.count()).select_from(Article)).scalar() == 5

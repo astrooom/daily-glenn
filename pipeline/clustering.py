@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import logging
+import re
 from datetime import datetime
 from typing import Callable, Sequence
 
@@ -34,8 +35,42 @@ def article_text(a: dict) -> str:
     return f"{a['title']}. {a['description']}".strip()
 
 
-def agglomerate(vectors: np.ndarray, threshold: float) -> list[list[int]]:
-    """Average-linkage agglomerative clustering on cosine distance. Returns index groups."""
+STOP = set("""
+alla allt andra annat bara blir blev denna detta efter eller enligt finns fler flera från genom hade hans
+hennes inte innan kommer kunde mellan mest mycket måste nu något några också samma sedan sina sitt skulle
+som till under utan vara varit vill visar våra vår åter över eftersom därför där här när just efter
+nytt nya ny första sista igen säger sagt enligt dagen dagens året under efter mot
+rasar lovar varnar kräver kritik ministern minister polisen regeringen sverige svensk svenska svenskarna
+procent kronor miljoner människor personer kvinna kvinnor man män barn många
+""".split())
+WORD_RE = re.compile(r"[a-zåäöéü0-9]{4,}", re.I)
+
+
+def keywords(text: str) -> set[str]:
+    """Content words, reduced to a 5-letter stem so Swedish inflections still match."""
+    return {w.lower()[:5] for w in WORD_RE.findall(text) if w.lower() not in STOP}
+
+
+def distance_matrix(vectors: np.ndarray, texts: Sequence[str] | None, no_overlap_penalty: float) -> np.ndarray:
+    """Cosine distance, plus a penalty for pairs that share no content word. Short tabloid teasers
+    embed close together whatever they are about; real same-story pairs share names, places or nouns."""
+    d = np.clip(1.0 - vectors @ vectors.T, 0.0, 2.0)
+    if texts is not None and no_overlap_penalty > 0:
+        kws = [keywords(t) for t in texts]
+        n = len(kws)
+        for i in range(n):
+            for j in range(i + 1, n):
+                if not (kws[i] & kws[j]):
+                    d[i, j] += no_overlap_penalty
+                    d[j, i] += no_overlap_penalty
+    np.fill_diagonal(d, 0.0)
+    return d
+
+
+def agglomerate(vectors: np.ndarray, threshold: float, linkage: str = "complete",
+                texts: Sequence[str] | None = None, no_overlap_penalty: float = 0.0) -> list[list[int]]:
+    """Agglomerative clustering on (penalised) cosine distance. Complete linkage (default) bounds the
+    distance between any two members, which prevents chaining loosely related headlines into one story."""
     n = len(vectors)
     if n == 0:
         return []
@@ -44,8 +79,8 @@ def agglomerate(vectors: np.ndarray, threshold: float) -> list[list[int]]:
     from sklearn.cluster import AgglomerativeClustering
 
     labels = AgglomerativeClustering(
-        n_clusters=None, metric="cosine", linkage="average", distance_threshold=threshold
-    ).fit_predict(vectors)
+        n_clusters=None, metric="precomputed", linkage=linkage, distance_threshold=threshold
+    ).fit_predict(distance_matrix(vectors, texts, no_overlap_penalty))
     groups: dict[int, list[int]] = {}
     for i, lab in enumerate(labels):
         groups.setdefault(int(lab), []).append(i)
@@ -56,14 +91,16 @@ def cluster_id_for(links: Sequence[str]) -> str:
     return hashlib.sha1("\n".join(sorted(links)).encode()).hexdigest()[:12]
 
 
-def build_clusters(articles: list[dict], vectors: np.ndarray, threshold: float, join_threshold: float) -> list[dict]:
+def build_clusters(articles: list[dict], vectors: np.ndarray, threshold: float, join_threshold: float,
+                   linkage: str = "complete", no_overlap_penalty: float = 0.08) -> list[dict]:
     """Cluster national and local separately; a local article very close to a national cluster
     is also added to it (recorded in both). Each cluster: {cluster_id, scope, articles, earliest}."""
     idx_by_scope = {s: [i for i, a in enumerate(articles) if a["scope"] == s] for s in ("national", "local")}
     clusters: list[dict] = []
     national_groups: list[list[int]] = []
     for scope, idxs in idx_by_scope.items():
-        groups = agglomerate(vectors[idxs], threshold) if idxs else []
+        texts = [article_text(articles[i]) for i in idxs]
+        groups = agglomerate(vectors[idxs], threshold, linkage, texts, no_overlap_penalty) if idxs else []
         groups = [[idxs[j] for j in g] for g in groups]
         if scope == "national":
             national_groups = groups
@@ -77,7 +114,9 @@ def build_clusters(articles: list[dict], vectors: np.ndarray, threshold: float, 
         for li in idx_by_scope["local"]:
             sims = centroids @ vectors[li]
             best = int(np.argmax(sims))
-            if 1.0 - float(sims[best]) < join_threshold:
+            shared = keywords(article_text(articles[li])) & set().union(
+                *(keywords(article_text(articles[i])) for i in national_groups[best]))
+            if 1.0 - float(sims[best]) < join_threshold and shared:
                 for c in clusters:
                     if c["scope"] == "national" and c["_idx"] == national_groups[best]:
                         c["_idx"] = c["_idx"] + [li]

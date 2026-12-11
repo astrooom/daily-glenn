@@ -14,7 +14,10 @@ BOT = ["-c", "user.name=Daily Glenn bot", "-c", "user.email=daily-glenn-bot@user
 
 
 def git(*args: str, cwd: Path | None = None, check: bool = True) -> subprocess.CompletedProcess:
-    p = subprocess.run(["git", *BOT, *args], cwd=cwd or repo_dir(), capture_output=True, text=True)
+    where = cwd or repo_dir()
+    # The volume mount point is root-owned; trust exactly this directory, nothing wider.
+    safe = ["-c", f"safe.directory={Path(where).resolve()}"]
+    p = subprocess.run(["git", *safe, *BOT, *args], cwd=where, capture_output=True, text=True)
     if check and p.returncode != 0:
         raise RuntimeError(f"git {' '.join(args)} failed: {p.stderr.strip() or p.stdout.strip()}")
     return p
@@ -29,7 +32,11 @@ def prepare_repo() -> None:
         log.info("initialising clone of %s in %s", url, repo)
         repo.mkdir(parents=True, exist_ok=True)
         git("init", "-b", "main")
+    # Also repairs a half-initialised clone and follows a changed DG_REPO_URL.
+    if git("remote", "get-url", "origin", check=False).returncode != 0:
         git("remote", "add", "origin", url)
+    else:
+        git("remote", "set-url", "origin", url)
     git("fetch", "--depth", "50", "origin", "main")
     git("checkout", "-f", "-B", "main", "origin/main")
     git("reset", "--hard", "origin/main")

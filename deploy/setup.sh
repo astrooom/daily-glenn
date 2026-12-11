@@ -32,6 +32,12 @@ if [[ ! -f "$DATA/deploy_key" ]]; then
   echo "  gh repo deploy-key add $DATA/deploy_key.pub --repo astrooom/daily-glenn --title 'daily-glenn VPS pipeline (write)' --allow-write"
 fi
 
+# GitHub host keys for the pipeline's pushes, from GitHub's published list (not an unverified keyscan).
+mkdir -p "$DATA/home/.ssh" && chmod 700 "$DATA/home/.ssh"
+if [[ ! -s "$DATA/home/.ssh/known_hosts" ]]; then
+  curl -fsS https://api.github.com/meta | python3 -c 'import sys,json; [print("github.com", k) for k in json.load(sys.stdin)["ssh_keys"]]' > "$DATA/home/.ssh/known_hosts"
+fi
+
 if ! command -v agy >/dev/null; then
   echo "agy is not installed. Install it with Google's official installer (antigravity.google), sign in, then run: make agy-login"
 else

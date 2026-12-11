@@ -7,7 +7,10 @@ name: daily-glenn
 
 x-pipeline: &pipeline
   image: daily-glenn-pipeline:latest
-  build: {context: ., dockerfile: pipeline/Dockerfile}
+  build:
+    context: .
+    dockerfile: pipeline/Dockerfile
+    args: {DG_UID: "${DG_UID}", DG_GID: "${DG_GID}"}
   user: "${DG_UID:?set DG_UID in .env}:${DG_GID:?set DG_GID in .env}"
   environment:
     DATABASE_URL: postgresql+psycopg://glenn:${POSTGRES_PASSWORD:?set in .env}@db:5432/dailyglenn

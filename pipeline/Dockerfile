@@ -18,7 +18,13 @@ RUN pip install -r /tmp/requirements.txt
 RUN npm install -g @google/gemini-cli@0.73.0 && npm cache clean --force
 
 # HOME and the model cache are volumes/bind mounts; make them writable for any runtime uid.
-RUN mkdir -p /home/app /models /repo /backups && chmod 1777 /home/app /models /repo /backups
+# A passwd entry for the host uid the containers run as (ssh refuses unknown uids).
+ARG DG_UID=1000
+ARG DG_GID=1000
+RUN (getent group "$DG_GID" || groupadd -g "$DG_GID" app) \
+ && useradd -u "$DG_UID" -g "$DG_GID" -d /home/app -M -s /usr/sbin/nologin app \
+ && mkdir -p /home/app /models /repo /backups \
+ && chown "$DG_UID:$DG_GID" /home/app /models /repo /backups
 
 WORKDIR /app/pipeline
 COPY docs/edition.schema.json /app/docs/edition.schema.json

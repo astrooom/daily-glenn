@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:georss="http://www.georss.org/georss" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dcterms="http://purl.org/dc/terms/">
+  <channel>
+    <title>TV4 Nyheterna</title>
+    <description>Nyheter från TV4</description>
+    <link>https://www.tv4.se</link>
+    <language>sv</language>
+    <copyright>TV4 2026</copyright>
+    <image>
+      <title><![CDATA[TV4 logo]]></title>
+      <description><![CDATA[TV4 favicon icon]]></description>
+      <url>https://www.tv4.se/favicon.ico</url>
+      <link>https://www.tv4.se/favicon.ico</link>
+      <width>33</width>
+      <height>33</height>
+    </image>
+
+    
+      <item>
+        <guid>3FtSINZndVfs1POna41aNi</guid>
+        
+          <link>https://www.tv4.se/artikel/3FtSINZndVfs1POna41aNi/eisenkots-utmaning-kommer-bli-att-sitta-kvar</link>
+        
+        <pubDate>Thu, 10 Dec 2026 21:01:27 GMT</pubDate>
+        
+        <title><![CDATA[Eisenkots utmaning kommer bli att sitta kvar]]></title>
+        <dcterms:accessRights>gratis</dcterms:accessRights>
+        <dcterms:format>text/html</dcterms:format>
+        
+        <category><![CDATA[/ ]]></category>
+        
+        
+      </item>
+<item>
+        <guid>6nr59PQrd0gAr8SLdynbSq</guid>
+        
+          <link>https://www.tv4.se/artikel/6nr59PQrd0gAr8SLdynbSq/daerfoer-saeger-vi-han-om-vilma-andersson</link>
+        
+        <pubDate>Thu, 10 Dec 2026 12:10:00 GMT</pubDate>
+        
+        <title><![CDATA[Fredrick Malmberg: Därför säger vi ”han” om Vilma Andersson]]></title>
+        <dcterms:accessRights>gratis</dcterms:accessRights>
+        <dcterms:format>text/html</dcterms:format>
+        
+        <category><![CDATA[/ ]]></category>
+        
+        
+      </item>
+<item>
+        <guid>7pnfSOZcDu1Zdb4srJql7l</guid>
+        
+          <link>https://www.tv4.se/artikel/7pnfSOZcDu1Zdb4srJql7l/doemer-ut-ryska-militaerens-karta-slaepper-bomber-pa-fel-staellen</link>
+        
+        <pubDate>Fri, 11 Dec 2026 07:43:10 GMT</pubDate>
+        
+        <title><![CDATA[Dömer ut ryska militärens karta: ”Släpper bomber på fel ställen”]]></title>
+        <dcterms:accessRights>gratis</dcterms:accessRights>
+        <dcterms:format>text/html</dcterms:format>
+        
+          <description><![CDATA[Paasikivi: Felaktig • Två döda i nattens attacker]]></description>
+        
+        <category><![CDATA[Utrikesnyheter]]></category>
+        
+        
+          <media:keywords><![CDATA[/utrikes]]></media:keywords>
+        
+      </item>
+<item>
+        <guid>7IuAdU0DYpVcweXGP3TaIO</guid>
+        
+          <link>https://www.tv4.se/artikel/7IuAdU0DYpVcweXGP3TaIO/haer-bygger-polen-natos-skoeld-mot-ryssland</link>
+        
+        <pubDate>Thu, 10 Dec 2026 21:11:19 GMT</pubDate>
+        
+        <title><![CDATA[Här bygger Polen Natos sköld mot Ryssland]]></title>
+        <dcterms:accessRights>gratis</dcterms:accessRights>
+        <dcterms:format>text/html</dcterms:format>
+        
+          <description><![CDATA[Kommer bli 40 mil lång • Majoren: ”Kan lägga ut 600 minor på 22 minuter”]]></description>
+        
+        <category><![CDATA[/ ]]></category>
+        
+        
+      </item>
+<item>
+        <guid>34nBVY3Zdi4IFFYw4aPPfY</guid>
+        
+          <link>https://www.tv4.se/artikel/34nBVY3Zdi4IFFYw4aPPfY/putin-froes-under-tal-hanas-pa-sociala-medier</link>
+        
+        <pubDate>Thu, 10 Dec 2026 21:11:14 GMT</pubDate>
+        
+        <title><![CDATA[Putin frös under tal - hånas på sociala medier]]></title>
+        <dcterms:accessRights>gratis</dcterms:accessRights>
+        <dcterms:format>text/html</dcterms:format>
+        
+          <description><![CDATA[Skulle citera nationalsången - ”Hade glömt den”]]></description>
+        
+        <category><![CDATA[/ ]]></category>
+        
+        
+      </item>
+<item>
+        <guid>21yPopItbCQLgDAnZzSKAp</guid>
+        
+          <link>https://www.tv4.se/artikel/21yPopItbCQLgDAnZzSKAp/putin-oekar-naervaron-i-kaliningrad-30-mil-fran-sverige</link>
+        
+        <pubDate>Thu, 10 Dec 2026 21:11:00 GMT</pubDate>
+        
+        <title><![CDATA[Putin ökar närvaron i Kaliningrad – 30 mil från Sverige]]></title>
+        <dcterms:accessRights>gratis</dcterms:accessRights>
+        <dcterms:format>text/html</dcterms:format>
+        
+          <description><![CDATA[Rysslandkännaren om presidentens tal: ”Putin är mycket mer pressad nu”]]></description>
+        
+        <category><![CDATA[/ ]]></category>
+        
+        
+      </item>
+    
+  </channel>
+</rss>

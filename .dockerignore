@@ -1,0 +1,11 @@
+# Build context is the repo root; only pipeline/ and docs/edition.schema.json are copied.
+.git
+.env
+web
+editions
+design-refs
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.venv
+**/node_modules

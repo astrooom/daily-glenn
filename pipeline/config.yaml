@@ -1,0 +1,83 @@
+# The Daily Glenn pipeline configuration.
+# Adding a feed or tuning a threshold is a change here only.
+
+pipeline_version: "0.1.0"
+timezone: Europe/Stockholm
+
+schedule:
+  edition_time: "07:00"        # published_at for each edition (Stockholm)
+  build_time: "05:30"          # scheduler builds the edition at this time
+  ingest_minute: 7             # hourly ingest at HH:07
+  backup_time: "03:15"
+  backup_keep_days: 7
+
+edition:
+  delay_hours: 24              # SPEC 5.1: shown at least 24h after first publication
+  window_hours: 24
+  export_min_base: 0.9         # SPEC 5.5: base > 2 - 1.1
+  export_max_national: 80
+  always_export_top_local: true
+
+scoring:
+  w_coverage: 0.5
+  w_impact: 0.5
+  coverage_national: {1: 1, 2: 2, 3: 3, 4: 4, 5: 5}   # 5+ -> 5
+  coverage_local: {1: 2, 2: 3.5, 3: 5}                # 3+ -> 5
+
+clustering:
+  model: intfloat/multilingual-e5-base   # DECISIONS D-000
+  distance_threshold: 0.10               # cosine distance, average linkage; tuned 2026-12-11 (DECISIONS D-004)
+  local_join_national_threshold: 0.07    # a local article joins a national cluster if this close
+
+llm:
+  backend: agy                 # agy | gemini | fake
+  model: gemini-4-neon-low     # see DECISIONS D-003
+  batch_size: 8
+  pause_seconds: 2
+  timeout_seconds: 240
+  agy_binary: agy
+  gemini_binary: gemini
+
+ingest:
+  user_agent: "DailyGlennBot/0.1 (+https://github.com/astrooom/daily-glenn; calm daily news digest, RSS only)"
+  timeout_seconds: 20
+  # Items whose link or category matches are skipped (case-insensitive regex).
+  exclude:
+    - {name: opinion-ledare, link: "/ledare/"}
+    - {name: opinion-debatt, link: "/debatt/"}
+    - {name: opinion-kronika, link: "/kr[oö]nik"}
+    - {name: opinion-kolumn, link: "/kolumn"}
+    - {name: opinion-category, category: "^(ledare|debatt|krönika|kolumn|åsikt|opinion|kultur ?debatt)$"}
+    - {name: quiz, link: "quiz", title: "\\bquiz\\b"}
+    - {name: horoscope, link: "horoskop", title: "horoskop"}
+    - {name: live-ticker, link: "/live/|/direkt/|-live-|livesandning|direktsandning", title: "^(live|just nu|direkt)\\b|\\bLIVE\\b"}
+  # TV4: skip video-only entries (no description, or video link/title patterns)
+  video_only:
+    feeds: [tv4]
+    link: "/video/|/klipp/|/play/"
+    title: "^(video|se klippet|se videon)\\b"
+
+# brand: outlets that share a newsroom count once for coverage (svt + svtvast, dn + dngbg, ex + gt).
+feeds:
+  # ---- National ----
+  - {id: svt, brand: svt,  name: SVT Nyheter,       short: svt, badge_color: red,    scope: national, enabled: true, url: "https://www.svt.se/rss.xml"}
+  - {id: ab,   name: Aftonbladet,       short: AB,  badge_color: red,    scope: national, enabled: true, url: "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/"}
+  - {id: ex, brand: expressen,   name: Expressen,         short: EX,  badge_color: purple, scope: national, enabled: true, url: "https://feeds.expressen.se/nyheter/"}
+  - {id: dn, brand: dn,   name: Dagens Nyheter,    short: DN,  badge_color: red,    scope: national, enabled: true, url: "https://www.dn.se/rss/"}
+  - {id: svd,  name: Svenska Dagbladet, short: SvD, badge_color: blue,   scope: national, enabled: true, url: "https://www.svd.se/feed/articles.rss"}
+  - {id: tv4,  name: TV4 Nyheterna,     short: TV4, badge_color: purple, scope: national, enabled: true, url: "https://www.tv4.se/rss"}
+  # ---- Local (Gothenburg / Västra Götaland) ----
+  - {id: svtvast, brand: svt, name: SVT Nyheter Väst, short: svt, badge_color: red,    scope: local, enabled: true, url: "https://www.svt.se/nyheter/lokalt/vast/rss.xml"}
+  - {id: gt, brand: expressen,      name: Expressen GT,     short: GT,  badge_color: purple, scope: local, enabled: true, url: "https://feeds.expressen.se/gt"}
+  - {id: dngbg, brand: dn,   name: DN Göteborg,      short: DN,  badge_color: red,    scope: local, enabled: true, url: "https://www.dn.se/rss/gbg"}
+  - {id: gp,      name: Göteborgs-Posten, short: GP,  badge_color: blue,   scope: local, enabled: true, url: "https://www.gp.se/rss"}
+
+topics:
+  - {key: politics, en: Politics,             sv: Politik,             covers: "Government, parliament, municipal decisions, elections"}
+  - {key: world,    en: World,                sv: Världen,             covers: "International news"}
+  - {key: business, en: Business,             sv: Ekonomi,             covers: "Economy, jobs, prices, companies, markets"}
+  - {key: tech,     en: Technology & Science, sv: Teknik & vetenskap,  covers: "Tech, digital, research, climate science"}
+  - {key: health,   en: Health,               sv: Hälsa,               covers: "Healthcare, public health, medical research"}
+  - {key: society,  en: Society,              sv: Samhälle,            covers: "Crime and safety, traffic, schools, housing, environment, weather, everyday life"}
+  - {key: culture,  en: Culture,              sv: Kultur,              covers: "Arts, literature, theatre, music, events"}
+  - {key: sports,   en: Sports,               sv: Sport,               covers: "Sport"}

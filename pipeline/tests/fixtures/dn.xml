@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>DN.se - Dagens Nyheter</title>
+    <link>https://www.dn.se/</link>
+    <description>Dagens Nyheter – en trovärdig och kvalitativ nyhetskälla med prisad bildjournalistik och granskningar som gör skillnad.</description>
+    <copyright>© Dagens Nyheter AB 2026</copyright>
+    <language>sv-se</language>
+    <image>
+      <title>DN.se - Dagens Nyheter</title>
+      <url>https://static.bonniernews.se/gcs/bilder/dn-asset/dn-red-192x192.png</url>
+      <link>https://www.dn.se/</link>
+    </image>
+    <item>
+      <title>Ledare: Putins presskonferens är något alldeles extra</title>
+      <link>https://www.dn.se/ledare/putins-presskonferens-ar-nagot-alldeles-extra/</link>
+      <description>I en noggrant koreograferad show bjuder Vladimir Putin på ett spektakel som har oerhört lite med verkligheten att göra. Hur länge håller det innan ryssarna konstaterar det självklara?</description>
+      <guid>https://www.dn.se/ledare/putins-presskonferens-ar-nagot-alldeles-extra/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:29:19 +0100</pubDate>
+      <dc:creator>DN:s ledarredaktion</dc:creator>
+      <media:content type="image/jpeg" url="https://static.bonniernews.se/ba/56796272-7417-413d-9a2b-ce111c25526f.jpeg?io=1&amp;width=1000">
+        <media:credit scheme="urn:ebu">Pavel Bednyakov/AP</media:credit>
+        <media:description>Vladimir Putin håller hov.</media:description>
+      </media:content>
+    </item>
+<item>
+      <title>Martin Liby Troein: Ebba Busch förvandlades från slugger till diplomat – är det Carl-Oskar Bohlins tur nu?</title>
+      <link>https://www.dn.se/ledare/martin-liby-troein-ebba-busch-forvandlades-fran-slugger-till-diplomat-ar-det-carl-oskar-bohlins-tur/</link>
+      <description>Energipolitiken kräver en minister som klarar att samarbeta med Socialdemokraterna. Är sluggern Carl-Oskar Bohlin rätt person för jobbet?</description>
+      <guid>https://www.dn.se/ledare/martin-liby-troein-ebba-busch-forvandlades-fran-slugger-till-diplomat-ar-det-carl-oskar-bohlins-tur/</guid>
+      <pubDate>Fri, 11 Dec 2026 05:09:01 +0100</pubDate>
+      <dc:creator>Martin Liby Troein</dc:creator>
+      <media:content type="image/jpeg" url="https://static.bonniernews.se/ba/0552f24c-4d74-480b-9136-a3b40d5236e1.jpeg?io=1&amp;width=1000">
+        <media:credit scheme="urn:ebu">Henrik Montgomery/TT, Karmen Karabinova</media:credit>
+        <media:description>Carl-Oskar Bohlin (M), Ebba Busch (KD).</media:description>
+      </media:content>
+    </item>
+<item>
+      <title>David Gedin: Mr Darcys ideal är den kulturbärande kvinnan</title>
+      <link>https://www.dn.se/kultur/david-gedin-mr-darcys-ideal-ar-den-kulturbarande-kvinnan/</link>
+      <description>Handlar suget efter Jane Austen verkligen bara om kärlek och fluffiga klänningar? Nej, skriver litteraturvetaren David Gedin, snarare om att vi känner igen de maktstrukturer författaren skildrade 1813: ”Pengarna styr, kvinnor tjänar mindre än män, män dominerar maktpositionerna framför allt i affärslivet”.</description>
+      <guid>https://www.dn.se/kultur/david-gedin-mr-darcys-ideal-ar-den-kulturbarande-kvinnan/</guid>
+      <pubDate>Fri, 11 Dec 2026 10:10:11 +0100</pubDate>
+      <media:content type="image/jpeg" url="https://static.bonniernews.se/ba/4aa967ee-a729-4541-a230-0e894c273202.jpeg?io=1&amp;width=1000">
+        <media:credit scheme="urn:ebu">TT</media:credit>
+        <media:description>Jack Lowden och Emma Corrin som mr Darcy och Lizzy Bennet i Netflixserien ”Pride and prejudice”.</media:description>
+      </media:content>
+    </item>
+<item>
+      <title>Här flyger Jas Gripen på grönare bränsle</title>
+      <link>https://www.dn.se/sverige/har-flyger-jas-gripen-pa-gronare-bransle/</link>
+      <description>Svenska stridsflyg har flugit i vinterklimat med förnybart bränsle. Det kan produceras i Norden och hjälpa till att hålla Jas i luften om tillgången på flygfotogen skulle minska.</description>
+      <guid>https://www.dn.se/sverige/har-flyger-jas-gripen-pa-gronare-bransle/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:53:31 +0100</pubDate>
+      <dc:creator>Bo Torbjörn Ek</dc:creator>
+      <media:content type="image/jpeg" url="https://static.bonniernews.se/ba/c4f01e2f-8a3a-466d-88e4-dc56e17dbb49.jpeg?io=1&amp;width=1000">
+        <media:credit scheme="urn:ebu">Jesper Sundström/Försvarsmakten</media:credit>
+        <media:description>Jas Gripen lyfter från F21 i Luleå med biojetbränsle i tanken. Testet av drivmedlet genomfördes tidigare i vinter.</media:description>
+      </media:content>
+    </item>
+<item>
+      <title>Doldisens förvåning efter stafettsuccén: ”Trodde vi skulle dela på pengarna”</title>
+      <link>https://www.dn.se/sport/doldisens-forvaning-efter-stafettsuccen-trodde-vi-skulle-dela-pa-pengarna/</link>
+      <description>Skidskyttedoldisen Melker Nordgren fick en tidig julklapp förra helgen. Karriärens första pallplats i stafett gav 4 500 euro. – Jag tänkte ”jaha, vi ska väl dela det på fyra”. Men sen insåg jag att jag skulle få det själv, säger 24-åringen och skrattar.</description>
+      <guid>https://www.dn.se/sport/doldisens-forvaning-efter-stafettsuccen-trodde-vi-skulle-dela-pa-pengarna/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:27:18 +0100</pubDate>
+      <dc:creator>Lisa Edwinsson</dc:creator>
+      <media:content type="image/jpeg" url="https://static.bonniernews.se/ba/4d413e1a-01bd-409a-ad14-dee9e8c42c49.jpeg?io=1&amp;width=1000">
+        <media:credit scheme="urn:ebu">Pierre Teyssot/TT</media:credit>
+        <media:description>Melker Nordgren, Jesper Nelin, Viktor Brandt och Martin Ponsiluoma som stafettreor i världscupen i Hochfilzen förra helgen.</media:description>
+      </media:content>
+    </item>
+<item>
+      <title>DN väljer: Här är årets bästa svenska filmer</title>
+      <link>https://www.dn.se/kultur/dn-valjer-har-ar-arets-basta-svenska-filmer-2/</link>
+      <description>DN:s filmredaktion har korat en handfull svenska favoriter från 2026. Nedräkningen börjar med ett stilfullt svartvitt skånskt drama med en fransk kultskådespelare och slutar med skolresan från helvetet.</description>
+      <guid>https://www.dn.se/kultur/dn-valjer-har-ar-arets-basta-svenska-filmer-2/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:12:46 +0100</pubDate>
+      <dc:creator>Helena Lindblad</dc:creator>
+      <media:content type="image/jpeg" url="https://static.bonniernews.se/ba/4aea622c-518d-4f76-bd7d-97ea3a058691.jpeg?io=1&amp;width=1000">
+        <media:credit scheme="urn:ebu">Scanbox, Triart</media:credit>
+        <media:description>”Arkipelag”, ”Värn”, ”Mecenaten”.</media:description>
+      </media:content>
+    </item>
+  </channel>
+</rss>

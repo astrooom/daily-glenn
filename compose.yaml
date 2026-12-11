@@ -1,0 +1,78 @@
+# The Daily Glenn — everything that runs on the VPS (see docs/DECISIONS.md D-001).
+# The public website is built and hosted by GitHub Pages, not by this project.
+#
+#   make up        start db + scheduler          make logs     follow scheduler logs
+#   make ingest    run an ingest now             make edition DATE=2026-12-11
+name: daily-glenn
+
+x-pipeline: &pipeline
+  image: daily-glenn-pipeline:latest
+  build: {context: ., dockerfile: pipeline/Dockerfile}
+  user: "${DG_UID:?set DG_UID in .env}:${DG_GID:?set DG_GID in .env}"
+  environment:
+    DATABASE_URL: postgresql+psycopg://glenn:${POSTGRES_PASSWORD:?set in .env}@db:5432/dailyglenn
+    DG_REPO_DIR: /repo
+    DG_REPO_URL: ${DG_REPO_URL:-git@github.com:astrooom/daily-glenn.git}
+    DG_CACHE_DIR: /home/app/.cache/daily-glenn
+    DG_BACKUP_DIR: /backups
+    DG_PUSH: ${DG_PUSH:-1}
+    DG_LLM_BACKEND: ${DG_LLM_BACKEND:-}
+    DG_LLM_MODEL: ${DG_LLM_MODEL:-}
+    GIT_SSH_COMMAND: ssh -i /run/secrets/deploy_key -o IdentitiesOnly=yes -o UserKnownHostsFile=/home/app/.ssh/known_hosts -o StrictHostKeyChecking=accept-new
+    TZ: Europe/Stockholm
+  volumes:
+    - ${AGY_BIN:?set AGY_BIN in .env}:/usr/local/bin/agy:ro   # host binary, read-only: no self-update mid-run
+    - ${DG_DATA:?set DG_DATA in .env}/home:/home/app            # agy login copy, ssh known_hosts, caches
+    - ${DG_DATA}/backups:/backups
+    - repo:/repo                                               # git clone that editions are pushed from
+    - models:/models                                           # Hugging Face model cache
+  secrets: [deploy_key]
+  depends_on:
+    db: {condition: service_healthy}
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: dailyglenn
+      POSTGRES_USER: glenn
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U glenn -d dailyglenn"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    # No ports: only reachable from the other services in this project.
+
+  scheduler:
+    <<: *pipeline
+    restart: unless-stopped
+    command: ["python", "scheduler.py"]
+    init: true
+
+  # One-off jobs: docker compose run --rm pipeline python ingest.py
+  pipeline:
+    <<: *pipeline
+    profiles: [tools]
+    command: ["python", "-c", "print('use: docker compose run --rm pipeline python <script>.py')"]
+
+  # Local-only preview of the built site + editions (not public; Pages is the public site).
+  preview:
+    image: nginx:1.27-alpine
+    profiles: [preview]
+    ports: ["127.0.0.1:${PREVIEW_PORT:-8089}:80"]
+    volumes:
+      - ./web/dist:/usr/share/nginx/html:ro
+      - ./editions:/usr/share/nginx/html/editions:ro
+
+volumes:
+  pgdata:
+  repo:
+  models:
+
+secrets:
+  deploy_key:
+    file: ${DG_DATA}/deploy_key

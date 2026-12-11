@@ -36,3 +36,26 @@ Supersedes parts of SPEC §3.1 and §3.3:
 The **website stays on GitHub Pages** (owner confirmed). The VPS pushes `editions/` with a deploy key; a local-only `preview` service (127.0.0.1) serves the built site for checks.
 
 `agy` inside the container: the host binary (`~/.local/bin/agy`, glibc ELF) and its login directory `~/.gemini/antigravity-cli` are bind-mounted. The login is a plain file, so no keyring is needed in the container. This must still be proven by a call from inside the scheduler container (SPEC §10).
+
+## D-002 LLM backend: `agy --print`, no ACP client
+`agy` 1.5.4 has a one-shot mode (`--print`, `--output-format json`, `--json-schema`), so SPEC's preferred path applies and `agy acp` isn't needed. Each call runs in an empty temp dir with `--sandbox` and `--disable-slash-commands`, without `--dangerously-skip-permissions` (tool requests are never auto-approved), and with `AGY_CLI_DISABLE_AUTO_UPDATE=1`. The binary is bind-mounted read-only, so it can't update itself mid-run. Update deliberately on the host (`agy update`), then run `make check-llm`.
+**Login inside Docker:** the login is a file. `make agy-login` copies only `antigravity-oauth-token` into `$DG_DATA/home/.gemini/antigravity-cli/`, the container's `$HOME`. Your personal `agy` history and settings are not mounted. If the copy expires, re-run `make agy-login`.
+Proven 2026-12-11: `check_llm.py` in a container returned valid JSON for a two-cluster batch.
+
+## D-003 Model: `gemini-4-neon-low`
+Timed on the same 2-cluster check: neon-low 14 s OK, carbon-low 11 s OK, hydrogen-low failed (no usable output; the fallback path handled it). Neon-low is the default; change `llm.model` or set `DG_LLM_MODEL`.
+
+## D-004 Clustering threshold 0.10 (not 0.18)
+e5 vectors of unrelated Swedish headlines are already ~0.8 cosine-similar. On 365 real articles (edition 2026-12-12): 0.18 merged unrelated crime stories; 0.12 merged a kidnapping with a restaurant brawl; **0.10** kept clean multi-outlet clusters (phone-fraud raid ×4 outlets, Eisenkot ×3, GTA VI ×3). Local→national join: 0.07. Re-tune with `make inspect DATE=…`.
+
+## D-005 Outlets that share a newsroom count once
+`brand` in `config.yaml` groups svt + svtvast, dn + dngbg, ex + gt, so "distinct outlets" (coverage) isn't inflated when one newsroom's national and local feeds carry the same item.
+
+## D-006 LLM output wrapper
+The model returns `{"stories": [...]}` instead of a bare array, because `--json-schema` needs an object at the top level. The parser accepts both forms, plus code fences and surrounding prose.
+
+## D-007 Ranking tests live with the ranking code
+SPEC §10 lists the §6 ranking cases under pipeline tests, but ranking runs in the browser (`web/src/lib/ranking.ts`). Its cases are tested with vitest (`make test-web`); `make test` runs both suites.
+
+## Feed validation (first run, 2026-12-11)
+All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

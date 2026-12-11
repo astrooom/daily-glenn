@@ -47,3 +47,6 @@ models-cache/
 .DS_Store
 .idea/
 .vscode/
+
+# Figma reference screenshots (design file may be private)
+design-refs/

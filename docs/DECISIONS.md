@@ -64,5 +64,8 @@ Chosen by Olle on 2026-12-11 (SPEC §11 open decision 5). `MAX_STORIES` is 15 in
 
 No backfill of days before collection started: RSS only lists recent items. AB, Expressen, GP and SvD keep about 10 hours, so 9–10 Dec would have been thin, mostly-SVT editions. The 11 Dec and 12 Dec editions are missing some outlets for the same reason; editions from 13 Dec onward cover all 10 feeds.
 
+## D-009 "Less" does not lower a topic
+Chosen by Olle on 2026-12-11. Only "More" changes ranking (+1.1). "Less" is stored and shown, but on purpose has no effect, so important stories still reach everyone regardless of topic choices. Not a bug.
+
 ## Feed validation (first run, 2026-12-11)
 All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

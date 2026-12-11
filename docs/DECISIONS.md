@@ -70,5 +70,10 @@ Chosen by Olle on 2026-12-11. Only "More" changes ranking (+1.1). "Less" is stor
 ## D-010 A story counts as read when you move past it
 Chosen by Olle on 2026-12-11, replacing SPEC 7.4's "2 seconds as the active card". A story is marked read when you go to the next card (swipe, button or key, including the last card) or open it. Time spent on a card doesn't count. Going back doesn't unmark anything.
 
+## D-011 DN blocked (HTTP 406): wait a day, then drop
+Since about 11:15 on 2026-12-11, both DN feeds (`dn`, `dngbg`) return HTTP 406 with an empty body to our server, most likely a block triggered by a burst of manual requests while debugging. Chosen by Olle: keep DN enabled for a day. If it is still blocked on 2026-12-12, disable both DN feeds in `config.yaml`. We do not change the user agent or address to get around a block.
+
+robots.txt check (2026-12-11): DN, SVT, GP, Aftonbladet, Expressen, SvD and TV4 all name AI crawlers (GPTBot, ClaudeBot, Google-Extended, …) as disallowed; DN's list is the longest (~40). None of them disallows our RSS paths for other agents (TV4 only disallows `/rss/kb`; we use `/rss`). Our bot is not on any list, but the product does pass RSS headlines and descriptions to an LLM, so this stance is worth revisiting if an outlet asks.
+
 ## Feed validation (first run, 2026-12-11)
 All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

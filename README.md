@@ -117,4 +117,6 @@ Design source: Figma file `HhLunOncHuBKVqn2hiCyQb`; the node-to-component map is
 
 ## Privacy and the public repo
 
+See [LEGAL.md](LEGAL.md) for what we take from news outlets, the outlets' robots.txt rules, how publishers can opt out, and readers' privacy.
+
 This repository is public. Secrets (`.env`, deploy key, agy login, database dumps) live only on the server and are git-ignored. The site sets no cookies, uses no analytics, and loads no third-party resources; fonts are self-hosted.

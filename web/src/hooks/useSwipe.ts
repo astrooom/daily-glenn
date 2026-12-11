@@ -1,4 +1,5 @@
 import { useCallback, useRef, type PointerEvent as RPointerEvent, type RefObject } from "react";
+import { flushSync } from "react-dom";
 
 export interface SwipeOptions {
   onNext?: () => void;          // swipe right→left (card slides out to the left)
@@ -9,7 +10,12 @@ export interface SwipeOptions {
   reducedMotion: boolean;
   commitRatio?: number;         // share of width that commits (SPEC: 30%)
   flickVelocity?: number;       // px/ms that commits regardless of distance
+  prevDragFactor?: number;      // how far the card follows a "previous" drag (1 = with the finger)
+  /** Take over next/prev transitions (e.g. a two-layer card stack). Gets where the card was released. */
+  onCommit?: (dir: "next" | "prev", release: Release) => void;
 }
+
+export interface Release { from: string; dx: number; velocity: number }
 
 type Axis = "x" | "y" | null;
 const EASE_OUT = "cubic-bezier(.2,.8,.2,1)";
@@ -48,28 +54,37 @@ export function useSwipe(ref: RefObject<HTMLElement | null>, o: SwipeOptions) {
   };
 
   /** Slide the card out (or fade with reduced motion), then run the callback. */
-  const commit = (dir: "next" | "prev" | "open") => {
+  const commit = (dir: "next" | "prev" | "open", release?: Partial<Release>) => {
     const el = ref.current;
-    const { reducedMotion, onNext, onPrev, onOpen } = opts.current;
+    const { reducedMotion, onNext, onPrev, onOpen, onCommit } = opts.current;
     const cb = dir === "next" ? onNext : dir === "prev" ? onPrev : onOpen;
+    if (onCommit && dir !== "open") {
+      return onCommit(dir, { from: el?.style.transform || "none", dx: 0, velocity: 0, ...release });
+    }
     if (!el) return cb?.();
+    el.getAnimations().forEach((a) => a.finish());
     if (dir === "prev") {
-      // The previous card comes back over this one (the stack animates it in from the left).
       set("", "");
       return cb?.();
     }
     const from = el.style.transform || "none";
     const w = el.offsetWidth;
     const to = reducedMotion ? from
-      : dir === "next" ? `translateX(${-w * 1.15}px) rotate(-6deg)`
+      : dir === "next" ? `translateX(${-w * 1.2}px) rotate(-8deg)`
       : "translateY(-24px)";
     const frames: Keyframe[] = reducedMotion
       ? [{ opacity: 1 }, { opacity: 0 }]
-      : [{ transform: from, opacity: 1 }, { transform: to, opacity: dir === "open" ? 0.4 : 1 }];
-    void animate(frames, reducedMotion ? 140 : 240).then(() => {
+      : [{ transform: from, opacity: 1 }, { opacity: 1, offset: 0.7 }, { transform: to, opacity: dir === "open" ? 0.4 : 0 }];
+    const out = el.animate(frames, { duration: reducedMotion ? 140 : 260, easing: EASE_OUT, fill: "forwards" });
+    void out.finished.then(() => {
       set("", "");
-      cb?.();
-    });
+      if (dir === "open") return cb?.();      // navigates away; keep the end frame until unmount
+      flushSync(() => cb?.());                 // render the new content before the old frame is dropped
+      out.cancel();
+      el.animate(reducedMotion ? [{ opacity: 0 }, { opacity: 1 }]
+        : [{ transform: "translateY(10px) scale(0.98)", opacity: 0.5 }, { transform: "none", opacity: 1 }],
+        { duration: reducedMotion ? 140 : 240, easing: EASE_OUT });
+    }, () => {});
   };
 
   const onPointerDown = useCallback((e: RPointerEvent) => {
@@ -98,7 +113,7 @@ export function useSwipe(ref: RefObject<HTMLElement | null>, o: SwipeOptions) {
       const { canNext, canPrev } = opts.current;
       // Resist at the ends of the stack.
       const blocked = (s.dx < 0 && !canNext) || (s.dx > 0 && !canPrev);
-      const dx = blocked ? s.dx * 0.25 : s.dx;
+      const dx = blocked ? s.dx * 0.25 : s.dx > 0 ? s.dx * (opts.current.prevDragFactor ?? 1) : s.dx;
       set(`translateX(${dx}px) rotate(${dx * 0.02}deg)`);
     } else if (s.axis === "y" && s.dy < 0 && opts.current.onOpen) {
       set(`translateY(${s.dy * 0.4}px)`);
@@ -117,8 +132,9 @@ export function useSwipe(ref: RefObject<HTMLElement | null>, o: SwipeOptions) {
     if (s.axis === "x") {
       const far = Math.abs(s.dx) > w * commitRatio;
       const flick = Math.abs(s.vx) > flickVelocity && Math.sign(s.vx) === Math.sign(s.dx);
-      if ((far || flick) && s.dx < 0 && canNext) return commit("next");
-      if ((far || flick) && s.dx > 0 && canPrev) return commit("prev");
+      const release = { dx: s.dx, velocity: flick ? s.vx : 0 };
+      if ((far || flick) && s.dx < 0 && canNext) return commit("next", release);
+      if ((far || flick) && s.dx > 0 && canPrev) return commit("prev", release);
     } else if (s.axis === "y" && onOpen && s.dy < -Math.min(120, h * 0.2)) {
       return commit("open");
     }

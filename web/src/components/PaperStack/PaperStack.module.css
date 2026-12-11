@@ -13,7 +13,8 @@
 .middle { transform: rotate(-2.1deg) translate(4px, -14px); }
 .front {
   position: relative; background: var(--color-sheet); box-shadow: var(--shadow-paper);
-  touch-action: pan-y; will-change: transform;
+  touch-action: pan-y; will-change: transform; z-index: 1;
 }
+.ghost { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 .content { position: relative; z-index: 1; padding: calc(10.6px + var(--space-5)) calc(10.6px + var(--space-5)); }
 @media (max-width: 1023px) { .back, .middle { display: none; } }

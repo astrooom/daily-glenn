@@ -9,3 +9,4 @@
 .bar { width: 28px; height: 4px; border-radius: 2px; background: var(--color-rule); }
 .barOn { background: var(--color-ink); }
 .counter { font-weight: 600; font-size: var(--fs-control); }
+.position { margin-left: auto; font-weight: 700; font-size: var(--fs-label); font-variant-numeric: tabular-nums; }

@@ -1,7 +1,7 @@
 import { useApp } from "../../state/AppContext";
 import styles from "./ProgressDots.module.css";
 
-/** Desktop: "3 of 12 articles read" + dots (538:123). Filled = read, ring = current. */
+/** Desktop: "3 of 12 articles read" + dots (538:123) + position "4 / 12". Filled = read, ring = current. */
 export function ProgressDots({ total, current, readCount, readIds, ids }: {
   total: number; current: number; readCount: number; readIds: Set<string>; ids: string[];
 }) {
@@ -14,6 +14,7 @@ export function ProgressDots({ total, current, readCount, readIds, ids }: {
           <span key={id} className={`${styles.dot} ${readIds.has(id) ? styles.read : ""} ${i === current ? styles.current : ""}`} />
         ))}
       </span>
+      <span className={styles.position}>{t("reader.counter", { n: current + 1, total })}</span>
     </div>
   );
 }

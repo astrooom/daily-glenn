@@ -2,6 +2,7 @@
 .desktop {
   display: grid; grid-template-columns: var(--touch) minmax(0, 1fr) var(--touch);
   align-items: center; gap: var(--space-4); width: 100%;
+  overflow-x: clip; overflow-clip-margin: var(--space-3); /* cards fly out of the reading area, not over the rail */
 }
 .stack { min-width: 0; user-select: none; cursor: grab; }
 .stack:active { cursor: grabbing; }
@@ -15,8 +16,10 @@
 
 /* Mobile deck: the cards beneath show as offset sheets (450:608 states) */
 .mobile { display: flex; flex-direction: column; gap: var(--space-3); }
+:global(body) { overflow-x: clip; } /* a thrown card must never cause sideways scrolling */
 .deck { position: relative; isolation: isolate; }
 .top { position: relative; z-index: 2; touch-action: pan-y; user-select: none; will-change: transform; filter: drop-shadow(var(--shadow-card)); }
+.ghost { position: absolute; top: 0; left: 0; right: 0; pointer-events: none; will-change: transform, opacity; filter: drop-shadow(var(--shadow-card)); }
 .sheet {
   position: absolute; left: 0; right: 0; top: 0; bottom: 0;
   background: var(--color-sheet); border: 1px solid var(--color-border); border-radius: 2px; opacity: 0.75;

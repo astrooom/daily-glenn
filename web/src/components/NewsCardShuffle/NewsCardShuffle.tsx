@@ -1,8 +1,8 @@
-import { useEffect, useLayoutEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useReducedMotion } from "../../hooks/useMediaQuery";
 import { useMarkReadAfter, useReadState } from "../../hooks/useReadState";
-import { useSwipe } from "../../hooks/useSwipe";
+import { useSwipe, type Release } from "../../hooks/useSwipe";
 import type { RankedStory } from "../../lib/ranking";
 import { useApp } from "../../state/AppContext";
 import { Icon } from "../Icon/Icon";
@@ -13,6 +13,16 @@ import styles from "./NewsCardShuffle.module.css";
 
 // Figma: Website / News card shuffle 450:860 (mobile) and the paper-stack reader 538:123 (desktop).
 // Change note 473:577: swipe right→left = next, left→right = previous comes back, smooth.
+//
+// Transitions use two layers so old and new card are on screen together, with no gap or flash:
+//   next: a copy of the old card is thrown off to the left (at release speed) while the new card
+//         rises out of the stack underneath;
+//   prev: the previous card slides back in from the left on top while the old one sinks into the stack.
+// Reduced motion: the two layers cross-fade (SPEC 7.x). A new transition finishes the running one first.
+
+interface Ghost { key: number; story: RankedStory; index: number; dir: "next" | "prev"; from: string; duration: number }
+const EASE_OUT = "cubic-bezier(.2,.8,.2,1)";
+const EASE_THROW = "cubic-bezier(.25,.6,.35,1)";
 export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyHref, doneHref }: {
   stories: RankedStory[]; index: number; setIndex: (i: number) => void; date: string;
   layout: "desktop" | "mobile"; storyHref: (id: string) => string; doneHref: string;
@@ -21,37 +31,75 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
   const navigate = useNavigate();
   const reduced = useReducedMotion();
   const cardRef = useRef<HTMLDivElement>(null);
-  const dir = useRef<"next" | "prev" | null>(null);
+  const ghostRef = useRef<HTMLDivElement>(null);
+  const [ghost, setGhost] = useState<Ghost | null>(null);
+  const seq = useRef(0);
   const story = stories[index];
   const { read, markRead } = useReadState(date);
   useMarkReadAfter(story?.id, markRead);
-
-  const goNext = () => {
-    dir.current = "next";
-    if (index >= stories.length - 1) navigate(doneHref);
-    else setIndex(index + 1);
-  };
-  const goPrev = () => { if (index > 0) { dir.current = "prev"; setIndex(index - 1); } };
   const open = () => { if (story) { markRead(story.id); navigate(storyHref(story.id)); } };
 
+  const transition = (d: "next" | "prev", release: Release) => {
+    const el = cardRef.current;
+    // Finish whatever is running so rapid presses step cleanly.
+    el?.getAnimations().forEach((a) => a.finish());
+    ghostRef.current?.getAnimations().forEach((a) => a.finish());
+    if (d === "prev" && index === 0) return;
+    if (d === "next" && index >= stories.length - 1) {
+      // Last card: throw it off, then show the "edition complete" page.
+      if (!el || reduced) return navigate(doneHref);
+      const w = el.offsetWidth;
+      el.animate([{ transform: release.from }, { transform: `translateX(${-w * 1.2}px) rotate(-8deg)`, opacity: 0 }],
+        { duration: 280, easing: EASE_THROW, fill: "forwards" }).finished.then(() => navigate(doneHref), () => {});
+      return;
+    }
+    let duration = 360;
+    if (d === "next" && release.velocity < 0 && el) {
+      // Keep the speed of a flick: time = remaining distance / release velocity.
+      const remaining = el.offsetWidth * 1.2 + release.dx;
+      duration = Math.min(360, Math.max(180, remaining / -release.velocity));
+    }
+    if (el) el.style.transform = "";
+    setGhost({ key: ++seq.current, story, index, dir: d, from: release.from, duration });
+    setIndex(d === "next" ? index + 1 : index - 1);
+  };
+
   const { handlers, commit } = useSwipe(cardRef, {
-    onNext: goNext, onPrev: goPrev, onOpen: open,
+    onOpen: open, onCommit: transition, prevDragFactor: 0.4,
     canNext: stories.length > 0, canPrev: index > 0, reducedMotion: reduced,
   });
 
-  // Entry animation for the new top card: revealed from the stack (next) or back from the left (prev).
+  // Runs before paint, so the new card never shows unanimated.
   useLayoutEffect(() => {
-    const el = cardRef.current;
-    const d = dir.current;
-    dir.current = null;
-    if (!el || !d) return;
-    const frames: Keyframe[] = reduced
-      ? [{ opacity: 0 }, { opacity: 1 }]
-      : d === "prev"
-        ? [{ transform: `translateX(${-el.offsetWidth * 1.1}px) rotate(-4deg)` }, { transform: "none" }]
-        : [{ transform: "translateY(12px) scale(0.97)", opacity: 0.6 }, { transform: "none", opacity: 1 }];
-    el.animate(frames, { duration: reduced ? 160 : 260, easing: "cubic-bezier(.2,.8,.2,1)" });
-  }, [index, reduced]);
+    const el = cardRef.current, g = ghostRef.current;
+    if (!ghost || !el || !g) return;
+    const key = ghost.key;
+    const clear = () => setGhost((cur) => (cur?.key === key ? null : cur));
+    const desktop = layout === "desktop";
+    // Where a card sits when it is the next sheet in the stack.
+    const inStack = desktop ? "translate(4px, -14px) rotate(-2.1deg)" : "translateY(10px) scale(0.98)";
+    let ghostAnim: Animation;
+    if (reduced) {
+      ghostAnim = g.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 200, easing: "ease", fill: "forwards" });
+      el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: "ease" });
+    } else if (ghost.dir === "next") {
+      const w = g.offsetWidth;
+      ghostAnim = g.animate([
+        { transform: ghost.from, opacity: 1 },
+        { opacity: 1, offset: 0.75 },
+        { transform: `translateX(${-w * 1.2}px) translateY(24px) rotate(-9deg)`, opacity: 0 },
+      ], { duration: ghost.duration, easing: EASE_THROW, fill: "forwards" });
+      el.animate([{ transform: inStack, opacity: 0.6 }, { transform: "none", opacity: 1 }],
+        { duration: 380, delay: 30, easing: EASE_OUT, fill: "backwards" });
+    } else {
+      const w = el.offsetWidth;
+      el.animate([{ transform: `translateX(${-w * 1.15}px) rotate(-7deg)` }, { transform: "none" }],
+        { duration: 400, easing: "cubic-bezier(.16,1,.3,1)" });
+      ghostAnim = g.animate([{ transform: ghost.from, opacity: 1 }, { transform: inStack, opacity: 0 }],
+        { duration: 400, easing: EASE_OUT, fill: "forwards" });
+    }
+    ghostAnim.finished.then(clear, clear);
+  }, [ghost, layout, reduced]);
 
   // Keyboard: ← → move, ↑ / Enter open (SPEC 7.3). Ignore when typing or when a control has focus.
   useEffect(() => {
@@ -80,7 +128,12 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
         <button type="button" className={styles.arrow} onClick={() => commit("prev")} disabled={index === 0} aria-label={t("reader.prev")}>
           <Icon name="prev" />
         </button>
-        <PaperStack ref={cardRef} className={styles.stack} {...handlers}>
+        <PaperStack ref={cardRef} className={styles.stack} {...handlers}
+          ghost={ghost && {
+            key: ghost.key, above: ghost.dir === "next" || reduced, ref: ghostRef,
+            content: <StoryCard story={ghost.story} layout="desktop" storyHref={storyHref(ghost.story.id)}
+              progress={<ProgressDots total={stories.length} current={ghost.index} readCount={ids.filter((id) => read.has(id)).length} readIds={read} ids={ids} />} />,
+          }}>
           <StoryCard
             story={story}
             layout="desktop"
@@ -106,6 +159,12 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
         <div ref={cardRef} className={styles.top} {...handlers}>
           <StoryCard story={story} layout="mobile" storyHref={storyHref(story.id)} />
         </div>
+        {ghost && (
+          <div key={ghost.key} ref={ghostRef} className={styles.ghost} aria-hidden="true" inert
+            style={{ zIndex: ghost.dir === "next" || reduced ? 3 : 1 }}>
+            <StoryCard story={ghost.story} layout="mobile" storyHref={storyHref(ghost.story.id)} />
+          </div>
+        )}
       </div>
       <Pager total={stories.length} current={index} />
       <div className={styles.buttons}>

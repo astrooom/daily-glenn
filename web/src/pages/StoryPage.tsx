@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { Icon } from "../components/Icon/Icon";
 import { PaperStack } from "../components/PaperStack/PaperStack";
+import { morph, VT } from "../lib/viewTransition";
 import { SourceList } from "../components/SourceList/SourceList";
 import { useIsDesktop } from "../hooks/useMediaQuery";
 import { useReadState } from "../hooks/useReadState";
@@ -23,9 +24,10 @@ export function StoryPage() {
   const back = `${editionPath(activeDate, defaultDate)}?card=${search.get("card") ?? 0}`;
   const touch = useRef<{ y: number; x: number } | null>(null);
 
+  const goBack = () => morph("back", () => navigate(back));
   useEffect(() => { if (story) markRead(story.id); }, [story, markRead]);
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") navigate(back); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") goBack(); };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [navigate, back]);
@@ -39,16 +41,17 @@ export function StoryPage() {
     <article
       className={styles.story}
       aria-labelledby="story-title"
+      style={{ viewTransitionName: VT.storyBody }}
       onPointerDown={(e) => { touch.current = { y: e.clientY, x: e.clientX }; }}
       onPointerUp={(e) => {
         const s = touch.current; touch.current = null;
         // Swipe down from the top of the page returns to the stack.
-        if (s && window.scrollY <= 0 && e.clientY - s.y > 120 && Math.abs(e.clientX - s.x) < 60) navigate(back);
+        if (s && window.scrollY <= 0 && e.clientY - s.y > 120 && Math.abs(e.clientX - s.x) < 60) goBack();
       }}
     >
-      <Link to={back} className={styles.back}><Icon name="prev" size={18} /> {t("story.back")}</Link>
-      <p className={styles.kicker}>{storyLabel(story, lang, t("card.local"))}</p>
-      <h1 id="story-title" className={styles.storyTitle}>{text.headline}</h1>
+      <Link to={back} className={styles.back} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return; e.preventDefault(); goBack(); }}><Icon name="prev" size={18} /> {t("story.back")}</Link>
+      <p className={styles.kicker} style={{ viewTransitionName: VT.kicker }}>{storyLabel(story, lang, t("card.local"))}</p>
+      <h1 id="story-title" className={styles.storyTitle} style={{ viewTransitionName: VT.title }}>{text.headline}</h1>
       <p className={styles.meta}>{t("story.morningEdition", { date: shortDate(activeDate, lang), time: EDITION_TIME })}</p>
       {story.image?.url && (
         <figure className={styles.storyFigure}>
@@ -74,5 +77,8 @@ export function StoryPage() {
       </section>
     </article>
   );
-  return desktop ? <PaperStack className={styles.storyStack}>{body}</PaperStack> : <div className={styles.page}>{body}</div>;
+  const sheet = { viewTransitionName: VT.sheet };
+  return desktop
+    ? <PaperStack className={styles.storyStack} style={sheet}>{body}</PaperStack>
+    : <div className={styles.page} style={sheet}>{body}</div>;
 }

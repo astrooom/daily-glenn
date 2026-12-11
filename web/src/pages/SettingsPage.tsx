@@ -48,7 +48,7 @@ function ComingSoon({ value, onChange }: { value: Settings; onChange: (p: Partia
           ))}
         </div>
         <div className={styles.row}>
-          {(["email", "sms", "push"] as const).map((k) => (
+          {(["push"] as const).map((k) => (
             <label key={k} className={styles.choice}>
               <input type="checkbox" checked={value[k]} onChange={(e) => onChange({ [k]: e.target.checked })} />
               <span>{t(`settings.notify.${k}`)}</span>

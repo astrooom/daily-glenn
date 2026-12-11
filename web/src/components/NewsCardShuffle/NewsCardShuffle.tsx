@@ -4,6 +4,7 @@ import { useReducedMotion } from "../../hooks/useMediaQuery";
 import { useReadState } from "../../hooks/useReadState";
 import { useSwipe, type Release } from "../../hooks/useSwipe";
 import type { RankedStory } from "../../lib/ranking";
+import { morph, VT } from "../../lib/viewTransition";
 import { useApp } from "../../state/AppContext";
 import { Icon } from "../Icon/Icon";
 import { Pile, pilePose, pileReserve } from "../PaperStack/Pile";
@@ -38,7 +39,11 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
   const seq = useRef(0);
   const story = stories[index];
   const { read, markRead } = useReadState(date);
-  const open = () => { if (story) { markRead(story.id); navigate(storyHref(story.id)); } };
+  const open = () => {
+    if (!story) return;
+    markRead(story.id);
+    morph("open", () => navigate(storyHref(story.id)));
+  };
 
   const transition = (d: "next" | "prev", release: Release) => {
     const el = cardRef.current;
@@ -68,7 +73,7 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
   };
 
   const { handlers, commit } = useSwipe(cardRef, {
-    onOpen: open, onCommit: transition, prevDragFactor: 0.4,
+    onOpen: open, onCommit: transition, prevDragFactor: 0.4, openAnimation: false,
     canNext: stories.length > 0, canPrev: index > 0, reducedMotion: reduced,
   });
 
@@ -133,7 +138,7 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
         <button type="button" className={styles.arrow} onClick={() => commit("prev")} disabled={index === 0} aria-label={t("reader.prev")}>
           <Icon name="prev" />
         </button>
-        <PaperStack ref={cardRef} className={styles.stack} {...handlers} pile={{ index, total: stories.length }}
+        <PaperStack ref={cardRef} className={styles.stack} {...handlers} style={{ viewTransitionName: VT.sheet }} pile={{ index, total: stories.length }}
           ghost={ghost && {
             key: ghost.key, above: ghost.dir === "next" || reduced, ref: ghostRef,
             content: <StoryCard story={ghost.story} layout="desktop" storyHref={storyHref(ghost.story.id)}
@@ -143,6 +148,8 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
             story={story}
             layout="desktop"
             storyHref={storyHref(story.id)}
+            onOpen={open}
+            morph
             progress={<ProgressDots total={stories.length} current={index} readCount={ids.filter((id) => read.has(id)).length} readIds={read} ids={ids} />}
           />
         </PaperStack>
@@ -159,8 +166,8 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
       {live}
       <div className={styles.deck} style={{ marginBottom: pileReserve(stories.length) }}>
         <Pile index={index} total={stories.length} layout="mobile" className={styles.sheet} />
-        <div ref={cardRef} className={styles.top} {...handlers}>
-          <StoryCard story={story} layout="mobile" storyHref={storyHref(story.id)} />
+        <div ref={cardRef} className={styles.top} {...handlers} style={{ viewTransitionName: VT.sheet }}>
+          <StoryCard story={story} layout="mobile" storyHref={storyHref(story.id)} onOpen={open} morph />
         </div>
         {ghost && (
           <div key={ghost.key} ref={ghostRef} className={styles.ghost} aria-hidden="true" inert

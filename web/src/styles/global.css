@@ -40,3 +40,28 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }
 }
+
+/* ---- Card ⇄ story morph (lib/viewTransition.ts) ---------------------------------------- */
+/* Choreography: the card's text fades out in place, the paper sheet grows into the page while
+   the headline and label glide to their new place, then the story text rises in. Back reverses it.
+   The shell chrome has its own names, so it stays still. */
+@supports (view-transition-name: none) {
+  ::view-transition-group(*) { animation-duration: 460ms; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+  /* The sheet holds only paper (its text is named separately), so stretching it is invisible. */
+  ::view-transition-old(dg-sheet), ::view-transition-new(dg-sheet) { width: 100%; height: 100%; object-fit: fill; }
+  ::view-transition-old(dg-title), ::view-transition-new(dg-title),
+  ::view-transition-old(dg-kicker), ::view-transition-new(dg-kicker) { height: 100%; width: auto; object-fit: contain; object-position: left top; }
+  /* Card and page wrap the headline differently: hand over quickly instead of blending two wraps. */
+  ::view-transition-old(dg-title), ::view-transition-old(dg-kicker) { animation: 140ms ease-in both dg-fade-out; }
+  ::view-transition-new(dg-title), ::view-transition-new(dg-kicker) { animation: 200ms 110ms ease-out both dg-fade-in; }
+  /* Body text: leaving text goes first, arriving text comes once the sheet has (nearly) settled. */
+  ::view-transition-old(dg-card-body), ::view-transition-old(dg-story-body) { animation: 150ms ease-out both dg-fade-out; }
+  ::view-transition-new(dg-story-body) { animation: 340ms 220ms cubic-bezier(.2, .8, .2, 1) both dg-rise; }
+  ::view-transition-new(dg-card-body) { animation: 280ms 240ms ease-out both dg-fade-in; }
+  /* Everything else on the page (pile, pager, banners) simply cross-fades. */
+  ::view-transition-old(root) { animation: 160ms ease-out both dg-fade-out; }
+  ::view-transition-new(root) { animation: 300ms 180ms ease-out both dg-fade-in; }
+}
+@keyframes dg-fade-out { to { opacity: 0; } }
+@keyframes dg-fade-in { from { opacity: 0; } }
+@keyframes dg-rise { from { opacity: 0; transform: translateY(14px); } }

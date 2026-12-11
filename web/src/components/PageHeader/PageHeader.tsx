@@ -7,7 +7,7 @@ export const PageHeader = forwardRef<HTMLButtonElement, {
   wordmark: string; subtitle?: string; date?: string; menuLabel: string; expanded: boolean; onMenu: () => void;
 }>(function PageHeader({ wordmark, subtitle, date, menuLabel, expanded, onMenu }, ref) {
   return (
-    <header className={styles.header}>
+    <header className={styles.header} style={{ viewTransitionName: "dg-header" }}>
       <button ref={ref} type="button" className={styles.trigger} aria-label={menuLabel} aria-expanded={expanded} aria-controls="menu-panel" onClick={onMenu}>
         <Icon name="menu" size={20} />
       </button>

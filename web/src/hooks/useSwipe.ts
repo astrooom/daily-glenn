@@ -10,7 +10,9 @@ export interface SwipeOptions {
   reducedMotion: boolean;
   commitRatio?: number;         // share of width that commits (SPEC: 30%)
   flickVelocity?: number;       // px/ms that commits regardless of distance
-  prevDragFactor?: number;      // how far the card follows a "previous" drag (1 = with the finger)
+  prevDragFactor?: number;
+  /** false: swipe-up opens straight away (the caller animates, e.g. a view transition). */
+  openAnimation?: boolean;      // how far the card follows a "previous" drag (1 = with the finger)
   /** Take over next/prev transitions (e.g. a two-layer card stack). Gets where the card was released. */
   onCommit?: (dir: "next" | "prev", release: Release) => void;
 }
@@ -62,6 +64,7 @@ export function useSwipe(ref: RefObject<HTMLElement | null>, o: SwipeOptions) {
       return onCommit(dir, { from: el?.style.transform || "none", dx: 0, velocity: 0, ...release });
     }
     if (!el) return cb?.();
+    if (dir === "open" && opts.current.openAnimation === false) return cb?.();
     el.getAnimations().forEach((a) => a.finish());
     if (dir === "prev") {
       set("", "");

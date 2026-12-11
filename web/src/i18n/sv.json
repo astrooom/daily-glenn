@@ -91,8 +91,6 @@
   "settings.notificationsHelp": "Välj vilka aviseringar du vill få",
   "settings.notify.daily": "Daglig avisering",
   "settings.notify.none": "Ingen",
-  "settings.notify.email": "Påminnelse via e-post",
-  "settings.notify.sms": "Påminnelse via sms",
   "settings.notify.push": "Avisering",
   "settings.comingSoon": "Kommer snart: sparas på den här enheten, inget skickas än.",
   "settings.reading": "LÄSNING",

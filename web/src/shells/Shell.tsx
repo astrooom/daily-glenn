@@ -37,13 +37,13 @@ export function Shell({ children, bare = false }: { children: ReactNode; bare?: 
     return (
       <div className={styles.desktop}>
         {skip}
-        <aside className={styles.rail}>
+        <aside className={styles.rail} style={{ viewTransitionName: "dg-rail" }}>
           <Masthead />
           <nav aria-label={t("nav.label")} className={styles.nav}><NavItems /></nav>
           <EditionSelector />
         </aside>
         <div className={styles.stage}>
-          <div className={styles.utility}>
+          <div className={styles.utility} style={{ viewTransitionName: "dg-utility" }}>
             <button type="button" className={styles.print} onClick={() => window.print()}>
               <Icon name="print" size={22} /> {t("util.print")}
             </button>

@@ -4,24 +4,17 @@
 
 const STEP = 4;        // px of edge showing per sheet near the top…
 const DEEP_STEP = 2;   // …and per sheet further down, so a 15-story pile stays modest
-const FULL_STEPS = 6;
+const FULL_STEPS = 5;
 
 /** How far below the top card a sheet at this depth sits (depth 1 = next story). */
 export const pileDrop = (depth: number) =>
   depth <= FULL_STEPS ? Math.max(0, depth) * STEP : FULL_STEPS * STEP + (depth - FULL_STEPS) * DEEP_STEP;
 
-// Hand-stacked, not random: a fixed tilt and sideways nudge per story (MAX_STORIES = 15).
-const TILT = [-1.1, 0.5, -0.7, 0.9, -1.4, 0.3, -0.5, 1.1, -0.9, 0.6, -1.2, 0.4, -0.3, 0.8, -1.0];
-const NUDGE = [-2, 3, 1, -3, 2, -1, 4, -2, 0, 3, -4, 1, -1, 2, -3];
-
 export type PileLayout = "desktop" | "mobile";
 
-/** Transform of the sheet for story `storyIndex` when it lies `depth` places under the top card. */
-export function pilePose(layout: PileLayout, depth: number, storyIndex: number): string {
-  if (depth <= 0) return "none";
-  const k = storyIndex % TILT.length;
-  if (layout === "mobile") return `translate(${NUDGE[k] / 2}px, ${pileDrop(depth)}px)`;
-  return `translate(${NUDGE[k]}px, ${pileDrop(depth)}px) rotate(${TILT[k]}deg)`;
+/** Transform of a sheet lying `depth` places under the top card: squared up, like the edge of a ream. */
+export function pilePose(_layout: PileLayout, depth: number, _storyIndex: number): string {
+  return depth <= 0 ? "none" : `translateY(${pileDrop(depth)}px)`;
 }
 
 /** Space to keep free under the top card for a whole edition, so the page never moves as the pile thins. */

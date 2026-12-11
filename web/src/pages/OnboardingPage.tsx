@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ControlButton } from "../components/ControlButton/ControlButton";
 import { Icon } from "../components/Icon/Icon";
+import { Pile, pileReserve } from "../components/PaperStack/Pile";
 import { ReadingSettings } from "../components/ReadingSettings/ReadingSettings";
 import { useReducedMotion } from "../hooks/useMediaQuery";
 import { useSwipe } from "../hooks/useSwipe";
@@ -63,6 +64,9 @@ export function OnboardingPage() {
           <h1 id="onb-title" ref={headingRef} tabIndex={-1} className={styles.title}>{t("onb.title")}</h1>
           <p className={styles.intro}>{t("onb.intro")}</p>
           {progress}
+          {/* Same paper pile as the reader: one sheet per topic still to come. */}
+          <div className={styles.deck} style={{ marginBottom: pileReserve(total) }}>
+          <Pile index={step} total={total} layout="mobile" className={styles.pileSheet} />
           <div ref={cardRef} className={styles.card} {...handlers}>
             <h2 className={styles.topic}>{topic[lang]}</h2>
             <p className={styles.desc}>{t(`topic.${topic.key}.desc`)}</p>
@@ -71,6 +75,7 @@ export function OnboardingPage() {
               <p className={styles.ex1}>{t(`topic.${topic.key}.ex1`)}</p>
               <p className={styles.ex2}>{t(`topic.${topic.key}.ex2`)}</p>
             </div>
+          </div>
           </div>
           <div className={styles.choices} role="radiogroup" aria-label={topic[lang]}>
             {(["more", "less"] as const).map((v) => {

@@ -12,8 +12,6 @@ export interface Settings {
   // Desktop-only design items: stored locally, nothing is sent (SPEC 7.6)
   summary: "daily" | "weekly";
   notify: "daily" | "none";
-  email: boolean;
-  sms: boolean;
   push: boolean;
 }
 
@@ -24,7 +22,7 @@ export function browserLang(): Lang {
 
 export const defaultSettings = (): Settings => ({
   lang: browserLang(), textSize: "standard", lineSpacing: "comfortable", font: "standard", colorBlind: false,
-  summary: "daily", notify: "daily", email: true, sms: false, push: true,
+  summary: "daily", notify: "daily", push: true,
 });
 
 const DEFAULTS = defaultSettings();

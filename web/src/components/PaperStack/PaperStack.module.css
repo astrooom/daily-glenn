@@ -14,6 +14,9 @@
 /* Reader pile: one sheet per story still to come; each moves up a step when the top card leaves */
 .pile { position: absolute; inset: 0; z-index: -1; transition: transform 380ms cubic-bezier(.2,.8,.2,1); }
 .pile:first-child { box-shadow: var(--shadow-paper); }
+/* Pile sheets are plain paper edges: one thin rule each, the double keyline is only on the front sheet. */
+.pile { border-width: 1px; background: var(--color-sheet); }
+.pile::before, .pile::after { display: none; }
 .front {
   position: relative; background: var(--color-sheet); box-shadow: var(--shadow-paper);
   touch-action: pan-y; will-change: transform; z-index: 1;

@@ -14,7 +14,7 @@ export function LanguageToggle() {
             lang={l}
             className={`${styles.btn} ${lang === l ? styles.on : ""}`}
             aria-pressed={lang === l}
-            aria-label={l === "en" ? "English" : "Svenska"}
+            aria-label={l === "en" ? "EN, English" : "SV, Svenska"}
             onClick={() => settingsApi.update({ lang: l })}
           >
             {l.toUpperCase()}

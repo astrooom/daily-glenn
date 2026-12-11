@@ -24,7 +24,7 @@ export function EditionSelector({ onNavigate }: { onNavigate?: () => void }) {
               variant="chip"
               state={d === activeDate ? "selected" : "default"}
               aria-pressed={d === activeDate}
-              aria-label={available ? longDate(d, lang) : t("edition.notAvailable", { date: longDate(d, lang) })}
+              aria-label={`${label}, ${available ? longDate(d, lang) : t("edition.notAvailable", { date: longDate(d, lang) })}`}
               disabled={!available}
               onClick={() => { navigate(d === today ? "/" : `/edition/${d}`); onNavigate?.(); }}
             >

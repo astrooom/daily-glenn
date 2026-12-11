@@ -3,7 +3,7 @@ COMPOSE := docker compose
 RUN     := $(COMPOSE) run --rm pipeline
 DATE    ?=
 
-.PHONY: help setup build up down restart status logs ingest edition backup check-llm agy-login test test-pipeline test-web dev web-build preview inspect psql restore
+.PHONY: help setup build up down restart status logs ingest edition backup check-llm agy-login test test-pipeline test-web dev web-build preview inspect psql restore screenshots check-ui
 
 help:            ## Show this help
 	@grep -E '^[a-z-]+:.*##' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  make %-14s %s\n", $$1, $$2}'
@@ -70,3 +70,15 @@ web-build:       ## Build the site into web/dist
 
 preview: web-build  ## Serve web/dist + editions on 127.0.0.1:$PREVIEW_PORT (local only)
 	$(COMPOSE) --profile preview up -d preview
+
+screenshots:     ## Screenshot every screen at 393x852, 1280x720, 1440x900 into design-refs/shots (needs `make dev`)
+	mkdir -p design-refs/shots .cache/playwright
+	docker run --rm --network host --user $$(id -u):$$(id -g) -e HOME=/work -e BASE_URL=$(or $(BASE_URL),http://127.0.0.1:5173/daily-glenn/) \
+	  -v $(CURDIR)/.cache/playwright:/work -v $(CURDIR)/web/scripts:/scripts:ro -v $(CURDIR)/design-refs/shots:/out -w /work \
+	  mcr.microsoft.com/playwright:v1.66.0-noble sh -c 'npm i --silent playwright@1.66.0 >/dev/null 2>&1; cp /scripts/screenshots.mjs . && node screenshots.mjs'
+
+check-ui:        ## Swipe, keyboard, reduced-motion and settings checks against the dev server (needs `make dev`)
+	mkdir -p .cache/playwright
+	docker run --rm --network host --user $$(id -u):$$(id -g) -e HOME=/work -e BASE_URL=$(or $(BASE_URL),http://127.0.0.1:5173/daily-glenn/) \
+	  -v $(CURDIR)/.cache/playwright:/work -v $(CURDIR)/web/scripts:/scripts:ro -w /work \
+	  mcr.microsoft.com/playwright:v1.66.0-noble sh -c 'npm i --silent playwright@1.66.0 >/dev/null 2>&1; cp /scripts/interactions.mjs . && node interactions.mjs'

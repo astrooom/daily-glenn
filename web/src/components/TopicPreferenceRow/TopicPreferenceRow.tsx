@@ -12,7 +12,7 @@ export function TopicPreferenceRow({ topic, name, value, onChange, layout }: {
   return (
     <div className={`${styles.row} ${styles[layout]}`}>
       <div className={styles.text}>
-        <h3 className={styles.name}>{name}</h3>
+        <h2 className={styles.name}>{name}</h2>
         <p className={styles.desc}>{t(`topic.${topic}.desc`)}</p>
       </div>
       <SegmentedControl

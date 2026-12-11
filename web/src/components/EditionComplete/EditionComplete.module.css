@@ -1,0 +1,7 @@
+.card {
+  display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center;
+  background: var(--color-sheet); border: 1px solid var(--color-rule); padding: var(--space-6) var(--space-4);
+  font-size: var(--fs-body); line-height: var(--lh-m-body); width: 100%; max-width: 520px; margin: 0 auto;
+}
+.title { font-family: var(--font-headline); font-weight: 700; font-size: var(--fs-m-headline); }
+.card button { background: var(--color-selected); }

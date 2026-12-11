@@ -1,0 +1,3 @@
+.preview { background: var(--color-selected); border: 1px solid var(--color-rule); padding: var(--space-5) var(--space-3); }
+.label { font-size: var(--fs-tiny); font-weight: 700; text-transform: uppercase; color: var(--color-muted); margin-bottom: var(--space-2); }
+.text { font-size: var(--fs-m-body); line-height: var(--lh-m-body); }

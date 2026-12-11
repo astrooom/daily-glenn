@@ -1,0 +1,19 @@
+.stack { position: relative; isolation: isolate; }
+.sheet {
+  background: var(--color-paper);
+  border: 1.4px solid var(--color-border);
+  border-radius: var(--radius-paper);
+}
+/* Double keyline: outer at 5.6px, inner at 10.6px */
+.sheet::before, .sheet::after { content: ""; position: absolute; pointer-events: none; border: 1.4px solid var(--color-border); }
+.sheet::before { inset: 5.6px; border-radius: 4px; }
+.sheet::after { inset: 10.6px; border-width: 1.1px; border-radius: 1px; }
+.back, .middle { position: absolute; inset: 0; z-index: -1; }
+.back { transform: rotate(-3.1deg) translate(-6px, -10px) scale(1.01); box-shadow: var(--shadow-paper); }
+.middle { transform: rotate(-2.1deg) translate(4px, -14px); }
+.front {
+  position: relative; background: var(--color-sheet); box-shadow: var(--shadow-paper);
+  touch-action: pan-y; will-change: transform;
+}
+.content { position: relative; z-index: 1; padding: calc(10.6px + var(--space-5)) calc(10.6px + var(--space-5)); }
+@media (max-width: 1023px) { .back, .middle { display: none; } }

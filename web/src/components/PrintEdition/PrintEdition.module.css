@@ -1,0 +1,6 @@
+.print { display: none; }
+.masthead { font-family: var(--font-masthead); font-weight: 900; font-size: var(--type-masthead-size); }
+.date { font-weight: 700; border-bottom: 2px solid var(--color-ink); padding-bottom: 6px; margin-bottom: 12px; }
+.story { break-inside: avoid; padding: 8px 0; border-bottom: 1px solid var(--color-rule); }
+.story h2 { font-family: var(--font-headline); font-size: 1.15rem; }
+.sources { color: var(--color-muted); font-size: 0.8rem; }

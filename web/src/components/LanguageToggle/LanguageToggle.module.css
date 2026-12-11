@@ -1,0 +1,5 @@
+.toggle { display: inline-flex; align-items: center; }
+.item { display: inline-flex; align-items: center; }
+.sep { color: var(--color-rule); padding: 0 2px; }
+.btn { background: none; border: 0; min-width: var(--touch); min-height: var(--touch); cursor: pointer; font-size: var(--fs-label); color: var(--color-muted); }
+.on { color: var(--color-ink); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }

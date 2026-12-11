@@ -1,0 +1,10 @@
+.item {
+  display: flex; align-items: center; gap: var(--space-3);
+  min-height: 42px; padding: 0 var(--space-2);
+  border-radius: 6px;
+  text-decoration: none;
+  font-family: var(--font-body); font-weight: var(--type-control-weight);
+  font-size: var(--fs-control); line-height: var(--type-control-line);
+}
+.item:hover { background: var(--color-selected); }
+.selected { background: var(--color-selected); font-weight: 700; }

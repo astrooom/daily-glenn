@@ -1,0 +1,133 @@
+/*
+ * The Daily Glenn design tokens. The ONLY place hex values and font sizes may appear.
+ *
+ * Section 1 mirrors Figma variables/styles from the token board (node 538:89) and is rewritten by
+ * `node tools/sync-tokens.mjs` (see docs/figma-map.md). Section 2 holds our own additions and is
+ * preserved by the sync script.
+ */
+
+/* === FIGMA:BEGIN (generated from 538:89, do not edit by hand) === */
+:root {
+  --color-paper: #f8f5eb;
+  --color-sheet: #faf7ec;
+  --color-ink: #201e1a;
+  --color-border: #58554b;
+  --color-rule: #c7c0b0;
+  --color-selected: #eae4d7;
+  --color-muted: #5e594e;
+  --color-blue: #244761;
+  --color-red: #8d2a43;
+  --color-purple: #7d256b;
+  --color-gold: #dac385;
+  --color-white: #ffffff;
+
+  --type-masthead-family: "Source Serif 4";
+  --type-masthead-weight: 900;
+  --type-masthead-size: 3rem;        /* 48px */
+  --type-masthead-line: 0.9583;      /* 46/48 */
+
+  --type-headline-family: "Source Serif 4";
+  --type-headline-weight: 700;
+  --type-headline-size: 2rem;        /* 32px */
+  --type-headline-line: 1.0313;      /* 33/32 */
+
+  --type-body-family: "Roboto Condensed";
+  --type-body-weight: 400;
+  --type-body-size: 1rem;            /* 16px */
+  --type-body-line: 1.1875;          /* 19/16 */
+
+  --type-label-family: "Roboto Condensed";
+  --type-label-weight: 700;
+  --type-label-size: 0.875rem;       /* 14px */
+  --type-label-line: 1.1429;         /* 16/14 */
+
+  --type-tiny-family: "Roboto Condensed";
+  --type-tiny-weight: 700;
+  --type-tiny-size: 0.6875rem;       /* 11px */
+  --type-tiny-line: 1.1818;          /* 13/11 */
+
+  --type-control-family: "Roboto Condensed";
+  --type-control-weight: 500;
+  --type-control-size: 1rem;         /* 16px */
+  --type-control-line: 1.125;        /* 18/16 */
+
+  --radius-paper: 12px;
+  --radius-control: 7px;
+  --shadow-paper: 0 6px 13px 0 #29241a3b;
+}
+/* === FIGMA:END === */
+
+/* === OURS:BEGIN (preserved by sync-tokens) === */
+:root {
+  /* Rhythm (Figma board text, not variables) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --rail-width: 242px;
+  --inset: 28px;
+  --page-pad-mobile: 16px;            /* change note 473:577 */
+  --stage-max: 1040px;
+  --touch: 44px;
+
+  /* Reading settings (SPEC 7.6) — set on <html> by the app */
+  --font-scale: 1;
+  --line-scale: 1;
+  --letter-spacing: 0;
+  --font-headline: var(--type-headline-family), "Source Serif Pro", Georgia, serif;
+  --font-masthead: var(--type-masthead-family), "Source Serif Pro", Georgia, serif;
+  --font-body: var(--type-body-family), "Roboto Condensed", "Arial Narrow", system-ui, sans-serif;
+
+  /* Mobile sizes measured from the mobile components (275:321, 450:860); see Design question 1 */
+  --type-m-headline-size: 1.5625rem;  /* 25px */
+  --type-m-headline-line: 1.16;       /* 29/25 */
+  --type-m-body-size: 1.0625rem;      /* 17px */
+  --type-m-body-line: 1.45;
+  --type-m-label-size: 0.75rem;       /* 12px */
+  --type-m-title-size: 1.375rem;      /* 22px page titles */
+
+  /* Semantic states. Colour-blind mode swaps red/green for blue/orange (SPEC 7.6). */
+  --color-positive: #2f6b3c;          /* AA on paper: 5.85:1 */
+  --color-negative: var(--color-red);
+  --color-cb-positive: #244761;       /* = Color/Blue */
+  --color-cb-negative: #a04d00;       /* AA on paper: 5.41:1, on selected 4.66:1 */
+  --color-focus: var(--color-blue);
+  --color-backdrop: #201e1a66;
+  --color-button-dark: var(--color-ink);
+  --color-on-dark: var(--color-sheet);
+  --shadow-card: 0 4px 6px 0 #1a1f1a12;
+
+  /* Derived sizes: every font size goes through --font-scale, every line-height through --line-scale */
+  --fs-masthead: calc(var(--type-masthead-size) * var(--font-scale));
+  --fs-headline: calc(var(--type-headline-size) * var(--font-scale));
+  --fs-body: calc(var(--type-body-size) * var(--font-scale));
+  --fs-label: calc(var(--type-label-size) * var(--font-scale));
+  --fs-tiny: calc(var(--type-tiny-size) * var(--font-scale));
+  --fs-control: calc(var(--type-control-size) * var(--font-scale));
+  --fs-m-headline: calc(var(--type-m-headline-size) * var(--font-scale));
+  --fs-m-body: calc(var(--type-m-body-size) * var(--font-scale));
+  --fs-m-label: calc(var(--type-m-label-size) * var(--font-scale));
+  --fs-m-title: calc(var(--type-m-title-size) * var(--font-scale));
+  --lh-headline: calc(var(--type-headline-line) * var(--line-scale));
+  --lh-body: calc(var(--type-body-line) * var(--line-scale));
+  --lh-m-body: calc(var(--type-m-body-line) * var(--line-scale));
+  --lh-m-headline: calc(var(--type-m-headline-line) * var(--line-scale));
+}
+
+:root[data-text-size="large"] { --font-scale: 1.15; }
+:root[data-text-size="xlarge"] { --font-scale: 1.3; }
+:root[data-line-spacing="spacious"] { --line-scale: 1.3; }
+:root[data-font="lexend"] {
+  --font-headline: "Lexend", system-ui, sans-serif;
+  --font-masthead: "Lexend", system-ui, sans-serif;
+  --font-body: "Lexend", system-ui, sans-serif;
+  --letter-spacing: 0.02em;
+}
+:root[data-colorblind="on"] {
+  --color-positive: var(--color-cb-positive);
+  --color-negative: var(--color-cb-negative);
+  --color-red: var(--color-cb-negative);   /* outlet badges: red → orange */
+}
+/* === OURS:END === */

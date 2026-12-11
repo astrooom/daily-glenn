@@ -1,0 +1,20 @@
+.root { position: fixed; inset: 0; z-index: 50; }
+.backdrop { position: absolute; inset: 0; background: var(--color-backdrop); animation: fade 0.2s ease-out; }
+.panel {
+  position: absolute; inset: 0 auto 0 0; width: min(85vw, 320px);
+  background: var(--color-paper); padding: var(--space-6) var(--page-pad-mobile) var(--space-5);
+  display: flex; flex-direction: column; overflow-y: auto;
+  animation: slide 0.24s cubic-bezier(.2,.8,.2,1);
+}
+.close {
+  position: absolute; top: var(--space-3); right: var(--space-3);
+  width: var(--touch); height: var(--touch); display: inline-flex; align-items: center; justify-content: center;
+  background: none; border: 1.4px solid var(--color-ink); border-radius: 50%; cursor: pointer;
+}
+.title { font-family: var(--font-headline); font-weight: 700; font-size: var(--fs-m-headline); }
+.subtitle { font-size: var(--fs-label); padding-bottom: var(--space-4); border-bottom: 1px solid var(--color-rule); }
+.nav { display: flex; flex-direction: column; gap: var(--space-1); padding-top: var(--space-4); }
+.footer { margin-top: auto; padding-top: var(--space-6); }
+@keyframes slide { from { transform: translateX(-100%); } }
+@keyframes fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .panel, .backdrop { animation: fade 0.15s; } }

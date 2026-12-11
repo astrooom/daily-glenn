@@ -1,0 +1,9 @@
+.header { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3) 0; border-bottom: 1px solid var(--color-rule); }
+.trigger {
+  width: var(--touch); height: var(--touch); flex: none; display: inline-flex; align-items: center; justify-content: center;
+  background: var(--color-selected); border: 1px solid var(--color-border); border-radius: 4px; cursor: pointer;
+}
+.brand { flex: 1; min-width: 0; }
+.wordmark { font-family: var(--font-headline); font-weight: 700; font-size: calc(var(--fs-body) * 1.25); line-height: 1.1; }
+.subtitle { font-size: var(--fs-tiny); font-weight: 400; color: var(--color-muted); }
+.date { font-size: var(--fs-tiny); font-weight: 600; white-space: nowrap; }

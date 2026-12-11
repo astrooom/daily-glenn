@@ -1,0 +1,9 @@
+.row { display: flex; gap: var(--space-3); }
+.grid { flex-direction: column; padding: 0 var(--space-5) var(--space-4) 0; }
+.list { align-items: center; justify-content: space-between; padding: var(--space-2) 0; border-top: 1px solid var(--color-rule); }
+.text { min-width: 0; }
+.name { font-family: var(--font-body); font-weight: 700; font-size: calc(var(--fs-body) * 1.4); line-height: 1.15; }
+.list .name { font-size: var(--fs-m-body); font-weight: 600; }
+.desc { font-size: var(--fs-body); line-height: var(--lh-body); }
+.list .desc { font-size: var(--fs-m-label); color: var(--color-muted); }
+.grid > :last-child { align-self: flex-start; }

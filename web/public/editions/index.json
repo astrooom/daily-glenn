@@ -1,0 +1,11 @@
+{
+ "generated_at": "2026-12-11T05:30:00+00:00",
+ "editions": [
+  {
+   "date": "sample",
+   "file": "sample-edition.json",
+   "published_at": "2026-12-11T06:00:00Z",
+   "story_count": 10
+  }
+ ]
+}

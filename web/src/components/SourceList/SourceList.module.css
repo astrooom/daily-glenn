@@ -1,0 +1,16 @@
+.list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+.item { display: flex; align-items: flex-start; gap: var(--space-2); position: relative; }
+.num {
+  flex: none; width: 20px; height: 20px; border-radius: 50%; background: var(--color-selected);
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: var(--fs-tiny); font-weight: 700;
+}
+.link { flex: 1; min-width: 0; text-decoration: none; display: flex; flex-direction: column; gap: 2px; min-height: 24px; }
+.link::after { content: ""; position: absolute; inset: -6px 0; } /* whole row is the target, ≥ 44px tall incl. gap */
+.link:hover .outlet, .link:focus-visible .outlet { text-decoration: underline; }
+.outlet { font-size: var(--fs-label); line-height: 1.4; }
+.title { font-size: var(--fs-m-body); line-height: var(--lh-m-body); }
+.time { font-size: var(--fs-label); color: var(--color-muted); }
+.ext { margin-top: -2px; }
+.box .item { padding: var(--space-2) 0; border-top: 1px solid var(--color-rule); }
+.box .item:first-child { border-top: 0; }

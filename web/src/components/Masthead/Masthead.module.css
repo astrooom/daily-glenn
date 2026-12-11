@@ -1,0 +1,14 @@
+.masthead { padding-bottom: var(--space-4); border-bottom: 1px solid var(--color-rule); }
+.title {
+  display: flex; flex-direction: column;
+  font-family: var(--font-masthead); font-weight: var(--type-masthead-weight);
+  font-size: calc(var(--type-masthead-size) * 0.92); line-height: var(--type-masthead-line);
+  letter-spacing: -0.01em;
+}
+.row { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-2); }
+.tram { mix-blend-mode: multiply; margin-bottom: -18px; }
+.tagline {
+  margin-top: var(--space-1);
+  font-family: var(--font-headline); font-size: calc(var(--type-body-size) * 1.12); line-height: 1.1;
+  max-width: 150px;
+}

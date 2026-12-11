@@ -1,0 +1,49 @@
+# Secrets and local config — this repo is PUBLIC
+.env
+.env.*
+!.env.example
+deploy/secrets/
+*.pem
+*.key
+id_*
+!id_*.pub.example
+
+# Databases and backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+backups/
+
+# CLI logins (never commit)
+.gemini/
+.antigravity/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / web
+node_modules/
+dist/
+.vite/
+coverage/
+playwright-report/
+test-results/
+
+# Logs and caches
+*.log
+logs/
+.cache/
+models-cache/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/

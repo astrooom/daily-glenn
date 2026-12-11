@@ -67,5 +67,8 @@ No backfill of days before collection started: RSS only lists recent items. AB, 
 ## D-009 "Less" does not lower a topic
 Chosen by Olle on 2026-12-11. Only "More" changes ranking (+1.1). "Less" is stored and shown, but on purpose has no effect, so important stories still reach everyone regardless of topic choices. Not a bug.
 
+## D-010 A story counts as read when you move past it
+Chosen by Olle on 2026-12-11, replacing SPEC 7.4's "2 seconds as the active card". A story is marked read when you go to the next card (swipe, button or key, including the last card) or open it. Time spent on a card doesn't count. Going back doesn't unmark anything.
+
 ## Feed validation (first run, 2026-12-11)
 All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

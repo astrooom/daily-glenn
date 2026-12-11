@@ -53,6 +53,15 @@ for (const reduced of [false, true]) {
   const q = await d.newPage();
   await q.goto(BASE + "#/"); await q.waitForLoadState("networkidle"); await q.waitForTimeout(800);
   await q.locator("article").first().focus().catch(() => {});
+  if (!reduced) {
+    // Read state: lingering doesn't count, moving past does.
+    await q.waitForTimeout(2500);
+    const before = await q.getByText(/of 7 articles read/).first().textContent();
+    await q.keyboard.press("ArrowRight"); await q.waitForTimeout(600);
+    const after = await q.getByText(/of 7 articles read/).first().textContent();
+    await q.keyboard.press("ArrowLeft"); await q.waitForTimeout(600);
+    check(`[${tag}] story counts as read only after moving past it`, before === "0 of 7 articles read" && after === "1 of 7 articles read", `${before} → ${after}`);
+  }
   await q.keyboard.press("ArrowRight"); await q.waitForTimeout(600);
   check(`[${tag}] desktop → key`, (await position(q)) === "Story 2 of 7", await position(q));
   await q.keyboard.press("ArrowLeft"); await q.waitForTimeout(600);

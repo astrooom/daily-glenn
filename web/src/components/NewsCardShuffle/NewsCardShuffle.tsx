@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useReducedMotion } from "../../hooks/useMediaQuery";
-import { useMarkReadAfter, useReadState } from "../../hooks/useReadState";
+import { useReadState } from "../../hooks/useReadState";
 import { useSwipe, type Release } from "../../hooks/useSwipe";
 import type { RankedStory } from "../../lib/ranking";
 import { useApp } from "../../state/AppContext";
@@ -38,7 +38,6 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
   const seq = useRef(0);
   const story = stories[index];
   const { read, markRead } = useReadState(date);
-  useMarkReadAfter(story?.id, markRead);
   const open = () => { if (story) { markRead(story.id); navigate(storyHref(story.id)); } };
 
   const transition = (d: "next" | "prev", release: Release) => {
@@ -47,6 +46,8 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
     el?.getAnimations().forEach((a) => a.finish());
     ghostRef.current?.getAnimations().forEach((a) => a.finish());
     if (d === "prev" && index === 0) return;
+    // A story counts as read once you move past it (or open it), not by time on screen (DECISIONS D-010).
+    if (d === "next" && story) markRead(story.id);
     if (d === "next" && index >= stories.length - 1) {
       // Last card: throw it off, then show the "edition complete" page.
       if (!el || reduced) return navigate(doneHref);

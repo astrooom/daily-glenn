@@ -14,7 +14,7 @@
 .arrow:disabled { opacity: 0.3; cursor: default; }
 .keys { grid-column: 2; text-align: center; font-size: var(--fs-tiny); color: var(--color-muted); margin-top: var(--space-2); }
 
-/* Mobile deck: the cards beneath show as offset sheets (450:608 states) */
+/* Mobile deck: one thin sheet edge per story still to come (after the 450:608 states) */
 .mobile { display: flex; flex-direction: column; gap: var(--space-3); }
 :global(body) { overflow-x: clip; } /* a thrown card must never cause sideways scrolling */
 .deck { position: relative; isolation: isolate; }
@@ -22,10 +22,10 @@
 .ghost { position: absolute; top: 0; left: 0; right: 0; pointer-events: none; will-change: transform, opacity; filter: drop-shadow(var(--shadow-card)); }
 .sheet {
   position: absolute; left: 0; right: 0; top: 0; bottom: 0;
-  background: var(--color-sheet); border: 1px solid var(--color-border); border-radius: 2px; opacity: 0.75;
+  background: var(--color-sheet); border: 1px solid var(--color-border); border-radius: 2px;
+  transition: transform 380ms cubic-bezier(.2,.8,.2,1);
 }
-.sheet1 { transform: translateY(10px); z-index: 1; }
-.sheet2 { transform: translateY(20px); z-index: 0; }
+@media (prefers-reduced-motion: reduce) { .sheet { transition: none; } }
 .buttons { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
 .navBtn {
   width: var(--touch); height: var(--touch); flex: none; display: inline-flex; align-items: center; justify-content: center;

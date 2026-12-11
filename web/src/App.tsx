@@ -36,7 +36,7 @@ function FocusOnNavigate() {
 
 export function App() {
   return (
-    <HashRouter>
+    <HashRouter useTransitions={false} /* route changes must render synchronously inside view transitions (lib/viewTransition.ts) */>
       <AppProvider>
         <FirstVisit />
         <FocusOnNavigate />

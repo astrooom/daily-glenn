@@ -59,5 +59,10 @@ The model returns `{"stories": [...]}` instead of a bare array, because `--json-
 ## D-007 Ranking tests live with the ranking code
 SPEC §10 lists the §6 ranking cases under pipeline tests, but ranking runs in the browser (`web/src/lib/ranking.ts`). Its cases are tested with vitest (`make test-web`); `make test` runs both suites.
 
+## D-008 At most 15 stories per edition; no backfill
+Chosen by Olle on 2026-12-11 (SPEC §11 open decision 5). `MAX_STORIES` is 15 in `web/src/lib/ranking.config.ts`; the 30% local share and "a local story in the first 3 cards" still apply, so 15 means about 4–5 local stories. The reader doesn't loop: after the last card comes the "edition complete" page.
+
+No backfill of days before collection started: RSS only lists recent items. AB, Expressen, GP and SvD keep about 10 hours, so 9–10 Dec would have been thin, mostly-SVT editions. The 11 Dec and 12 Dec editions are missing some outlets for the same reason; editions from 13 Dec onward cover all 10 feeds.
+
 ## Feed validation (first run, 2026-12-11)
 All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

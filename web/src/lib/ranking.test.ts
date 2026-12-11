@@ -40,7 +40,7 @@ describe("rankStories", () => {
   it("uses the fixed local share and does not pad a short side", () => {
     const nat = Array.from({ length: 20 }, () => story(4));
     const loc = Array.from({ length: 10 }, () => story(3, "society", "local"));
-    const out = rankStories([...nat, ...loc], new Set());
+    const out = rankStories([...nat, ...loc], new Set(), { ...RANKING, MAX_STORIES: 50 });
     // eligible 30 → N=30, local slots round(9)=9, national 21 → only 20 exist, not padded
     expect(out.filter((s) => s.scope === "local")).toHaveLength(9);
     expect(out.filter((s) => s.scope === "national")).toHaveLength(20);
@@ -52,7 +52,7 @@ describe("rankStories", () => {
     const loc = Array.from({ length: 40 }, () => story(4, "society", "local"));
     const out = rankStories([...nat, ...loc], new Set());
     expect(out).toHaveLength(RANKING.MAX_STORIES);
-    expect(out.filter((s) => s.scope === "local")).toHaveLength(15);
+    expect(out.filter((s) => s.scope === "local")).toHaveLength(Math.round(RANKING.MAX_STORIES * RANKING.LOCAL_SHARE));
   });
 
   it("orders ties by source count", () => {

@@ -13,6 +13,13 @@ const out = {
     .filter((f) => f.enabled)
     .map(({ id, name, short, badge_color, scope }) => ({ id, name, short, badge_color, scope })),
   edition: { time: cfg.schedule.edition_time, delayHours: cfg.edition.delay_hours, timezone: cfg.timezone },
+  // Shown on "How we choose" so the explanation always matches the real scoring.
+  scoring: {
+    wCoverage: cfg.scoring.w_coverage,
+    wImpact: cfg.scoring.w_impact,
+    coverageNational: cfg.scoring.coverage_national,
+    coverageLocal: cfg.scoring.coverage_local,
+  },
 };
 mkdirSync(resolve(here, "../src/generated"), { recursive: true });
 writeFileSync(resolve(here, "../src/generated/config.json"), JSON.stringify(out, null, 2) + "\n");

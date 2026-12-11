@@ -1,5 +1,6 @@
 import generated from "../generated/config.json";
 import { PaperStack } from "../components/PaperStack/PaperStack";
+import { ScoreGuide } from "../components/ScoreGuide/ScoreGuide";
 import { SourceBadge } from "../components/SourceBadge/SourceBadge";
 import { useIsDesktop } from "../hooks/useMediaQuery";
 import { EDITION_TIME } from "../lib/dates";
@@ -52,6 +53,7 @@ export function HowWeChoosePage() {
             <h1 className={styles.dTitle}>{t("how.title")}</h1>
             <p className={styles.dIntro}>{t("how.intro")}</p>
             {sections}
+            <ScoreGuide />
           </div>
           {sources}
         </div>
@@ -64,6 +66,7 @@ export function HowWeChoosePage() {
       <h1 className={styles.mTitle}>{t("how.mobileTitle")}</h1>
       <hr className={styles.rule} />
       {sections}
+      <ScoreGuide />
       <div className={styles.infoBox}>
         <p className={styles.boxTitle}>{t("how.boxTitle", { time: EDITION_TIME })}</p>
         <p className={styles.boxMeta}>{t("how.boxBody")}</p>

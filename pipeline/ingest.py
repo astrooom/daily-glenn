@@ -19,7 +19,7 @@ import feedparser
 import httpx
 
 from config import Config, Feed, load_config
-from db import insert_articles_ignore_duplicates, session_scope
+from db import claim_for_local_feed, insert_articles_ignore_duplicates, session_scope
 from models import FeedState
 from runlog import run_logged
 
@@ -179,14 +179,19 @@ def ingest(cfg: Config, validate: bool = False) -> dict:
             state.last_status = "ok" + (" (malformed xml)" if res.bozo else "")
             state.last_item_count = len(res.rows)
             inserted = insert_articles_ignore_duplicates(s, res.rows)
+            claimed = 0
+            if feed.scope == "local" and feed.brand:
+                national = [f.id for f in cfg.feeds if f.brand == feed.brand and f.scope == "national"]
+                claimed = claim_for_local_feed(s, res.rows, feed.id, national)
             totals["items"] += len(res.rows)
             totals["inserted"] += inserted
             totals["excluded"].update(res.excluded)
             if not res.rows:
                 totals["problems"].append(f"{feed.id}: feed returned no usable items ({feed.url})")
             log.info(
-                "feed=%s items=%d new=%d excluded=%s%s",
-                feed.id, len(res.rows), inserted, dict(res.excluded) or "{}", " bozo" if res.bozo else "",
+                "feed=%s items=%d new=%d%s excluded=%s%s",
+                feed.id, len(res.rows), inserted, f" claimed_from_national={claimed}" if claimed else "",
+                dict(res.excluded) or "{}", " bozo" if res.bozo else "",
             )
     for rule, n in totals["excluded"].most_common():
         log.info("exclude rule=%s count=%d", rule, n)

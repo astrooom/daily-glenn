@@ -64,3 +64,21 @@ def insert_articles_ignore_duplicates(session: Session, rows: list[dict]) -> int
         .returning(Article.id)
     )
     return len(session.execute(stmt).all())
+
+
+def claim_for_local_feed(session: Session, rows: list[dict], feed_id: str, national_ids: list[str]) -> int:
+    """Re-file articles a brand's national feed stored first, when its local feed carries them too.
+
+    DN publishes every Göteborg article in both its Göteborg and national feeds. Links are unique, so
+    whichever feed is read first owns the article; this makes the local listing win (scope=local).
+    """
+    links = [r["link"] for r in rows]
+    if not links or not national_ids:
+        return 0
+    from sqlalchemy import update
+    stmt = (
+        update(Article)
+        .where(Article.link.in_(links), Article.feed_id.in_(national_ids))
+        .values(feed_id=feed_id, scope="local")
+    )
+    return session.execute(stmt).rowcount or 0

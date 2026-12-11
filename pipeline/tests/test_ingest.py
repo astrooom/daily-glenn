@@ -61,3 +61,20 @@ def test_duplicate_links_are_ignored(sqlite_db, cfg, fixture_bytes):
     with session_scope() as s:
         assert insert_articles_ignore_duplicates(s, rows) == 0
         assert s.execute(select(func.count()).select_from(Article)).scalar() == 5
+
+
+def test_local_feed_claims_articles_the_national_feed_stored_first(sqlite_db, cfg, fixture_bytes):
+    from db import claim_for_local_feed
+    rows = parse_feed(cfg, cfg.feed("dn"), fixture_bytes("dn.xml")).rows
+    with session_scope() as s:
+        insert_articles_ignore_duplicates(s, rows)
+    local_rows = [dict(r, feed_id="dngbg", scope="local") for r in rows[:2]]
+    with session_scope() as s:
+        assert insert_articles_ignore_duplicates(s, local_rows) == 0      # links already owned by dn
+        assert claim_for_local_feed(s, local_rows, "dngbg", ["dn"]) == 2
+    with session_scope() as s:
+        owners = dict(s.execute(select(Article.link, Article.feed_id)).all())
+        scopes = {a.scope for a in s.scalars(select(Article).where(Article.feed_id == "dngbg"))}
+        assert sorted(owners[r["link"]] for r in local_rows) == ["dngbg", "dngbg"]
+        assert scopes == {"local"}
+        assert claim_for_local_feed(s, local_rows, "dngbg", []) == 0     # no national sibling: no-op

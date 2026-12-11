@@ -73,7 +73,7 @@ feeds:
   # ---- Local (Gothenburg / Västra Götaland) ----
   - {id: svtvast, brand: svt, name: SVT Nyheter Väst, short: svt, badge_color: red,    scope: local, enabled: true, url: "https://www.svt.se/nyheter/lokalt/vast/rss.xml"}
   - {id: gt, brand: expressen,      name: Expressen GT,     short: GT,  badge_color: purple, scope: local, enabled: true, url: "https://feeds.expressen.se/gt"}
-  - {id: dngbg, brand: dn,   name: DN Göteborg,      short: DN,  badge_color: red,    scope: local, enabled: true, url: "https://www.dn.se/rss/gbg"}
+  - {id: dngbg, brand: dn,   name: DN Göteborg,      short: DN,  badge_color: red,    scope: local, enabled: true, url: "https://www.dn.se/rss/gbg/"}
   - {id: gp,      name: Göteborgs-Posten, short: GP,  badge_color: blue,   scope: local, enabled: true, url: "https://www.gp.se/rss"}
 
 topics:

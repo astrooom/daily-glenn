@@ -34,7 +34,7 @@ We checked each outlet's `robots.txt`, the file where a site says which automate
 
 Our bot is not on any outlet's list, and none of them disallows our RSS paths for other readers. Still, every outlet signals caution about AI use of its content, and we take that seriously: **if an outlet asks us to stop using its feed, we remove it.**
 
-**DN:** since 11 December 2026, DN's servers refuse our requests (HTTP 406). If that continues, we will stop using DN's feeds. We will not try to get around a block by changing how our bot identifies itself or where it connects from.
+**DN:** on 11 December 2026 DN's servers briefly refused our requests (HTTP 406); the block lifted on its own the next day. If an outlet blocks us for longer, we stop using its feeds. We will not try to get around a block by changing how our bot identifies itself or where it connects from.
 
 ## For publishers: opting out
 

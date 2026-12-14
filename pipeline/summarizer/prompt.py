@@ -59,6 +59,40 @@ Do not use any tools. Each element:
 Return exactly one element per input cluster, same cluster_id values."""
 
 
+TRIAGE_VERSION = "2026-12-14.1"
+
+TRIAGE_INSTRUCTIONS = f"""\
+You score news for The Daily Glenn, a calm once-a-day news edition for people in Gothenburg.
+
+You get a JSON list of news CLUSTERS. Each cluster is one story, reported by one or more Swedish outlets
+(only RSS headlines and short descriptions). For EACH cluster give only its topic and impact.
+Use ONLY what the input says.
+
+{TOPICS}
+
+{RUBRIC}
+
+OUTPUT
+Respond with a JSON object {{"stories": [ ... ]}} and nothing else: no prose, no markdown fences.
+Do not use any tools. Each element: {{"cluster_id": "<copied exactly>", "topic": "<topic key>", "impact": <0-5>}}
+Return exactly one element per input cluster, same cluster_id values."""
+
+
+def triage_payload(cluster: dict) -> dict:
+    """Shorter than cluster_payload: headlines plus a trimmed description are enough to score."""
+    return {
+        "cluster_id": cluster["cluster_id"],
+        "scope": cluster["scope"],
+        "outlet_count": len({a["outlet"] for a in cluster["articles"]}),
+        "articles": [{"title": a["title"], "description": a["description"][:240]} for a in cluster["articles"][:4]],
+    }
+
+
+def build_triage_prompt(clusters: list[dict]) -> str:
+    payload = json.dumps([triage_payload(c) for c in clusters], ensure_ascii=False, separators=(",", ":"))
+    return f"{TRIAGE_INSTRUCTIONS}\n\nCLUSTERS:\n{payload}\n"
+
+
 def cluster_payload(cluster: dict) -> dict:
     """Only what the model may use: ids, titles, descriptions, outlets and times."""
     return {
@@ -109,4 +143,24 @@ OUTPUT_SCHEMA = {
             "required": ["headline", "summary", "framing"],
         }
     },
+}
+
+
+TRIAGE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "stories": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "cluster_id": {"type": "string"},
+                    "topic": OUTPUT_SCHEMA["properties"]["stories"]["items"]["properties"]["topic"],
+                    "impact": {"type": "integer", "minimum": 0, "maximum": 5},
+                },
+                "required": ["cluster_id", "topic", "impact"],
+            },
+        }
+    },
+    "required": ["stories"],
 }

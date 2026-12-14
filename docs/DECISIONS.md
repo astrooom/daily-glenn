@@ -77,5 +77,12 @@ Update 2026-12-12: the block lifted on its own; both DN feeds load again and `dn
 
 robots.txt check (2026-12-11): DN, SVT, GP, Aftonbladet, Expressen, SvD and TV4 all name AI crawlers (GPTBot, ClaudeBot, Google-Extended, …) as disallowed; DN's list is the longest (~40). None of them disallows our RSS paths for other agents (TV4 only disallows `/rss/kb`; we use `/rss`). Our bot is not on any list, but the product does pass RSS headlines and descriptions to an LLM, so this stance is worth revisiting if an outlet asks.
 
+## D-012 Light builds; Claude first, Gemini as fallback; plain editions
+On 2026-12-12 to 14 the Gemini subscription (agy) ran out: first a daily limit, then "Resets in 137h" (a weekly limit). A full build wrote Swedish and English summaries for every candidate (124 on 13 Dec, 16 requests), although at most about 55 of them could ever reach any reader's top 15.
+
+- **Light builds.** Pass 1 asks only for topic and impact (≈60 stories per request). The build then keeps the stories that can reach some reader's edition (`scoring.reachable`, which mirrors `web/src/lib/ranking.ts`: each story tested with its own topic marked More; at most 14 national and 5 local slots, plus `edition.reach_margin` = 2). Pass 2 writes summaries only for those (15 per request). Stories that can never be shown are left out of the edition file. `config.yaml → ranking` mirrors `ranking.config.ts`; a test keeps them equal.
+- **Backends.** Claude Code CLI with Olle's Claude subscription (token from `claude setup-token` in `.env`), model `claude-haiku-5-5`, chosen to use little of the shared subscription. A one-line system prompt replaces Claude Code's default one, and tools, MCP, settings and session saving are off. agy/Gemini is the fallback.
+- **Plain editions.** If every backend is out of quota or logged out, the build still publishes: feed headlines and source links, impact from pass 1 if it ran, otherwise `llm.plain_impact` (2.5). `mode` in the edition file says `light`, `full`, `partial` or `plain`. The build exits 75 and the scheduler retries when the quota resets, if that is within 20 hours.
+
 ## Feed validation (first run, 2026-12-11)
 All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

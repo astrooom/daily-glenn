@@ -2,7 +2,7 @@
 
 The Daily Glenn is a small, non-commercial project: a calm, once-a-day digest of Gothenburg and Swedish news. This page describes what we take from news outlets, how we use it, and what we do (and don't do) with readers' data. It's a factual description of how the project works, not legal advice.
 
-Last updated: 11 December 2026.
+Last updated: 14 December 2026.
 
 ## What we take from news outlets
 
@@ -14,7 +14,7 @@ Last updated: 11 December 2026.
 
 ## How the content is used
 
-Reports about the same event from different outlets are grouped into one story. An AI model (Google's Gemini) then writes a short, neutral headline, a summary and a "what this means for you" paragraph, in Swedish and English. The model only sees the RSS headlines and descriptions listed above; it is instructed not to add facts. If the AI fails for a story, it is shown with the outlet's original feed headline, a short note that no summary is available, and the source links.
+Reports about the same event from different outlets are grouped into one story. An AI model (Anthropic's Claude, with Google's Gemini as a backup) first scores each story's topic and importance, then writes a short, neutral headline, a summary and a "what this means for you" paragraph, in Swedish and English, for the stories that can appear in a reader's edition. The model only sees the RSS headlines and descriptions listed above; it is instructed not to add facts. If the AI fails for a story, or is unavailable that day, the story is shown with the outlet's original feed headline, a short note that no summary is available, and the source links.
 
 How stories are scored and chosen is explained on the site, under **How we choose news**.
 

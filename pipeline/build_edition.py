@@ -25,8 +25,11 @@ from config import Config, load_config, repo_dir
 from db import session_scope
 from models import Article, Embedding, SummaryCache
 from runlog import run_logged
-from scoring import base_score, coverage_score
-from summarizer import PROMPT_VERSION, StoryResult, make_summarizer, summarize_clusters
+from scoring import base_score, coverage_score, reachable
+from summarizer import (PROMPT_VERSION, ChainSummarizer, FatalSummarizerError, LoginError, QuotaError, StoryResult,
+                        TriageResult, make_summarizer, summarize_clusters, triage_clusters)
+from summarizer.base import fallback_result
+from summarizer.prompt import TRIAGE_VERSION
 
 log = logging.getLogger("build")
 _HERE = Path(__file__).resolve().parent
@@ -91,25 +94,27 @@ def embed_articles(articles: list[dict], model_name: str) -> np.ndarray:
 
 
 # ---------- LLM cache ----------
-def cache_key(cluster: dict, model: str) -> str:
+def cache_key(cluster: dict, model: str, version: str = PROMPT_VERSION) -> str:
     links = "\n".join(sorted(a["url"] for a in cluster["articles"]))
-    return hashlib.sha256(f"{PROMPT_VERSION}\n{model}\n{links}".encode()).hexdigest()
+    return hashlib.sha256(f"{version}\n{model}\n{links}".encode()).hexdigest()
 
 
-def make_cache(model: str):
-    def get(cluster: dict) -> StoryResult | None:
+def make_cache(summarizer, version: str = PROMPT_VERSION, cls=StoryResult):
+    """Results are keyed by prompt version, model and the cluster's links. The model is read at call time,
+    because a fallback chain can switch model in the middle of a build."""
+    def get(cluster: dict):
         with session_scope() as s:
-            row = s.get(SummaryCache, cache_key(cluster, model))
+            row = s.get(SummaryCache, cache_key(cluster, summarizer.model, version))
             if row:
-                r = StoryResult.model_validate(row.result)
+                r = cls.model_validate(row.result)
                 r.cluster_id = cluster["cluster_id"]
                 return r
         return None
 
-    def put(cluster: dict, r: StoryResult) -> None:
+    def put(cluster: dict, r) -> None:
         with session_scope() as s:
-            s.merge(SummaryCache(key=cache_key(cluster, model), prompt_version=PROMPT_VERSION, model=model,
-                                 result=r.model_dump(), created_at=datetime.now(timezone.utc)))
+            s.merge(SummaryCache(key=cache_key(cluster, summarizer.model, version), prompt_version=version,
+                                 model=summarizer.model, result=r.model_dump(), created_at=datetime.now(timezone.utc)))
 
     return get, put
 
@@ -220,9 +225,8 @@ def build(day: date, cfg: Config, summarizer=None, out_dir: Path | None = None) 
         raise RuntimeError("no candidate stories in the window")
 
     summarizer = summarizer or make_summarizer(cfg["llm"])
-    get, put = make_cache(summarizer.model)
-    results = summarize_clusters(cands, summarizer, cfg["llm"]["batch_size"], cfg["llm"]["pause_seconds"], get, put)
-    stories = assemble([story_from(c, results[c["cluster_id"]], cfg) for c in cands], cfg)
+    chosen, results, mode, quota = summarise(cands, cfg, summarizer)
+    stories = assemble([story_from(c, results[c["cluster_id"]], cfg) for c in chosen], cfg)
 
     doc = {
         "edition_date": day.isoformat(),
@@ -231,14 +235,97 @@ def build(day: date, cfg: Config, summarizer=None, out_dir: Path | None = None) 
         "window": {"from": start.isoformat(), "to": end.isoformat(), "delay_hours": cfg["edition"]["delay_hours"]},
         "pipeline_version": cfg["pipeline_version"],
         "prompt_version": PROMPT_VERSION,
-        "llm": {"backend": summarizer.backend, "model": summarizer.model, "calls": summarizer.calls},
+        "mode": mode,
+        "llm": llm_info(summarizer, cands, chosen),
         "stories": stories,
     }
     validate_edition(doc)  # raises before anything is written
     editions = out_dir or (repo_dir() / "editions")
     write_atomic(editions / f"{day.isoformat()}.json", doc)
     update_index(editions)
+    doc["_quota"] = quota  # not written: tells the caller when to retry
     return doc, summarizer.calls
+
+
+def llm_info(summarizer, cands: list[dict], chosen: list[dict]) -> dict:
+    usage = summarizer.all_usage if isinstance(summarizer, ChainSummarizer) else summarizer.usage
+    backend = summarizer.used if isinstance(summarizer, ChainSummarizer) else summarizer.backend
+    return {"backend": backend, "model": summarizer.model, "calls": summarizer.calls,
+            "candidates": len(cands), "written": len(chosen), **usage}
+
+
+def summarise(cands: list[dict], cfg: Config, summarizer) -> tuple[list[dict], dict[str, StoryResult], str, QuotaError | None]:
+    """Return (stories to export, results by id, mode, the quota error if one stopped the AI).
+
+    light: pass 1 scores every candidate (topic + impact, large batches); pass 2 writes summaries only
+    for stories that can reach some reader's edition (scoring.reachable). full: every candidate is written.
+    If every backend is out of quota (or logged out) and llm.plain_on_quota is set, the rest of the
+    edition is 'plain': feed headlines and source links, impact from pass 1 or llm.plain_impact.
+    """
+    llm, ed = cfg["llm"], cfg["edition"]
+    pause = llm["pause_seconds"]
+    triage: dict[str, TriageResult] = {}
+    results: dict[str, StoryResult] = {}
+    quota: QuotaError | None = None
+    light = llm.get("light", False)
+    tget, tput = make_cache(summarizer, f"triage-{TRIAGE_VERSION}", TriageResult)
+    get, put = make_cache(summarizer)
+    try:
+        if light:
+            triage = triage_clusters(cands, summarizer, llm.get("triage_batch_size", 60), pause, tget, tput)
+        chosen = pick(cands, triage, cfg) if light else cands
+        results = summarize_clusters(chosen, summarizer, llm["batch_size"], pause, get, put)
+    except FatalSummarizerError as exc:
+        if not (llm.get("plain_on_quota") and isinstance(exc, (QuotaError, LoginError))):
+            raise
+        quota = exc if isinstance(exc, QuotaError) else QuotaError(str(exc))
+        log.warning("no AI backend available (%s): publishing what is done, the rest plain", str(exc)[:200])
+        # Batches finished before the error are in the cache: keep them.
+        triage = {c["cluster_id"]: t for c in cands if (t := tget(c))} if light else {}
+        chosen = pick(cands, triage, cfg, plain_impact=float(llm.get("plain_impact", 2.5)))
+        results = {c["cluster_id"]: r for c in chosen if (r := get(c))}
+    for c in chosen:
+        cid = c["cluster_id"]
+        t = triage.get(cid)
+        r = results.get(cid) or fallback_result(c)
+        if t:  # pass 1 decided what the story is worth; pass 2 only writes
+            r.topic, r.impact = t.topic, t.impact
+        elif r.fallback:
+            r.impact = float(llm.get("plain_impact", 2.5))
+        results[cid] = r
+    written = sum(not results[c["cluster_id"]].fallback for c in chosen)
+    mode = "plain" if quota and not written else ("partial" if quota else ("light" if light else "full"))
+    log.info("mode=%s candidates=%d chosen=%d written=%d", mode, len(cands), len(chosen), written)
+    return chosen, results, mode, quota
+
+
+def pick(cands: list[dict], triage: dict[str, TriageResult], cfg: Config, plain_impact: float | None = None) -> list[dict]:
+    """Candidates that can reach a reader. Unscored ones are kept (in light mode they get scored by pass 2)."""
+    rows, unscored = [], []
+    for c in cands:
+        t = triage.get(c["cluster_id"])
+        if t is None and plain_impact is None:
+            unscored.append(c)
+            continue
+        impact = t.impact if t else plain_impact
+        rows.append({"id": c["cluster_id"], "scope": c["scope"], "topic": t.topic if t else "society",
+                     "base_score": base_score(c["coverage"], impact, cfg), "source_count": distinct_outlets(c)})
+    keep = reachable(rows, cfg["ranking"], int(cfg["edition"].get("reach_margin", 0)))
+    return [c for c in cands if c["cluster_id"] in keep] + unscored
+
+
+RETRY_FILE = "retry-build.json"
+
+
+def note_retry(day: date, reset_seconds: int | None) -> None:
+    """Tell the scheduler when the AI quota comes back, so it can rebuild this edition then."""
+    from config import cache_dir
+
+    at = datetime.now(timezone.utc) + timedelta(seconds=reset_seconds + 300) if reset_seconds is not None else None
+    path = cache_dir() / RETRY_FILE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"date": day.isoformat(), "retry_at": at.isoformat() if at else None}), encoding="utf-8")
+    log.info("quota resets %s: retry noted", at.isoformat() if at else "at an unknown time")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -259,8 +346,17 @@ def main(argv: list[str] | None = None) -> int:
         fallbacks = sum(s["fallback"] for s in doc["stories"])
         local = sum(s["scope"] == "local" for s in doc["stories"])
         pushed = publish.commit_and_push(day) if push else "skipped"
-        return (f"date={day} stories={len(doc['stories'])} local={local} fallbacks={fallbacks} "
-                f"llm_backend={doc['llm']['backend']} llm_calls={calls} push={pushed}", 0, calls)
+        llm = doc["llm"]
+        line = (f"date={day} mode={doc['mode']} stories={len(doc['stories'])} local={local} fallbacks={fallbacks} "
+                f"llm_backend={llm['backend']} llm_model={llm['model']} llm_calls={calls} "
+                f"chars_in={llm['chars_in']} chars_out={llm['chars_out']} tokens_in={llm['input_tokens']} "
+                f"tokens_out={llm['output_tokens']} push={pushed}")
+        q = doc.get("_quota")
+        if q is not None:
+            # Exit 75 (EX_TEMPFAIL): published, but the scheduler should retry once the quota is back.
+            note_retry(day, q.reset_seconds)
+            return line, 75, calls
+        return line, 0, calls
 
     return run_logged("build", job)
 

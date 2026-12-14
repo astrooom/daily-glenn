@@ -21,6 +21,7 @@ x-pipeline: &pipeline
     DG_PUSH: ${DG_PUSH:-1}
     DG_LLM_BACKEND: ${DG_LLM_BACKEND:-}
     DG_LLM_MODEL: ${DG_LLM_MODEL:-}
+    CLAUDE_CODE_OAUTH_TOKEN: ${CLAUDE_CODE_OAUTH_TOKEN:-}   # from `claude setup-token`; lives only in .env
     GIT_SSH_COMMAND: ssh -i /run/secrets/deploy_key -o IdentitiesOnly=yes -o UserKnownHostsFile=/home/app/.ssh/known_hosts -o StrictHostKeyChecking=accept-new
     TZ: Europe/Stockholm
   volumes:

@@ -14,7 +14,7 @@ class GeminiCliSummarizer(Summarizer):
         super().__init__(model, timeout)
         self.binary = binary
 
-    def _complete(self, prompt: str) -> str:
+    def _complete(self, prompt: str, schema: dict) -> str:
         args = [self.binary, "-p", prompt, "--output-format", "json"]
         if self.model:
             args += ["-m", self.model]

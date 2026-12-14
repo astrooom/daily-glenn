@@ -57,7 +57,7 @@ restore:         ## Restore a backup: make restore FILE=dailyglenn-20261211-0315
 test: test-pipeline test-web  ## Run all tests
 
 test-pipeline:   ## Pipeline tests (pytest, in the container, against SQLite)
-	$(COMPOSE) run --rm --no-deps -v ./pipeline:/app/pipeline -v ./docs:/app/docs:ro -e DATABASE_URL=sqlite:////tmp/t.db pipeline python -m pytest -q
+	$(COMPOSE) run --rm --no-deps -v ./pipeline:/app/pipeline -v ./docs:/app/docs:ro -v ./web/src/lib:/app/web/src/lib:ro -e DATABASE_URL=sqlite:////tmp/t.db pipeline python -m pytest -q
 
 test-web:        ## Front-end tests (vitest)
 	cd web && npm test

@@ -55,6 +55,8 @@ def load_config(path: str | None = None) -> Config:
     # Env overrides for the bits operators change most.
     if os.environ.get("DG_LLM_BACKEND"):
         data["llm"]["backend"] = os.environ["DG_LLM_BACKEND"]
+        if not os.environ.get("DG_LLM_MODEL"):  # the configured model belongs to the configured backend
+            data["llm"]["model"] = data["llm"].get(f"{os.environ['DG_LLM_BACKEND']}_model", "")
     if os.environ.get("DG_LLM_MODEL"):
         data["llm"]["model"] = os.environ["DG_LLM_MODEL"]
     return Config(data)

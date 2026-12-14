@@ -22,9 +22,9 @@ class FakeSummarizer(Summarizer):
 
     @staticmethod
     def ids_in(prompt: str) -> list[str]:
-        return re.findall(r'"cluster_id": "([^"]+)"', prompt.split("CLUSTERS:", 1)[-1])
+        return re.findall(r'"cluster_id":\s*"([^"]+)"', prompt.split("CLUSTERS:", 1)[-1])
 
-    def _complete(self, prompt: str) -> str:
+    def _complete(self, prompt: str, schema: dict) -> str:
         self.prompts.append(prompt)
         ids = self.ids_in(prompt)
         if self.script:

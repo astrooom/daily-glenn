@@ -48,7 +48,7 @@ def run_logged(kind: str, fn: Callable[[], tuple[str, int]]) -> int:
         out = fn()
         summary, code = out[0], out[1]
         llm_calls = out[2] if len(out) > 2 else 0
-        status = "ok" if code == 0 else "failed"
+        status = "ok" if code == 0 else ("retry" if code == 75 else "failed")
     except Exception as exc:
         status, code = "failed", 1
         summary = f"{type(exc).__name__}: {exc}"

@@ -16,7 +16,7 @@ Full requirements: [`docs/SPEC.md`](docs/SPEC.md). Why things are the way they a
  │ scheduler ── hourly ──▶ ingest: 10 RSS feeds        │        │ astrooom/daily-glenn      │
  │    │                     └─▶ Postgres (db)          │        │   editions/*.json         │
  │    ├─ 05:30 ─▶ build: cluster (multilingual-e5)     │  push  │        │ Actions          │
- │    │             score → summarise (agy CLI)        │ ─────▶ │        ▼                  │
+ │    │             score → summarise (Claude/agy)      │ ─────▶ │        ▼                  │
  │    │             → editions/DATE.json (validated)   │ deploy │   GitHub Pages (React)    │
  │    └─ 03:15 ─▶ pg_dump backup (kept 7 days)         │  key   │   ranks stories in the    │
  └────────────────────────────────────────────────────┘        │   reader's browser        │
@@ -28,7 +28,7 @@ Full requirements: [`docs/SPEC.md`](docs/SPEC.md). Why things are the way they a
 - **The site** is static. Topic preferences, reading settings and read state stay in the browser (localStorage); nothing is sent anywhere.
 
 ```
-pipeline/     Python: ingest, clustering, summarizer (agy / gemini / fake), build, publish, scheduler, tests
+pipeline/     Python: ingest, clustering, summarizer (claude / agy / gemini / fake), build, publish, scheduler, tests
 web/          React + TypeScript + Vite front end (tokens in web/src/styles/tokens.css)
 editions/     Published editions (written only by the pipeline's bot commits)
 deploy/       setup, agy login copy, restore
@@ -69,18 +69,28 @@ make check-llm
 
 The data directory (`~/.local/share/daily-glenn`) holds the deploy key, the container's copy of the agy login, and backups. It is never in the repo.
 
-### The AI backend (agy) and when the login expires
+### AI backends
 
-Summaries use the `agy` CLI with your Google subscription, not an API key. It runs in print mode, in an empty temporary directory, with its sandbox on and slash commands off. The host's `agy` binary is mounted read-only into the container, and the container has its own state directory that holds only a copy of the login token.
+Summaries come from AI CLIs logged in with subscriptions, never API keys. Each call runs in an empty temporary directory with tools, MCP servers, settings files and slash commands off, and nothing is ever auto-approved.
 
-When the login expires, the build log shows `LoginError`, and that day's stories get fallback text (an edition is still published). To fix:
+| Order | Backend | Login | Model |
+|---|---|---|---|
+| 1 | `claude` (Claude Code CLI, in the image) | `CLAUDE_CODE_OAUTH_TOKEN` in `.env` | `claude-haiku-5-5` |
+| 2 | `agy` (host binary, mounted read-only) | copy of the host's agy login | `gemini-4-neon-low` |
+
+If the first is out of quota or logged out, the build switches to the next one. If every backend is out, a **plain edition** is published: the outlets' own headlines and source links, no summaries. When the CLI says when its quota resets and that is within 20 hours, the scheduler rebuilds the edition then.
+
+**Builds are light** (DECISIONS D-012): one quick pass scores every candidate story (topic and impact, about 60 stories per request), then summaries are written only for stories that can reach some reader's edition under the site's ranking rules. A typical day is about 6 requests.
+
+Log in again:
 
 ```sh
-agy            # sign in again on the host, interactively
-make agy-login # copies the fresh token into the container's state dir and runs check-llm
+claude setup-token   # Claude: prints a long-lived token; put it in .env as CLAUDE_CODE_OAUTH_TOKEN, then make up
+agy                  # agy: sign in again on the host, interactively
+make agy-login       #      copies the fresh token into the container's state dir and runs check-llm
 ```
 
-Quota errors (`QuotaError`) clear on their own; rerun with `make edition`. The model and backend are set in `config.yaml` (`llm:`), or overridden with `DG_LLM_BACKEND` / `DG_LLM_MODEL` in `.env`. `gemini` (Gemini CLI) is the fallback backend.
+Backends, models and batch sizes are set in `config.yaml` (`llm:`); `DG_LLM_BACKEND` / `DG_LLM_MODEL` in `.env` override the first backend. Rebuild a day with `make edition DATE=…`; cached results are reused, so this costs little.
 
 ### Backups and restore
 
@@ -119,4 +129,4 @@ Design source: Figma file `HhLunOncHuBKVqn2hiCyQb`; the node-to-component map is
 
 See [LEGAL.md](LEGAL.md) for what we take from news outlets, the outlets' robots.txt rules, how publishers can opt out, and readers' privacy.
 
-This repository is public. Secrets (`.env`, deploy key, agy login, database dumps) live only on the server and are git-ignored. The site sets no cookies, uses no analytics, and loads no third-party resources; fonts are self-hosted.
+This repository is public. Secrets (`.env` with the Claude token, deploy key, agy login, database dumps) live only on the server and are git-ignored. The site sets no cookies, uses no analytics, and loads no third-party resources; fonts are self-hosted.

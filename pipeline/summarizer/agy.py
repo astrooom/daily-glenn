@@ -5,7 +5,6 @@ import json
 
 from .base import Summarizer, SummarizerError
 from .cli import classify, run_cli
-from .prompt import OUTPUT_SCHEMA
 
 
 class AgyCliSummarizer(Summarizer):
@@ -15,7 +14,7 @@ class AgyCliSummarizer(Summarizer):
         super().__init__(model, timeout)
         self.binary = binary
 
-    def _complete(self, prompt: str) -> str:
+    def _complete(self, prompt: str, schema: dict) -> str:
         args = [
             self.binary,
             "--print", prompt,
@@ -23,7 +22,7 @@ class AgyCliSummarizer(Summarizer):
             "--model", self.model,
             "--sandbox",                      # terminal restrictions on
             "--disable-slash-commands",
-            "--json-schema", json.dumps(OUTPUT_SCHEMA),
+            "--json-schema", json.dumps(schema),
             "--print-timeout", f"{max(self.timeout - 10, 30)}s",
         ]
         # No --dangerously-skip-permissions: tool requests are never auto-approved.

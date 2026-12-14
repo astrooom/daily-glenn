@@ -3,7 +3,7 @@ FROM python:3.13-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 \
     TZ=Europe/Stockholm HOME=/home/app \
-    HF_HOME=/models AGY_CLI_DISABLE_AUTO_UPDATE=1
+    HF_HOME=/models AGY_CLI_DISABLE_AUTO_UPDATE=1 DISABLE_AUTOUPDATER=1
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends git openssh-client postgresql-client ca-certificates tzdata nodejs npm \
@@ -14,8 +14,9 @@ RUN pip install --index-url https://download.pytorch.org/whl/cpu torch
 COPY pipeline/requirements.txt /tmp/requirements.txt
 RUN pip install -r /tmp/requirements.txt
 
-# Gemini CLI (fallback backend only). Pinned; update deliberately.
-RUN npm install -g @google/gemini-cli@0.73.0 && npm cache clean --force
+# AI CLIs, pinned; update deliberately. Claude Code is the primary backend (DECISIONS D-012),
+# logged in with CLAUDE_CODE_OAUTH_TOKEN from .env; agy (host binary, mounted) and Gemini CLI are fallbacks.
+RUN npm install -g @google/gemini-cli@0.73.0 @anthropic-ai/claude-code@2.1.346 && npm cache clean --force
 
 # HOME and the model cache are volumes/bind mounts; make them writable for any runtime uid.
 # A passwd entry for the host uid the containers run as (ssh refuses unknown uids).

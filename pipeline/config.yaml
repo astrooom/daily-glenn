@@ -17,6 +17,16 @@ edition:
   export_min_base: 0.9         # SPEC 5.5: base > 2 - 1.1
   export_max_national: 80
   always_export_top_local: true
+  reach_margin: 2              # extra slots per side when deciding which stories can reach a reader
+
+# Mirror of web/src/lib/ranking.config.ts (a test keeps them equal). The build only writes summaries
+# for stories that can reach some reader's edition under these rules (DECISIONS D-012).
+ranking:
+  INTEREST_BOOST: 1.1
+  NATIONAL_MIN_SCORE: 2.0
+  LOCAL_MIN_SCORE: 2.0
+  LOCAL_SHARE: 0.3
+  MAX_STORIES: 15
 
 scoring:
   w_coverage: 0.5
@@ -32,12 +42,19 @@ clustering:
   local_join_national_threshold: 0.07    # a local article joins a national cluster if this close
 
 llm:
-  backend: agy                 # agy | gemini | fake
-  model: gemini-4-neon-low     # see DECISIONS D-003
-  batch_size: 8
+  backend: claude              # claude | agy | gemini | fake (DECISIONS D-012)
+  model: claude-haiku-5-5      # model of the primary backend; DG_LLM_MODEL overrides
+  fallback_backends: [agy]     # used in order when the primary is out of quota or logged out
+  agy_model: gemini-4-neon-low # see DECISIONS D-003
+  light: true                  # score everything first, write summaries only for reachable stories
+  triage_batch_size: 60        # stories per scoring request
+  batch_size: 15               # stories per writing request
+  plain_on_quota: true         # every backend out of quota: publish a plain edition (feed headlines)
+  plain_impact: 2.5            # assumed impact in a plain edition, when no story could be scored
   pause_seconds: 2
   timeout_seconds: 240
   agy_binary: agy
+  claude_binary: claude
   gemini_binary: gemini
 
 ingest:

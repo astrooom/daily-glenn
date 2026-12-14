@@ -99,5 +99,8 @@ From the group's test feedback:
 - Full story: ← → (or a sideways swipe on phones, or the buttons at the bottom) move to the previous or next story with a sideways slide. On phones the image is shown only there, so story cards keep the same height.
 - How we choose: the steps and "How the points work" open on demand. The subheader under the logo is "Your morning edition" everywhere.
 
+## D-015 No "What this means for you" (2026-12-16)
+The full story no longer has a "What this means for you" section, and the LLM no longer writes the framing note, which saves tokens. The single-source note stays in the Source box. `framing` is optional in the edition schema, and older editions that still contain it are fine.
+
 ## Feed validation (first run, 2026-12-11)
 All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

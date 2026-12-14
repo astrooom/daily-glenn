@@ -5,7 +5,7 @@ export type LegacyTopic = "world";
 export type StoryTopic = TopicKey | LegacyTopic;
 export type Scope = "local" | "national";
 
-export interface StoryText { headline: string; summary: string; framing: string }
+export interface StoryText { headline: string; summary: string; framing?: string }
 export interface Source {
   feed_id: string; outlet: string; short: string; badge_color?: "blue" | "red" | "purple" | "gold";
   title: string; url: string; published_at: string;

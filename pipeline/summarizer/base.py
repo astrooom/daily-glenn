@@ -58,7 +58,7 @@ def parse_reset(text: str) -> int | None:
 class StoryText(BaseModel):
     headline: str = Field(min_length=3, max_length=120)
     summary: str = ""
-    framing: str = ""
+    framing: str = ""  # no longer written (D-015); kept empty for older readers
 
     @field_validator("headline", "summary", "framing")
     @classmethod

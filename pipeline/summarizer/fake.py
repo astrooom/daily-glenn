@@ -40,6 +40,6 @@ class FakeSummarizer(Summarizer):
     def story(cid: str, topic: str = "society", impact: int = 3) -> dict:
         return {
             "cluster_id": cid, "topic": topic, "impact": impact,
-            "sv": {"headline": f"Rubrik {cid}", "summary": "Något hände i Göteborg.", "framing": "Inget ändras för dig i dag."},
-            "en": {"headline": f"Headline {cid}", "summary": "Something happened in Gothenburg.", "framing": "Nothing changes for you today."},
+            "sv": {"headline": f"Rubrik {cid}", "summary": "Något hände i Göteborg."},
+            "en": {"headline": f"Headline {cid}", "summary": "Something happened in Gothenburg."},
         }

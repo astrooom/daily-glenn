@@ -40,7 +40,7 @@ If something in this spec contradicts the Figma file, **this spec wins for behav
 
 - **One edition per day**, published at **07:00 Europe/Stockholm**. Previous editions stay available. The menu shows the two previous days plus Today (e.g. `7 DEC · 8 DEC · TODAY`).
 - Stories come **only from public RSS feeds**: title, description, publish time and link. We never scrape article pages, which keeps us clear of paywalls (DN, SvD, GP, Aftonbladet Plus, Expressen Premium).
-- Related articles from different outlets are **clustered into one story**. An LLM writes a **calm headline**, a **summary** ("What happened?") and a **framing note** ("What this means for you") in both Swedish and English. Every story lists its sources, with links out.
+- Related articles from different outlets are **clustered into one story**. An LLM writes a **calm headline**, and a **summary** ("What happened?") in both Swedish and English (the framing note was dropped, D-015). Every story lists its sources, with links out.
 - The reader's topic interests change the ranking (section 6). **At least one local Gothenburg story is always included.**
 - Accessibility is first-class: text size, line spacing, dyslexia-friendly font, colour-blind mode and symbols alongside colour.
 
@@ -115,7 +115,7 @@ Rail contents (top → bottom): masthead "THE DAILY GLENN" + tram illustration +
 | Screen | Node |
 |---|---|
 | Today's news (swipe card stack, "1 / 3" counter, dot pager) | `178:1006` |
-| Full story (category label, headline, "Morning edition · 23 Nov at 07:00", What happened?, What this means for you, Source box) | `178:1026` (also `178:1083`, `178:1102`) |
+| Full story (category label, headline, "Morning edition · 23 Nov at 07:00", What happened?, Source box) | `178:1026` (also `178:1083`, `178:1102`) |
 | How we choose the news | `178:1045` |
 | Settings / reading settings | `178:1138` |
 | Your news mix | `178:1309` |
@@ -291,8 +291,8 @@ Input per cluster: a `cluster_id` plus the cluster's titles, descriptions, outle
     "cluster_id": "…",
     "topic": "politics|business|tech|health|society|culture|sports",
     "impact": 0,
-    "sv": { "headline": "", "summary": "", "framing": "" },
-    "en": { "headline": "", "summary": "", "framing": "" }
+    "sv": { "headline": "", "summary": "" },
+    "en": { "headline": "", "summary": "" }
   }
 ]
 ```
@@ -302,7 +302,7 @@ Prompt rules (put the full prompt in `summarizer/prompt.py` and version it):
 - Use **only** facts present in the input. RSS descriptions are short, so if the input is thin, write less. Never invent numbers, names, causes or quotes.
 - **Headline:** ≤ 70 characters, neutral and specific (who/what/where). No superlatives, no questions, no exclamation marks, no "chock", "drama", "kaos".
 - **Summary ("What happened?"):** 2–3 short sentences in plain language with short words. Say where it happened.
-- **Framing ("What this means for you"):** 1–2 sentences giving practical consequence or context for a Gothenburg reader. If there is none, give calm context (what happens next / who decides). If only one outlet reported it, add a short neutral note that it is single-source. **Local stories often have one source**, so this note matters there.
+- ~~Framing ("What this means for you")~~: dropped on 2026-12-16 (D-015). The single-source note is shown in the Source box instead.
 - Write Swedish first, then English with the same content.
 - Respond with the JSON array only: no prose, no markdown fences, no tool use.
 
@@ -334,8 +334,8 @@ Robustness:
       "single_source": false,
       "first_published": "…",
       "image": { "url": "…", "credit": "Göteborgs-Posten" },
-      "sv": { "headline": "…", "summary": "…", "framing": "…" },
-      "en": { "headline": "…", "summary": "…", "framing": "…" },
+      "sv": { "headline": "…", "summary": "…" },
+      "en": { "headline": "…", "summary": "…" },
       "sources": [ { "feed_id": "gp", "outlet": "Göteborgs-Posten", "short": "GP", "title": "…", "url": "…", "published_at": "…" } ],
       "fallback": false
     }
@@ -394,7 +394,7 @@ Unit-test this function with the 5.1-beats-5.0 example, the local guarantee, the
 ### 7.4 Story content
 
 - **Card:** category label (`TOPIC · LOCAL` when local), calm headline, summary, optional image (only if the feed provided one, with its credit; otherwise a typographic card with no stock photo), and on desktop the **Sources** column with outlet badges (coloured square + short text, e.g. `GP`, `svt`) and an external-link icon.
-- **Full story:** label, headline, "Morning edition · {date} at 07:00", **What happened?** (summary), **What this means for you** (framing), **Source** box with outlets, original titles and links, "First published · {time}", and a single-source note when relevant.
+- **Full story:** label, headline, "Morning edition · {date} at 07:00", **What happened?** (summary), **Source** box with outlets, original titles and links, "First published · {time}", and a single-source note when relevant.
 - **Read state** is automatic: a card counts as read once it has been the active card for ≥ 2s, or when it is opened. It is stored per edition in localStorage, with no "mark as read" button.
 
 ### 7.5 Preferences ("Your news mix" / "Customize your news feed")

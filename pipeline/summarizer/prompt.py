@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 
-PROMPT_VERSION = "2026-12-15.1"
+PROMPT_VERSION = "2026-12-16.1"
 
 # Must match the topics in config.yaml. "world" was dropped on 2026-12-15 (DECISIONS D-013);
 # older editions still contain it.
@@ -45,10 +45,6 @@ RULES
 - headline: at most 70 characters, neutral and specific (who/what/where). No superlatives, no questions,
   no exclamation marks, never words like "chock", "drama", "kaos", "shock".
 - summary ("What happened?"): 2-3 short sentences in plain language. Say where it happened if the input says.
-- framing ("What this means for you"): 1-2 sentences with the practical consequence or context for a
-  reader in Gothenburg. If there is none, give calm context (what happens next / who decides).
-  If the cluster has only ONE outlet, add a short neutral note that only one outlet has reported it
-  (sv: "Uppgifterna kommer från en källa." / en: "This is based on a single source.").
 - Write Swedish ("sv") first, then English ("en") with the same content.
 
 {TOPICS}
@@ -59,8 +55,8 @@ OUTPUT
 Respond with a JSON object {{"stories": [ ... ]}} and nothing else: no prose, no markdown fences.
 Do not use any tools. Each element:
 {{"cluster_id": "<copied exactly>", "topic": "<topic key>", "impact": <0-5>,
-  "sv": {{"headline": "", "summary": "", "framing": ""}},
-  "en": {{"headline": "", "summary": "", "framing": ""}}}}
+  "sv": {{"headline": "", "summary": ""}},
+  "en": {{"headline": "", "summary": ""}}}}
 Return exactly one element per input cluster, same cluster_id values."""
 
 
@@ -144,8 +140,8 @@ OUTPUT_SCHEMA = {
     "$defs": {
         "text": {
             "type": "object",
-            "properties": {"headline": {"type": "string"}, "summary": {"type": "string"}, "framing": {"type": "string"}},
-            "required": ["headline", "summary", "framing"],
+            "properties": {"headline": {"type": "string"}, "summary": {"type": "string"}},
+            "required": ["headline", "summary"],
         }
     },
 }

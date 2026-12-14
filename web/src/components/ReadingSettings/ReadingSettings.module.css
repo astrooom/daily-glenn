@@ -4,3 +4,9 @@
 .row { display: flex; gap: var(--space-2); }
 .flex { flex: 1; }
 .help { font-size: var(--fs-label); color: var(--color-muted); line-height: 1.4; }
+.number {
+  font: inherit; font-size: var(--fs-control, 1rem); width: 8ch; min-height: var(--touch);
+  padding: 0 var(--space-2); border: 1px solid var(--color-border); border-radius: 2px;
+  background: var(--color-sheet); color: inherit;
+}
+.number:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }

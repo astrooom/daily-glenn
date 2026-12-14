@@ -3,6 +3,7 @@ import en from "../i18n/en.json";
 import sv from "../i18n/sv.json";
 import { defaultEdition, loadEdition, loadIndex, normaliseIndex } from "../lib/editions";
 import { rankStories, type RankedStory } from "../lib/ranking";
+import { RANKING } from "../lib/ranking.config";
 import type { Edition, EditionIndexItem, Lang } from "../lib/types";
 import { useApplySettings, usePrefs, useSettings } from "./settings";
 
@@ -71,10 +72,13 @@ export function AppProvider({ children, date }: { children: ReactNode; date?: st
 
   const interestedKey = [...prefsApi.interested].sort().join(",");
   const stories = useMemo(
-    () => (edition ? rankStories(edition.stories, prefsApi.interested) : []),
-    // re-rank immediately when preferences change (SPEC 6.5)
+    () => (edition
+      ? rankStories(edition.stories, prefsApi.interested,
+        { ...RANKING, NATIONAL_MIN_SCORE: settings.minScore, LOCAL_MIN_SCORE: settings.minScore })
+      : []),
+    // re-rank immediately when preferences or the threshold change (SPEC 6.5)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [edition, interestedKey],
+    [edition, interestedKey, settings.minScore],
   );
 
   const lang = settings.lang;

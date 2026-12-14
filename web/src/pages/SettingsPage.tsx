@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ControlButton } from "../components/ControlButton/ControlButton";
+import { DebugSettings } from "../components/DebugSettings/DebugSettings";
 import { PaperStack } from "../components/PaperStack/PaperStack";
 import { ReadingSettings } from "../components/ReadingSettings/ReadingSettings";
 import { useIsDesktop } from "../hooks/useMediaQuery";
@@ -88,6 +89,10 @@ export function SettingsPage() {
           </div>
           <ReadingSettings value={settings} onChange={update} />
         </div>
+        <details className={`${styles.settingsCard} ${styles.advanced}`}>
+          <summary className={styles.legendLike}>{t("settings.advanced")}</summary>
+          <DebugSettings value={settings} onChange={update} />
+        </details>
         <p className={styles.saved} role="status">✓ {t("settings.autosave")}</p>
         {rerun}
       </div>
@@ -114,6 +119,14 @@ export function SettingsPage() {
           <ReadingSettings value={draft} onChange={patch} />
         </div>
       </div>
+      <details className={styles.advanced}>
+        <summary className={styles.kicker}>{t("settings.advanced").toUpperCase()}</summary>
+        <div className={styles.twoCol}>
+          <div className={styles.fs}>
+            <DebugSettings value={draft} onChange={patch} />
+          </div>
+        </div>
+      </details>
       <div className={styles.actions}>
         {saved && <span role="status" className={styles.savedInline}>✓ {t("settings.saved")}</span>}
         <ControlButton onClick={() => { reset(); setDraft(defaultSettings()); setSaved(true); }}>{t("settings.restore")}</ControlButton>

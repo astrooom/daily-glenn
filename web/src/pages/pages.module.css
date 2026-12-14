@@ -66,3 +66,10 @@
 .transparency h3 { font-size: var(--fs-body); text-align: center; margin-bottom: var(--space-1); }
 .transparency p { font-size: var(--fs-label); line-height: 1.35; }
 .infoBox { background: var(--color-selected); border: 1px solid var(--color-rule); padding: var(--space-3); margin: var(--space-2) 0 var(--space-4); }
+/* Settings → Advanced settings (debug switch, points threshold): collapsed by default */
+.advanced > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: var(--space-2); min-height: var(--touch); }
+.advanced > summary::-webkit-details-marker { display: none; }
+.advanced > summary::after { content: "▾"; transition: transform 0.15s; }
+.advanced[open] > summary::after { transform: rotate(180deg); }
+.advanced[open] > summary { margin-bottom: var(--space-3); }
+.settingsCard.advanced[open] > summary { margin-bottom: 0; }

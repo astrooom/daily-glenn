@@ -4,6 +4,7 @@ import { storyLabel } from "../../lib/topics";
 import { VT } from "../../lib/viewTransition";
 import { useApp } from "../../state/AppContext";
 import { Icon } from "../Icon/Icon";
+import { ScoreDebug } from "../ScoreDebug/ScoreDebug";
 import { SourceList } from "../SourceList/SourceList";
 import styles from "./StoryCard.module.css";
 
@@ -15,7 +16,8 @@ export function StoryCard({ story, layout, progress, storyHref, onOpen, morph = 
   /** This card is the one that morphs into the story page. */
   morph?: boolean;
 }) {
-  const { t, lang } = useApp();
+  const { t, lang, settingsApi } = useApp();
+  const debug = settingsApi.settings.debugScores ? <ScoreDebug story={story} /> : null;
   const text = story[lang];
   const label = storyLabel(story, lang, t("card.local"));
   const kickerVT = morph ? { viewTransitionName: VT.kicker } : undefined;
@@ -36,6 +38,7 @@ export function StoryCard({ story, layout, progress, storyHref, onOpen, morph = 
           <h2 id={`h-${story.id}`} className={styles.headline} style={titleVT}>{text.headline}</h2>
           {progress && <div className={styles.progress}>{progress}</div>}
           <p className={styles.summary}>{text.summary || t("story.fallback")}</p>
+          {debug}
           {readLink}
         </div>
         <aside className={styles.sources} aria-label={t("story.sources")}>
@@ -58,6 +61,7 @@ export function StoryCard({ story, layout, progress, storyHref, onOpen, morph = 
         <p className={styles.mLabel} style={kickerVT}>{label}</p>
         <h2 id={`h-${story.id}`} className={styles.mHeadline} style={titleVT}>{text.headline}</h2>
         <p className={styles.mSummary}>{text.summary || t("story.fallback")}</p>
+        {debug}
         {readLink}
       </div>
     </article>

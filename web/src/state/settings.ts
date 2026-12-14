@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { RANKING } from "../lib/ranking.config";
 import { KEYS, useStored } from "../lib/storage";
 import type { Lang, TopicKey } from "../lib/types";
 
@@ -13,6 +14,9 @@ export interface Settings {
   summary: "daily" | "weekly";
   notify: "daily" | "none";
   push: boolean;
+  // Debug: show each card's score breakdown, and the points a story needs to be shown
+  debugScores: boolean;
+  minScore: number;
 }
 
 export function browserLang(): Lang {
@@ -23,13 +27,15 @@ export function browserLang(): Lang {
 export const defaultSettings = (): Settings => ({
   lang: browserLang(), textSize: "standard", lineSpacing: "comfortable", font: "standard", colorBlind: false,
   summary: "daily", notify: "daily", push: true,
+  debugScores: false, minScore: RANKING.NATIONAL_MIN_SCORE,
 });
 
 const DEFAULTS = defaultSettings();
 
 export function useSettings() {
   const [stored, setStored] = useStored<Partial<Settings>>(KEYS.settings, {});
-  const settings: Settings = { ...DEFAULTS, ...stored };
+  const merged: Settings = { ...DEFAULTS, ...stored };
+  const settings: Settings = Number.isFinite(merged.minScore) ? merged : { ...merged, minScore: DEFAULTS.minScore };
   const update = (patch: Partial<Settings>) => setStored((prev) => ({ ...prev, ...patch }));
   const reset = () => setStored({});
   return { settings, update, reset };

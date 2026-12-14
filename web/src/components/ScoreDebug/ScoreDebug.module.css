@@ -1,0 +1,11 @@
+.box {
+  border: 1px dashed var(--color-border); border-radius: 2px; padding: var(--space-2) var(--space-3);
+  font-size: var(--fs-label); line-height: 1.4; background: var(--color-sheet);
+}
+.summary { cursor: pointer; display: flex; gap: var(--space-2); align-items: baseline; flex-wrap: wrap; }
+.list { display: grid; grid-template-columns: max-content 1fr; gap: var(--space-1) var(--space-3); margin: var(--space-2) 0 0; }
+.list dt { font-weight: 600; }
+.list dd { margin: 0; }
+.list small { color: var(--color-muted); }
+.in { color: var(--color-positive); font-weight: 700; }
+.out { color: var(--color-negative); font-weight: 700; }

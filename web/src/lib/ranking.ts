@@ -1,7 +1,13 @@
 import { RANKING, type RankingConfig } from "./ranking.config";
 import type { Story, TopicKey } from "./types";
 
-export interface RankedStory extends Story { final: number }
+export interface RankedStory extends Story {
+  final: number;
+  /** Shown only because one local story is always included (it did not clear the threshold). */
+  guaranteed?: boolean;
+  /** Moved up so a local story is within the first LOCAL_MAX_POSITION cards. */
+  movedUp?: boolean;
+}
 
 const byFinal = (a: RankedStory, b: RankedStory) => b.final - a.final || b.source_count - a.source_count;
 
@@ -22,7 +28,7 @@ export function rankStories(stories: Story[], interested: ReadonlySet<TopicKey>,
   let chosenLocal = eligLocal.slice(0, localSlots);
   const chosenNational = eligNational.slice(0, Math.max(0, n - localSlots));
   // Local guarantee: the top local story even if nothing local is eligible.
-  if (chosenLocal.length === 0 && local.length > 0) chosenLocal = [local[0]];
+  if (chosenLocal.length === 0 && local.length > 0) chosenLocal = [{ ...local[0], guaranteed: true }];
 
   const out = [...chosenNational, ...chosenLocal].sort(byFinal);
   // Make sure a local story is within the first LOCAL_MAX_POSITION cards.
@@ -30,7 +36,7 @@ export function rankStories(stories: Story[], interested: ReadonlySet<TopicKey>,
   const maxIdx = cfg.LOCAL_MAX_POSITION - 1;
   if (firstLocal > maxIdx) {
     const [loc] = out.splice(firstLocal, 1);
-    out.splice(maxIdx, 0, loc);
+    out.splice(maxIdx, 0, { ...loc, movedUp: true });
   }
   return out;
 }

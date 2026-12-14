@@ -10,7 +10,7 @@ import { useCardDeck } from "../components/NewsCardShuffle/useCardDeck";
 import { pilePose } from "../components/PaperStack/Pile";
 import { Pager } from "../components/ProgressDots/ProgressDots";
 import { ReadingSettings } from "../components/ReadingSettings/ReadingSettings";
-import { SegmentedControl } from "../components/SegmentedControl/SegmentedControl";
+import { MoreToggle } from "../components/MoreToggle/MoreToggle";
 import { useIsDesktop, useReducedMotion } from "../hooks/useMediaQuery";
 import { KEYS, useStored } from "../lib/storage";
 import { TOPICS } from "../lib/topics";
@@ -22,7 +22,7 @@ import styles from "./onboarding.module.css";
 // Less/More control as News preferences. Shown once; restart it from Settings → Advanced settings.
 export function OnboardingPage() {
   const { t, lang, prefsApi, settingsApi } = useApp();
-  const { prefs, setPref } = prefsApi;
+  const { prefs, setMore } = prefsApi;
   const [, setOnboarded] = useStored<boolean>(KEYS.onboarded, false);
   const navigate = useNavigate();
   const desktop = useIsDesktop();
@@ -73,8 +73,8 @@ export function OnboardingPage() {
     </ControlButton>
   );
 
-  /** Topic card i. `top` is the live card; others are inert copies for the drag peek and the transition. */
-  const card = (i: number, top = false) => {
+  /** Topic card i: the live card, or an inert copy for the drag peek and the transition. */
+  const card = (i: number) => {
     const topic = TOPICS[i];
     if (!topic) return <div className={styles.cardBody} />; // what lies under the last topic: the end of the stack
     const body = (
@@ -89,13 +89,8 @@ export function OnboardingPage() {
         </ul>
       </div>
       <div className={styles.choose}>
-        <SegmentedControl
-          name={`onb-${topic.key}${top ? "" : "-copy"}`}
-          label={t("prefs.groupLabel", { topic: topic[lang] })}
-          value={prefs[topic.key]}
-          options={[{ value: "less", label: t("prefs.less") }, { value: "more", label: t("prefs.more") }]}
-          onChange={(p) => setPref(topic.key, p)}
-        />
+        <MoreToggle on={prefs[topic.key] === "more"} label={t("prefs.groupLabel", { topic: topic[lang] })} text={t("prefs.more")}
+          onChange={(on) => setMore(topic.key, on)} />
       </div>
     </div>
     );
@@ -116,7 +111,7 @@ export function OnboardingPage() {
           <PaperStack ref={cardRef} className={shuffle.stack} {...handlers} pile={{ index: step, total }}
             ghost={ghost && { key: ghost.key, above: ghost.dir === "next" || reduced || ghost.dragged, ref: ghostRef, content: card(ghost.index) }}
             under={hasPeek ? { transform: pilePose("desktop", 1, step + 1), content: card(peekIndex) } : null}>
-            {card(step, true)}
+            {card(step)}
           </PaperStack>
           <button type="button" className={shuffle.arrow} onClick={() => commit("next")} aria-label={nextLabel}>
             <Icon name="next" />
@@ -132,7 +127,7 @@ export function OnboardingPage() {
                 {card(peekIndex)}
               </div>
             )}
-            <div ref={cardRef} className={shuffle.top} {...handlers}>{card(step, true)}</div>
+            <div ref={cardRef} className={shuffle.top} {...handlers}>{card(step)}</div>
             {ghost && (
               <div key={ghost.key} ref={ghostRef} className={shuffle.ghost} aria-hidden="true" inert
                 style={{ zIndex: ghost.dir === "next" || reduced || ghost.dragged ? 3 : 1 }}>
@@ -165,8 +160,8 @@ export function OnboardingPage() {
         return (
           <li key={tp.key}>
             <span className={styles.sumName}>{tp[lang]}</span>
-            <span className={p === "more" ? styles.pos : p === "less" ? styles.neg : styles.none}>
-              {p === "more" ? `✓ ${t("prefs.more")}` : p === "less" ? `× ${t("prefs.less")}` : t("onb.notChosen")}
+            <span className={p === "more" ? styles.pos : styles.none}>
+              {p === "more" ? `✓ ${t("prefs.more")}` : t("onb.notChosen")}
             </span>
           </li>
         );

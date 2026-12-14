@@ -62,7 +62,7 @@ export function ScoreDebug({ story }: { story: Story }) {
         <dt>{t("debug.boost")}</dt>
         <dd>
           <strong>+{n(boost)}</strong>{" "}
-          <small>{t(pref === "more" ? "debug.prefMore" : pref === "less" ? "debug.prefLess" : "debug.prefNone", { topic, boost: n(RANKING.INTEREST_BOOST) })}</small>
+          <small>{t(pref === "more" ? "debug.prefMore" : "debug.prefNone", { topic, boost: n(RANKING.INTEREST_BOOST) })}</small>
         </dd>
         <dt>{t("debug.final")}</dt>
         <dd>

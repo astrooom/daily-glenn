@@ -5,7 +5,7 @@ import { TOPICS } from "../lib/topics";
 import { useApp } from "../state/AppContext";
 import styles from "./pages.module.css";
 
-// Desktop grid 538:289 / 610:314, mobile list 178:1309. MORE = interested; saved automatically.
+// Desktop grid 538:289 / 610:314, mobile list 178:1309. One MORE switch per topic (D-017); saved automatically.
 // No "Local" toggle: local share is fixed by LOCAL_SHARE (DECISIONS §11.1).
 export function PreferencesPage() {
   const { t, lang, prefsApi } = useApp();
@@ -15,8 +15,8 @@ export function PreferencesPage() {
       key={tp.key}
       topic={tp.key}
       name={tp[lang]}
-      value={prefsApi.prefs[tp.key]}
-      onChange={(p) => prefsApi.setPref(tp.key, p)}
+      more={prefsApi.prefs[tp.key] === "more"}
+      onChange={(on) => prefsApi.setMore(tp.key, on)}
       layout={desktop ? "grid" : "list"}
     />
   ));

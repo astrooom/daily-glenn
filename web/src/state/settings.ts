@@ -49,13 +49,19 @@ export function useApplySettings(s: Settings) {
   }, [s.lang, s.textSize, s.lineSpacing, s.font, s.colorBlind]);
 }
 
+/** Only "more" is written now (D-017); "less" may still be stored from before and counts as no preference. */
 export type Pref = "more" | "less";
 export type Prefs = Partial<Record<TopicKey, Pref>>;
 
 export function usePrefs() {
   const [prefs, setPrefs] = useStored<Prefs>(KEYS.prefs, {});
-  const setPref = (topic: TopicKey, p: Pref) => setPrefs((prev) => ({ ...prev, [topic]: p }));
+  /** More on, or back to no preference. */
+  const setMore = (topic: TopicKey, on: boolean) => setPrefs((prev) => {
+    const next = { ...prev };
+    if (on) next[topic] = "more"; else delete next[topic];
+    return next;
+  });
   // Only current topics count: an old "world" preference is ignored (DECISIONS D-013).
   const interested = new Set(Object.entries(prefs).filter(([k, v]) => v === "more" && isTopicKey(k)).map(([k]) => k as TopicKey));
-  return { prefs, setPrefs, setPref, interested };
+  return { prefs, setPrefs, setMore, interested };
 }

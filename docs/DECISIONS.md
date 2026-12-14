@@ -105,5 +105,8 @@ The full story no longer has a "What this means for you" section, and the LLM no
 ## D-016 "All caught up" is the last card of the stack (2026-12-16)
 "You're all caught up" is no longer a separate page with its own throw-off and back animation. It is card number stories+1 in the reader (`?card=<number of stories>`), so → onto it and ← back off it move like any other card, and the pile thins out to it. → from the last full story also lands there. Old `/done` links redirect to it. The phone counter stops at "n / n".
 
+## D-017 One MORE switch per topic, no LESS (2026-12-16)
+LESS never changed the ranking (only MORE adds +1.1), so it looked like a choice but did nothing, and once picked there was no way back to "no preference", the state you get by skipping onboarding. Each topic now has one MORE switch: on = more of this topic, off = no preference. Not choosing never pushes a topic down, so important news still reaches everyone. A "less" saved by an older version counts as off.
+
 ## Feed validation (first run, 2026-12-11)
 All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

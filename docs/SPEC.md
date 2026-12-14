@@ -349,7 +349,7 @@ Robustness:
 
 ## 6. Personal ranking (client-side, deterministic)
 
-Preferences are stored locally: `interested: Set<topicKey>` (Like/MORE) and not-interested (Not for me/LESS).
+Preferences are stored locally: `interested: Set<topicKey>`, one MORE switch per topic. Off means no preference; there is no LESS (D-017).
 
 ```
 final = base_score + (interested.has(story.topic) ? 1.1 : 0)
@@ -399,7 +399,7 @@ Unit-test this function with the 5.1-beats-5.0 example, the local guarantee, the
 
 ### 7.5 Preferences ("Your news mix" / "Customize your news feed")
 
-One row per topic in section 5.3 with a LESS/MORE segmented control (`MORE` = interested). The selected segment uses border + fill + text, never colour alone. Desktop uses the 3-column grid (`538:289`) and mobile uses a list (`178:1309`). Changes save automatically.
+One row per topic in section 5.3 with a single MORE switch (`aria-pressed`; on = interested, off = no preference, D-017). The on state uses border + fill + ✓ + text, never colour alone. Desktop uses the 3-column grid (`538:289`) and mobile uses a list (`178:1309`). Changes save automatically.
 
 ### 7.6 Settings (merge the desktop `538:352` and mobile `178:1138` content)
 

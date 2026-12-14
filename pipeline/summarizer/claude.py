@@ -42,6 +42,7 @@ class ClaudeCliSummarizer(Summarizer):
             "--disable-slash-commands",
             "--no-session-persistence",
             "--permission-mode", "default",   # nothing is ever auto-approved
+            "--effort", "low",                # little hidden reasoning: scoring and rewriting need none
             "--json-schema", json.dumps(schema),
         ]
 

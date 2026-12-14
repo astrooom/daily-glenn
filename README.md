@@ -80,7 +80,7 @@ Summaries come from AI CLIs logged in with subscriptions, never API keys. Each c
 
 If the first is out of quota or logged out, the build switches to the next one. If every backend is out, a **plain edition** is published: the outlets' own headlines and source links, no summaries. When the CLI says when its quota resets and that is within 20 hours, the scheduler rebuilds the edition then.
 
-**Builds are light** (DECISIONS D-012): one quick pass scores every candidate story (topic and impact, about 60 stories per request), then summaries are written only for stories that can reach some reader's edition under the site's ranking rules. A typical day is about 6 requests.
+**Builds are light** (DECISIONS D-012): one quick pass scores every candidate story (topic and impact, about 60 stories per request), then summaries are written only for stories that can reach some reader's edition under the site's ranking rules. A typical day is about 8 requests (2 scoring, 6 writing). Claude runs with `--effort low`, so it spends no tokens on hidden reasoning.
 
 Log in again:
 

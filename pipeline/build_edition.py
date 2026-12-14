@@ -268,7 +268,7 @@ def summarise(cands: list[dict], cfg: Config, summarizer) -> tuple[list[dict], d
     results: dict[str, StoryResult] = {}
     quota: QuotaError | None = None
     light = llm.get("light", False)
-    tget, tput = make_cache(summarizer, f"triage-{TRIAGE_VERSION}", TriageResult)
+    tget, tput = make_cache(summarizer, TRIAGE_CACHE_VERSION, TriageResult)
     get, put = make_cache(summarizer)
     try:
         if light:
@@ -314,6 +314,7 @@ def pick(cands: list[dict], triage: dict[str, TriageResult], cfg: Config, plain_
     return [c for c in cands if c["cluster_id"] in keep] + unscored
 
 
+TRIAGE_CACHE_VERSION = f"t{TRIAGE_VERSION}"  # fits SummaryCache.prompt_version (String(16))
 RETRY_FILE = "retry-build.json"
 
 

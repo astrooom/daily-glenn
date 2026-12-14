@@ -121,3 +121,10 @@ def test_login_error_without_plain_mode_raises(cfg, no_cache):
     llm = dict(cfg["llm"], plain_on_quota=False)
     with pytest.raises(LoginError):
         build_edition.summarise(clusters(2), dict(cfg, llm=llm), FakeSummarizer(script=[LoginError("expired")]))
+
+
+def test_cache_versions_fit_the_column():
+    from models import SummaryCache
+    from summarizer import PROMPT_VERSION
+    n = SummaryCache.__table__.c.prompt_version.type.length
+    assert len(build_edition.TRIAGE_CACHE_VERSION) <= n and len(PROMPT_VERSION) <= n

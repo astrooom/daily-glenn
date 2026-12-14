@@ -6,11 +6,12 @@ import { LanguageToggle } from "../components/LanguageToggle/LanguageToggle";
 import shuffle from "../components/NewsCardShuffle/NewsCardShuffle.module.css";
 import { Pile, pileReserve } from "../components/PaperStack/Pile";
 import { PaperStack } from "../components/PaperStack/PaperStack";
+import { useCardDeck } from "../components/NewsCardShuffle/useCardDeck";
+import { pilePose } from "../components/PaperStack/Pile";
 import { Pager } from "../components/ProgressDots/ProgressDots";
 import { ReadingSettings } from "../components/ReadingSettings/ReadingSettings";
 import { SegmentedControl } from "../components/SegmentedControl/SegmentedControl";
 import { useIsDesktop, useReducedMotion } from "../hooks/useMediaQuery";
-import { useSwipe } from "../hooks/useSwipe";
 import { KEYS, useStored } from "../lib/storage";
 import { TOPICS } from "../lib/topics";
 import { useApp } from "../state/AppContext";
@@ -28,16 +29,17 @@ export function OnboardingPage() {
   const reduced = useReducedMotion();
   const [step, setStep] = useState(0);
   const [rsOpen, setRsOpen] = useState(false);
-  const cardRef = useRef<HTMLDivElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const total = TOPICS.length;
   const done = step >= total;
-  const topic = TOPICS[Math.min(step, total - 1)];
 
   const finish = () => { setOnboarded(true); navigate("/"); };
-  const next = () => setStep((s) => Math.min(total, s + 1));
   const prev = () => setStep((s) => Math.max(0, s - 1));
-  const { handlers, commit } = useSwipe(cardRef, { onNext: next, onPrev: prev, canNext: !done, canPrev: step > 0, reducedMotion: reduced });
+  // Same card-stack motion as the reader: the next topic lies underneath while dragging, two layers move.
+  // Index `total` is the summary ("ready") page, which replaces the stack.
+  const { cardRef, ghostRef, ghost, peekIndex, hasPeek, handlers, commit, goTo } = useCardDeck({
+    index: step, setIndex: setStep, last: total, layout: desktop ? "desktop" : "mobile", reduced,
+  });
 
   useEffect(() => { headingRef.current?.focus(); }, [done]);
   // ← → move between categories, like the reader.
@@ -71,20 +73,24 @@ export function OnboardingPage() {
     </ControlButton>
   );
 
-  const card = (
+  /** Topic card i. `top` is the live card; others are inert copies for the drag peek and the transition. */
+  const card = (i: number, top = false) => {
+    const topic = TOPICS[i];
+    if (!topic) return <div className={styles.cardBody} />; // what lies under the last topic: the end of the stack
+    const body = (
     <div className={styles.cardBody}>
-      <p className={styles.kicker}>{t("onb.progress", { n: step + 1, total })}</p>
+      <p className={styles.kicker}>{t("onb.progress", { n: i + 1, total })}</p>
       <h2 className={styles.topic}>{topic[lang]}</h2>
       <p className={styles.desc}>{t(`topic.${topic.key}.desc`)}</p>
       <div className={styles.examples}>
         <p className={styles.exLabel}>{t("onb.examples")}</p>
         <ul className={styles.exList}>
-          {[1, 2, 3].map((i) => <li key={i}>{t(`topic.${topic.key}.ex${i}`)}</li>)}
+          {[1, 2, 3].map((n) => <li key={n}>{t(`topic.${topic.key}.ex${n}`)}</li>)}
         </ul>
       </div>
       <div className={styles.choose}>
         <SegmentedControl
-          name={`onb-${topic.key}`}
+          name={`onb-${topic.key}${top ? "" : "-copy"}`}
           label={t("prefs.groupLabel", { topic: topic[lang] })}
           value={prefs[topic.key]}
           options={[{ value: "less", label: t("prefs.less") }, { value: "more", label: t("prefs.more") }]}
@@ -92,20 +98,26 @@ export function OnboardingPage() {
         />
       </div>
     </div>
-  );
+    );
+    return desktop ? body : <div className={styles.mCard}>{body}</div>;
+  };
 
   const nextLabel = step === total - 1 ? t("onb.finish") : t("onb.nextTopic");
   const topicStep = (
     <section aria-labelledby="onb-title" className={styles.body}>
       <h1 id="onb-title" ref={headingRef} tabIndex={-1} className={styles.title}>{t("onb.title")}</h1>
       <p className={styles.intro}>{t("onb.intro")}</p>
-      <Pager total={total} current={step} onSelect={setStep} />
+      <Pager total={total} current={step} onSelect={goTo} />
       {desktop ? (
         <div className={shuffle.desktop}>
           <button type="button" className={shuffle.arrow} onClick={() => commit("prev")} disabled={step === 0} aria-label={t("onb.prevTopic")}>
             <Icon name="prev" />
           </button>
-          <PaperStack ref={cardRef} className={shuffle.stack} {...handlers} pile={{ index: step, total }}>{card}</PaperStack>
+          <PaperStack ref={cardRef} className={shuffle.stack} {...handlers} pile={{ index: step, total }}
+            ghost={ghost && { key: ghost.key, above: ghost.dir === "next" || reduced || ghost.dragged, ref: ghostRef, content: card(ghost.index) }}
+            under={hasPeek ? { transform: pilePose("desktop", 1, step + 1), content: card(peekIndex) } : null}>
+            {card(step, true)}
+          </PaperStack>
           <button type="button" className={shuffle.arrow} onClick={() => commit("next")} aria-label={nextLabel}>
             <Icon name="next" />
           </button>
@@ -115,7 +127,18 @@ export function OnboardingPage() {
         <>
           <div className={shuffle.deck} style={{ marginBottom: pileReserve(total) }}>
             <Pile index={step} total={total} layout="mobile" className={shuffle.sheet} />
-            <div ref={cardRef} className={`${shuffle.top} ${styles.mCard}`} {...handlers}>{card}</div>
+            {hasPeek && (
+              <div className={shuffle.ghost} aria-hidden="true" inert style={{ zIndex: 1, transform: pilePose("mobile", 1, step + 1) }}>
+                {card(peekIndex)}
+              </div>
+            )}
+            <div ref={cardRef} className={shuffle.top} {...handlers}>{card(step, true)}</div>
+            {ghost && (
+              <div key={ghost.key} ref={ghostRef} className={shuffle.ghost} aria-hidden="true" inert
+                style={{ zIndex: ghost.dir === "next" || reduced || ghost.dragged ? 3 : 1 }}>
+                {card(ghost.index)}
+              </div>
+            )}
           </div>
           <div className={shuffle.buttons}>
             <button type="button" className={shuffle.navBtn} onClick={() => commit("prev")} disabled={step === 0} aria-label={t("onb.prevTopic")}>

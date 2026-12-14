@@ -30,10 +30,28 @@
 .donePage { padding-top: var(--space-5); width: 100%; }
 
 /* Preferences */
-.prefGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: var(--space-3); }
-.prefGrid > * + * { border-left: 1px solid var(--color-rule); padding-left: var(--space-5); }
-.prefGrid > :nth-child(3n + 1) { border-left: 0; padding-left: 0; }
-.prefList { border-bottom: 1px solid var(--color-rule); }
+/* Preferences */
+.prefGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  row-gap: var(--space-4);
+  width: 100%;
+  box-sizing: border-box;
+}
+.prefGrid > * {
+  box-sizing: border-box;
+  border-left: 1px solid var(--color-rule);
+  padding-inline: 24px;
+  min-width: 0;
+}
+.prefGrid > :nth-child(3n + 1) {
+  border-left: 0;
+  padding-left: 0;
+}
+.prefGrid > :nth-child(3n) {
+  padding-right: 0;
+}
+
 
 /* Settings */
 .settingsCard { border: 1px solid var(--color-rule); background: var(--color-sheet); padding: var(--space-4) var(--space-3); display: flex; flex-direction: column; gap: var(--space-5); }

@@ -95,7 +95,6 @@ feeds:
 
 topics:
   - {key: politics, en: Politics,             sv: Politik,             covers: "Government, parliament, municipal decisions, elections"}
-  - {key: world,    en: World,                sv: Världen,             covers: "International news"}
   - {key: business, en: Business,             sv: Ekonomi,             covers: "Economy, jobs, prices, companies, markets"}
   - {key: tech,     en: Technology & Science, sv: Teknik & vetenskap,  covers: "Tech, digital, research, climate science"}
   - {key: health,   en: Health,               sv: Hälsa,               covers: "Healthcare, public health, medical research"}

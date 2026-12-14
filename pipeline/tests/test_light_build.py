@@ -14,7 +14,7 @@ from summarizer.fake import FakeSummarizer
 WEB_RANKING = Path(__file__).resolve().parents[2] / "web" / "src" / "lib" / "ranking.config.ts"
 
 
-def row(i, scope="national", topic="world", base=3.0, n=1):
+def row(i, scope="national", topic="politics", base=3.0, n=1):
     return {"id": i, "scope": scope, "topic": topic, "base_score": base, "source_count": n}
 
 
@@ -29,7 +29,7 @@ def test_ranking_mirror_matches_web(cfg):
 
 def test_reachable_keeps_top_per_side_and_best_case_topic(cfg):
     R = cfg["ranking"]
-    nat = [row(f"n{i}", base=4.0 - i * 0.1) for i in range(20)]          # 20 world stories
+    nat = [row(f"n{i}", base=4.0 - i * 0.1) for i in range(20)]          # 20 politics stories
     nat.append(row("sport", topic="sports", base=2.0))                     # not eligible unboosted, alone in its topic
     nat.append(row("never", topic="sports", base=0.8))                     # 0.8 + 1.1 = 1.9: never eligible
     loc = [row(f"l{i}", scope="local", base=3.0 - i * 0.1) for i in range(10)]
@@ -128,3 +128,9 @@ def test_cache_versions_fit_the_column():
     from summarizer import PROMPT_VERSION
     n = SummaryCache.__table__.c.prompt_version.type.length
     assert len(build_edition.TRIAGE_CACHE_VERSION) <= n and len(PROMPT_VERSION) <= n
+
+
+def test_topic_keys_match_config(cfg):
+    from summarizer.prompt import TOPIC_KEYS
+    assert tuple(t["key"] for t in cfg["topics"]) == TOPIC_KEYS
+    assert "world" not in TOPIC_KEYS  # dropped 2026-12-15 (DECISIONS D-013)

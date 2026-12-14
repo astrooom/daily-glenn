@@ -84,5 +84,12 @@ On 2026-12-12 to 14 the Gemini subscription (agy) ran out: first a daily limit, 
 - **Backends.** Claude Code CLI with Olle's Claude subscription (token from `claude setup-token` in `.env`), model `claude-haiku-5-5`, chosen to use little of the shared subscription. A one-line system prompt replaces Claude Code's default one, and tools, MCP, settings and session saving are off. agy/Gemini is the fallback.
 - **Plain editions.** If every backend is out of quota or logged out, the build still publishes: feed headlines and source links, impact from pass 1 if it ran, otherwise `llm.plain_impact` (2.5). `mode` in the edition file says `light`, `full`, `partial` or `plain`. The build exits 75 and the scheduler retries when the quota resets, if that is within 20 hours.
 
+## D-013 The World topic is removed
+The AI filed a large share of stories under World (22 of 83 on 14 Dec, 25 of 124 on 13 Dec), because "international news" overlaps with every other topic. Choosing More for World then pulled in many stories at once. We also want the edition to lean more on local news.
+
+- Seven topics remain. The prompt says to file a story from abroad by its subject (a foreign election or war is politics, a market story is business, a disaster or crime is society). `TOPIC_KEYS` in `summarizer/prompt.py` must match `config.yaml → topics`, and a test checks this.
+- `PROMPT_VERSION` and `TRIAGE_VERSION` were bumped, so cached results that say World are not reused.
+- Editions from before 15 Dec still contain `world`. The site shows them as "World", gives them no topic boost, and ignores a stored World preference.
+
 ## Feed validation (first run, 2026-12-11)
 All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

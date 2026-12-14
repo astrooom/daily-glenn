@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { RANKING } from "../lib/ranking.config";
+import { isTopicKey } from "../lib/topics";
 import { KEYS, useStored } from "../lib/storage";
 import type { Lang, TopicKey } from "../lib/types";
 
@@ -59,6 +60,7 @@ export type Prefs = Partial<Record<TopicKey, Pref>>;
 export function usePrefs() {
   const [prefs, setPrefs] = useStored<Prefs>(KEYS.prefs, {});
   const setPref = (topic: TopicKey, p: Pref) => setPrefs((prev) => ({ ...prev, [topic]: p }));
-  const interested = new Set(Object.entries(prefs).filter(([, v]) => v === "more").map(([k]) => k as TopicKey));
+  // Only current topics count: an old "world" preference is ignored (DECISIONS D-013).
+  const interested = new Set(Object.entries(prefs).filter(([k, v]) => v === "more" && isTopicKey(k)).map(([k]) => k as TopicKey));
   return { prefs, setPrefs, setPref, interested };
 }

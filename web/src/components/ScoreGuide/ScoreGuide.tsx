@@ -28,7 +28,7 @@ export function ScoreGuide() {
 
   // Worked examples: one story that makes it anyway, one that only makes it with a "More" topic.
   const examples = [
-    { outlets: 3, impact: 4, topic: "world" as const },
+    { outlets: 3, impact: 4, topic: "politics" as const },
     { outlets: 1, impact: 2, topic: "culture" as const },
   ].map((e) => {
     const cov = coverage(S.coverageNational, e.outlets);

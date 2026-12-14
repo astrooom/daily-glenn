@@ -15,7 +15,7 @@ const byFinal = (a: RankedStory, b: RankedStory) => b.final - a.final || b.sourc
 export function rankStories(stories: Story[], interested: ReadonlySet<TopicKey>, cfg: RankingConfig = RANKING): RankedStory[] {
   const scored: RankedStory[] = stories.map((s) => ({
     ...s,
-    final: Math.round((s.base_score + (interested.has(s.topic) ? cfg.INTEREST_BOOST : 0)) * 10) / 10,
+    final: Math.round((s.base_score + (interested.has(s.topic as TopicKey) ? cfg.INTEREST_BOOST : 0)) * 10) / 10,
   }));
   const local = scored.filter((s) => s.scope === "local").sort(byFinal);
   const national = scored.filter((s) => s.scope === "national").sort(byFinal);

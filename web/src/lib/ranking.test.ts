@@ -56,7 +56,7 @@ describe("rankStories", () => {
   });
 
   it("orders ties by source count", () => {
-    const a = story(4, "world", "national", 1); const b = story(4, "world", "national", 3);
+    const a = story(4, "politics", "national", 1); const b = story(4, "politics", "national", 3);
     const out = rankStories([a, b, story(3, "society", "local")], new Set());
     expect(out[0].id).toBe(b.id);
   });

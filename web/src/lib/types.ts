@@ -1,5 +1,8 @@
 export type Lang = "sv" | "en";
-export type TopicKey = "politics" | "world" | "business" | "tech" | "health" | "society" | "culture" | "sports";
+export type TopicKey = "politics" | "business" | "tech" | "health" | "society" | "culture" | "sports";
+/** Topics that only appear in older editions ("world" was dropped on 2026-12-15, DECISIONS D-013). */
+export type LegacyTopic = "world";
+export type StoryTopic = TopicKey | LegacyTopic;
 export type Scope = "local" | "national";
 
 export interface StoryText { headline: string; summary: string; framing: string }
@@ -8,7 +11,7 @@ export interface Source {
   title: string; url: string; published_at: string;
 }
 export interface Story {
-  id: string; scope: Scope; topic: TopicKey; base_score: number;
+  id: string; scope: Scope; topic: StoryTopic; base_score: number;
   score_parts: { coverage: number; impact: number };
   source_count: number; single_source: boolean; first_published: string;
   image?: { url: string; credit: string } | null;

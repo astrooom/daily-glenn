@@ -52,7 +52,7 @@
       "properties": {
         "id": {"type": "string"},
         "scope": {"enum": ["local", "national"]},
-        "topic": {"enum": ["politics", "world", "business", "tech", "health", "society", "culture", "sports"]},
+        "topic": {"enum": ["politics", "business", "tech", "health", "society", "culture", "sports"]},
         "base_score": {"type": "number", "minimum": 0, "maximum": 5},
         "score_parts": {
           "type": "object",

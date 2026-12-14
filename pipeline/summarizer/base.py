@@ -10,11 +10,11 @@ from typing import Callable, Iterable
 
 from pydantic import BaseModel, Field, ValidationError, field_validator
 
-from .prompt import OUTPUT_SCHEMA, TRIAGE_SCHEMA, build_prompt, build_triage_prompt
+from .prompt import TOPIC_KEYS, OUTPUT_SCHEMA, TRIAGE_SCHEMA, build_prompt, build_triage_prompt
 
 log = logging.getLogger("summarizer")
 
-TOPIC_KEYS = ("politics", "world", "business", "tech", "health", "society", "culture", "sports")
+
 BANNED_WORDS = re.compile(r"\b(chock\w*|drama\w*|kaos\w*|shock\w*|chaos\w*)\b", re.I)
 
 

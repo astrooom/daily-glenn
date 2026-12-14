@@ -245,7 +245,6 @@ Use a single canonical list defined in config and shared with the front end:
 | key | EN | SV | Covers |
 |---|---|---|---|
 | politics | Politics | Politik | Government, parliament, municipal decisions, elections |
-| world | World | Världen | International news |
 | business | Business | Ekonomi | Economy, jobs, prices, companies, markets |
 | tech | Technology & Science | Teknik & vetenskap | Tech, digital, research, climate science |
 | health | Health | Hälsa | Healthcare, public health, medical research |
@@ -290,7 +289,7 @@ Input per cluster: a `cluster_id` plus the cluster's titles, descriptions, outle
 [
   {
     "cluster_id": "…",
-    "topic": "politics|world|business|tech|health|society|culture|sports",
+    "topic": "politics|business|tech|health|society|culture|sports",
     "impact": 0,
     "sv": { "headline": "", "summary": "", "framing": "" },
     "en": { "headline": "", "summary": "", "framing": "" }

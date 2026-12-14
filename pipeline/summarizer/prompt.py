@@ -3,7 +3,11 @@ from __future__ import annotations
 
 import json
 
-PROMPT_VERSION = "2026-12-11.1"
+PROMPT_VERSION = "2026-12-15.1"
+
+# Must match the topics in config.yaml. "world" was dropped on 2026-12-15 (DECISIONS D-013);
+# older editions still contain it.
+TOPIC_KEYS = ("politics", "business", "tech", "health", "society", "culture", "sports")
 
 RUBRIC = """\
 IMPACT (integer 0-5), judged for a reader living in Gothenburg / Sweden:
@@ -18,13 +22,14 @@ Score LOWER for clickbait framing, speculation and pure opinion."""
 TOPICS = """\
 TOPIC (exactly one key):
 politics = government, parliament, municipal decisions, elections
-world    = international news
 business = economy, jobs, prices, companies, markets
 tech     = tech, digital, research, climate science
 health   = healthcare, public health, medical research
 society  = crime and safety, traffic, schools, housing, environment, weather, everyday life
 culture  = arts, literature, theatre, music, events
-sports   = sport"""
+sports   = sport
+There is no separate topic for international news: file a story from abroad by its subject
+(a foreign election or war is politics, a market or trade story is business, a disaster or crime is society)."""
 
 INSTRUCTIONS = f"""\
 You write The Daily Glenn, a calm once-a-day news edition for people in Gothenburg.
@@ -59,7 +64,7 @@ Do not use any tools. Each element:
 Return exactly one element per input cluster, same cluster_id values."""
 
 
-TRIAGE_VERSION = "2026-12-14.1"
+TRIAGE_VERSION = "2026-12-15.1"
 
 TRIAGE_INSTRUCTIONS = f"""\
 You score news for The Daily Glenn, a calm once-a-day news edition for people in Gothenburg.
@@ -126,7 +131,7 @@ OUTPUT_SCHEMA = {
                 "type": "object",
                 "properties": {
                     "cluster_id": {"type": "string"},
-                    "topic": {"type": "string", "enum": ["politics", "world", "business", "tech", "health", "society", "culture", "sports"]},
+                    "topic": {"type": "string", "enum": list(TOPIC_KEYS)},
                     "impact": {"type": "integer", "minimum": 0, "maximum": 5},
                     "sv": {"$ref": "#/$defs/text"},
                     "en": {"$ref": "#/$defs/text"},

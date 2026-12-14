@@ -1,6 +1,6 @@
 import generated from "../../generated/config.json";
 import { RANKING } from "../../lib/ranking.config";
-import { topicName } from "../../lib/topics";
+import { isTopicKey, topicName } from "../../lib/topics";
 import type { Story } from "../../lib/types";
 import { useApp } from "../../state/AppContext";
 import styles from "./ScoreDebug.module.css";
@@ -19,7 +19,7 @@ export function ScoreDebug({ story }: { story: Story }) {
   const { coverage, impact } = story.score_parts;
   const local = story.scope === "local";
   const topic = topicName(story.topic, lang);
-  const pref = prefsApi.prefs[story.topic];
+  const pref = isTopicKey(story.topic) ? prefsApi.prefs[story.topic] : undefined;
   const boost = pref === "more" ? RANKING.INTEREST_BOOST : 0;
   const final = round1(story.base_score + boost);
   const passes = final > min;

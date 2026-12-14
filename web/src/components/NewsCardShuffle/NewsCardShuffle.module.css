@@ -34,3 +34,6 @@
 .navBtn:disabled { opacity: 0.35; cursor: default; }
 .navSpacer { width: var(--touch); flex: none; }
 .hint { font-weight: 600; font-size: var(--fs-m-label); text-align: center; }
+
+/* The "all caught up" card on phones: a plain paper frame the size of a story card. */
+.doneFrame { background: var(--color-sheet); border: 1px solid var(--color-border); border-radius: 2px; }

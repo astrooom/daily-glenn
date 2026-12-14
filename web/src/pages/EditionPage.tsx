@@ -14,7 +14,7 @@ export function EditionPage() {
 
   if (status !== "ready" || !activeDate || !edition) return <Status />;
 
-  const index = Math.min(Number(search.get("card") ?? 0) || 0, Math.max(0, stories.length - 1));
+  const index = Math.min(Number(search.get("card") ?? 0) || 0, stories.length); // stories.length = "all caught up"
   const setIndex = (i: number) => setSearch((p) => { p.set("card", String(i)); return p; }, { replace: true });
   const isToday = activeDate === today;
   const notice = !isToday && (
@@ -30,7 +30,6 @@ export function EditionPage() {
       date={activeDate}
       layout={desktop ? "desktop" : "mobile"}
       storyHref={(id) => `/story/${id}?date=${activeDate}&card=${index}`}
-      doneHref={`/done?date=${activeDate}`}
     />
   );
 

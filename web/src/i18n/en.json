@@ -207,7 +207,6 @@
   "onb.prevTopic": "Previous category",
   "onb.nextTopic": "Next category",
   "onb.keys": "Use ← → to move between categories",
-  "done.back": "Back to the last story",
   "settings.restartOnboarding": "Restart onboarding",
   "settings.restartOnboardingHelp": "For testing: shows the first-visit setup again.",
   "story.prev": "Previous story",

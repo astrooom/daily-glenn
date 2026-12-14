@@ -207,7 +207,6 @@
   "onb.prevTopic": "Föregående kategori",
   "onb.nextTopic": "Nästa kategori",
   "onb.keys": "Använd ← → för att byta kategori",
-  "done.back": "Tillbaka till sista nyheten",
   "settings.restartOnboarding": "Starta om introduktionen",
   "settings.restartOnboardingHelp": "För test: visar introduktionen för nya besökare igen.",
   "story.prev": "Föregående nyhet",

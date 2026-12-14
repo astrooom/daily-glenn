@@ -27,7 +27,6 @@
 .sourceBox { background: var(--color-selected); border: 1px solid var(--color-rule); padding: var(--space-3); display: flex; flex-direction: column; gap: var(--space-2); margin-top: var(--space-3); }
 .boxTitle { font-weight: 700; font-size: var(--fs-m-body); }
 .boxMeta { font-size: var(--fs-label); color: var(--color-muted); }
-.donePage { width: 100%; }
 .storyNav { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); border-top: 1px solid var(--color-rule); padding-top: var(--space-3); margin-top: var(--space-2); }
 .storyNavBtn {
   display: inline-flex; align-items: center; gap: var(--space-1); min-height: var(--touch); padding: 0 var(--space-3);
@@ -36,7 +35,6 @@
 .storyNavBtn:disabled { opacity: 0.35; cursor: default; }
 .storyNavPos { font-size: var(--fs-label); font-weight: 700; font-variant-numeric: tabular-nums; }
 .storyKeys { font-size: var(--fs-tiny); color: var(--color-muted); text-align: center; }
-.doneCard { background: var(--color-sheet); border: 1px solid var(--color-border); border-radius: 2px; }
 
 /* Preferences */
 .prefGrid {

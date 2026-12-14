@@ -102,5 +102,8 @@ From the group's test feedback:
 ## D-015 No "What this means for you" (2026-12-16)
 The full story no longer has a "What this means for you" section, and the LLM no longer writes the framing note, which saves tokens. The single-source note stays in the Source box. `framing` is optional in the edition schema, and older editions that still contain it are fine.
 
+## D-016 "All caught up" is the last card of the stack (2026-12-16)
+"You're all caught up" is no longer a separate page with its own throw-off and back animation. It is card number stories+1 in the reader (`?card=<number of stories>`), so → onto it and ← back off it move like any other card, and the pile thins out to it. → from the last full story also lands there. Old `/done` links redirect to it. The phone counter stops at "n / n".
+
 ## Feed validation (first run, 2026-12-11)
 All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

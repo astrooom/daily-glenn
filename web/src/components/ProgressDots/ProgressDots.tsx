@@ -40,7 +40,8 @@ export function Pager({ total, current, onSelect }: { total: number; current: nu
           </button>
         ))}
       </span>
-      <span className={styles.counter}>{t("reader.counter", { n: current + 1, total })}</span>
+      {/* current === total is the "all caught up" card after the last story: no number for it. */}
+      <span className={styles.counter}>{t("reader.counter", { n: Math.min(current + 1, total), total })}</span>
     </div>
   );
 }

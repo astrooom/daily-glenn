@@ -96,7 +96,7 @@ From the group's test feedback:
 - Topics are changed only under News preferences. Settings no longer links back to the onboarding; Settings → Advanced settings has a "Restart onboarding" button for testing. Settings apply at once (no Save button). The notification and summary options were removed (never built).
 - The onboarding uses the reader's parts (header, paper card, bars, arrows, ← → keys, the Less/More control), has a language switch, and shows three example headlines per topic.
 - Reader: while you drag, the story you are heading to lies underneath. Dots (desktop) and bars (phone) jump to a story. The phone shows one bar per story instead of a sliding window, which looked stuck. "You're all caught up" is the last card, with ← and a back arrow to the last story.
-- Full story: ← → (or a sideways swipe on phones, or the buttons at the bottom) move to the previous or next story with a sideways slide. On phones the image is shown only there, so story cards keep the same height.
+- Full story: ← → (or a sideways swipe on phones, or the buttons at the bottom) close the full story and land on the previous or next card in the reader (changed 2026-12-16; it first slid straight to the next full story). On phones the image is shown only there, so story cards keep the same height.
 - How we choose: the steps and "How the points work" open on demand. The subheader under the logo is "Your morning edition" everywhere.
 
 ## D-015 No "What this means for you" (2026-12-16)

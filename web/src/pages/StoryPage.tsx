@@ -26,12 +26,13 @@ export function StoryPage() {
   const back = `${editionPath(activeDate, defaultDate)}?card=${cardParam}`;
   const prevStory = pos > 0 ? stories[pos - 1] : undefined;
   const nextStory = pos >= 0 ? stories[pos + 1] : undefined;
+  // Switching story closes the full view: the page shrinks back into the neighbouring card.
   // → past the last story leads to "You're all caught up", like the card stack.
   const step = (dir: "next" | "prev") => {
     const to = dir === "next" ? nextStory : prevStory;
     if (!to && dir === "prev") return;
     if (!to) return navigate(`/done?date=${activeDate}`);
-    morph(dir, () => navigate(`/story/${to.id}?date=${activeDate}&card=${pos + (dir === "next" ? 1 : -1)}`, { replace: true }));
+    morph("back", () => navigate(`${editionPath(activeDate, defaultDate)}?card=${pos + (dir === "next" ? 1 : -1)}`));
   };
   const touch = useRef<{ y: number; x: number } | null>(null);
 

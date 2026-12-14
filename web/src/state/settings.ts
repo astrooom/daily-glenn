@@ -11,10 +11,6 @@ export interface Settings {
   lineSpacing: "comfortable" | "spacious";
   font: "standard" | "lexend";
   colorBlind: boolean;
-  // Desktop-only design items: stored locally, nothing is sent (SPEC 7.6)
-  summary: "daily" | "weekly";
-  notify: "daily" | "none";
-  push: boolean;
   // Debug: show each card's score breakdown, and the points a story needs to be shown
   debugScores: boolean;
   minScore: number;
@@ -27,7 +23,6 @@ export function browserLang(): Lang {
 
 export const defaultSettings = (): Settings => ({
   lang: browserLang(), textSize: "standard", lineSpacing: "comfortable", font: "standard", colorBlind: false,
-  summary: "daily", notify: "daily", push: true,
   debugScores: false, minScore: RANKING.NATIONAL_MIN_SCORE,
 });
 

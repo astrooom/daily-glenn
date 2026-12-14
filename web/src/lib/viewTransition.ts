@@ -5,7 +5,8 @@ import { flushSync } from "react-dom";
  * view-transition-names (sheet, kicker, title), so the card grows into the page and shrinks back.
  * Falls back to a plain navigation without support or with reduced motion.
  */
-export type MorphKind = "open" | "back";
+/** open/back: card ⇄ story. next/prev: from one full story to the neighbouring one (it slides sideways). */
+export type MorphKind = "open" | "back" | "next" | "prev";
 
 export const VT = {
   sheet: "dg-sheet", kicker: "dg-kicker", title: "dg-title",

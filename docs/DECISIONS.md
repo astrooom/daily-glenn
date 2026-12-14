@@ -91,5 +91,13 @@ The AI filed a large share of stories under World (22 of 83 on 14 Dec, 25 of 124
 - `PROMPT_VERSION` and `TRIAGE_VERSION` were bumped, so cached results that say World are not reused.
 - Editions from before 15 Dec still contain `world`. The site shows them as "World", gives them no topic boost, and ignores a stored World preference.
 
+## D-014 Interface feedback round (2026-12-14)
+From the group's test feedback:
+- Topics are changed only under News preferences. Settings no longer links back to the onboarding; Settings → Advanced settings has a "Restart onboarding" button for testing. Settings apply at once (no Save button). The notification and summary options were removed (never built).
+- The onboarding uses the reader's parts (header, paper card, bars, arrows, ← → keys, the Less/More control), has a language switch, and shows three example headlines per topic.
+- Reader: while you drag, the story you are heading to lies underneath. Dots (desktop) and bars (phone) jump to a story. The phone shows one bar per story instead of a sliding window, which looked stuck. "You're all caught up" is the last card, with ← and a back arrow to the last story.
+- Full story: ← → (or a sideways swipe on phones, or the buttons at the bottom) move to the previous or next story with a sideways slide. On phones the image is shown only there, so story cards keep the same height.
+- How we choose: the steps and "How the points work" open on demand. The subheader under the logo is "Your morning edition" everywhere.
+
 ## Feed validation (first run, 2026-12-11)
 All 10 feeds returned items: svt 100, ab 38, ex 19, dn 116, svd 42, tv4 58, svtvast 20, gt 20, dngbg 7, gp 14. None disabled. Note that ab/ex/svd/gp only keep 8–15 h of items, so hourly ingest is required.

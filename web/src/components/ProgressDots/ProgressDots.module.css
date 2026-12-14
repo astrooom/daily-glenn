@@ -1,12 +1,19 @@
 .row { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; }
 .text { font-weight: 700; font-size: var(--fs-label); }
-.dots { display: inline-flex; gap: 3px; flex-wrap: wrap; }
+.dots { display: inline-flex; gap: 0; flex-wrap: wrap; align-items: center; }
+/* Small dot, bigger click target */
+.hit { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 24px; padding: 0; background: none; border: 0; cursor: pointer; }
+.hit:hover .dot { background: var(--color-selected); }
+.hit:hover .dot.read { background: var(--color-ink); }
+.dots > span.dot { margin: 0 1.5px; }
 .dot { width: 9px; height: 9px; border-radius: 50%; border: 1px solid var(--color-ink); }
 .read { background: var(--color-ink); }
 .current { outline: 1.5px solid var(--color-ink); outline-offset: 1.5px; }
 .pager { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); }
-.bars { display: inline-flex; gap: 4px; }
-.bar { width: 28px; height: 4px; border-radius: 2px; background: var(--color-rule); }
+.bars { display: flex; width: 100%; justify-content: center; }
+.barHit { flex: 0 1 32px; min-width: 0; height: 24px; padding: 0 2px; background: none; border: 0; display: flex; align-items: center; cursor: pointer; }
+.barHit:disabled { cursor: default; }
+.bar { width: 100%; height: 4px; border-radius: 2px; background: var(--color-rule); }
 .barOn { background: var(--color-ink); }
 .counter { font-weight: 600; font-size: var(--fs-control); }
 .position { margin-left: auto; font-weight: 700; font-size: var(--fs-label); font-variant-numeric: tabular-nums; }

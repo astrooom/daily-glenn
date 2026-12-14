@@ -1,6 +1,7 @@
 .badge {
   display: inline-flex; align-items: center; justify-content: center; flex: none;
-  min-width: 20px; height: 20px; padding: 0 3px; border-radius: 3px;
+  /* One width for every badge, so outlet names line up in lists ("DN" and "SvD" alike). */
+  width: 30px; height: 20px; padding: 0; border-radius: 3px;
   font-family: var(--font-body); font-weight: 700; font-size: var(--fs-tiny); line-height: 1;
   color: var(--color-white);
 }

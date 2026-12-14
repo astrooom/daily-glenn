@@ -62,6 +62,25 @@ img { display: block; max-width: 100%; }
   ::view-transition-old(root) { animation: 160ms ease-out both dg-fade-out; }
   ::view-transition-new(root) { animation: 300ms 180ms ease-out both dg-fade-in; }
 }
+/* Story → neighbouring story (← →): the text slides out one way and the new story slides in from the other.
+   The paper sheet itself only resizes. */
+@supports (view-transition-name: none) {
+  html[data-morph="next"]::view-transition-old(dg-story-body), html[data-morph="next"]::view-transition-old(dg-title),
+  html[data-morph="next"]::view-transition-old(dg-kicker) { animation: 200ms ease-in both dg-out-left; }
+  html[data-morph="next"]::view-transition-new(dg-story-body), html[data-morph="next"]::view-transition-new(dg-title),
+  html[data-morph="next"]::view-transition-new(dg-kicker) { animation: 300ms 90ms cubic-bezier(.2, .8, .2, 1) both dg-in-right; }
+  html[data-morph="prev"]::view-transition-old(dg-story-body), html[data-morph="prev"]::view-transition-old(dg-title),
+  html[data-morph="prev"]::view-transition-old(dg-kicker) { animation: 200ms ease-in both dg-out-right; }
+  html[data-morph="prev"]::view-transition-new(dg-story-body), html[data-morph="prev"]::view-transition-new(dg-title),
+  html[data-morph="prev"]::view-transition-new(dg-kicker) { animation: 300ms 90ms cubic-bezier(.2, .8, .2, 1) both dg-in-left; }
+  html[data-morph="next"]::view-transition-group(dg-title), html[data-morph="prev"]::view-transition-group(dg-title),
+  html[data-morph="next"]::view-transition-group(dg-kicker), html[data-morph="prev"]::view-transition-group(dg-kicker),
+  html[data-morph="next"]::view-transition-group(dg-story-body), html[data-morph="prev"]::view-transition-group(dg-story-body) { animation: none; }
+}
+@keyframes dg-out-left { to { opacity: 0; transform: translateX(-60px); } }
+@keyframes dg-out-right { to { opacity: 0; transform: translateX(60px); } }
+@keyframes dg-in-right { from { opacity: 0; transform: translateX(60px); } }
+@keyframes dg-in-left { from { opacity: 0; transform: translateX(-60px); } }
 @keyframes dg-fade-out { to { opacity: 0; } }
 @keyframes dg-fade-in { from { opacity: 0; } }
 @keyframes dg-rise { from { opacity: 0; transform: translateY(14px); } }

@@ -23,7 +23,9 @@ import styles from "./NewsCardShuffle.module.css";
 // The pile (Pile.tsx) has one empty sheet per story still to come, so it thins out to nothing at the last card.
 // Reduced motion: the two layers cross-fade (SPEC 7.x). A new transition finishes the running one first.
 
-interface Ghost { key: number; story: RankedStory; index: number; dir: "next" | "prev"; from: string; duration: number }
+interface Ghost { key: number; story: RankedStory; index: number; dir: "next" | "prev"; from: string; duration: number;
+  /** Released from a drag: the story it goes to was already showing underneath, so it is revealed, not flown in. */
+  dragged: boolean }
 const EASE_OUT = "cubic-bezier(.2,.8,.2,1)";
 const EASE_THROW = "cubic-bezier(.25,.6,.35,1)";
 export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyHref, doneHref }: {
@@ -36,6 +38,8 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
   const cardRef = useRef<HTMLDivElement>(null);
   const ghostRef = useRef<HTMLDivElement>(null);
   const [ghost, setGhost] = useState<Ghost | null>(null);
+  // While dragging: the story underneath (next when dragging left, previous when dragging right).
+  const [peek, setPeek] = useState<"next" | "prev" | null>(null);
   const seq = useRef(0);
   const story = stories[index];
   const { read, markRead } = useReadState(date);
@@ -45,15 +49,16 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
     morph("open", () => navigate(storyHref(story.id)));
   };
 
-  const transition = (d: "next" | "prev", release: Release) => {
+  const transition = (d: "next" | "prev", release: Release, target?: number) => {
     const el = cardRef.current;
+    setPeek(null);
     // Finish whatever is running so rapid presses step cleanly.
     el?.getAnimations().forEach((a) => a.finish());
     ghostRef.current?.getAnimations().forEach((a) => a.finish());
     if (d === "prev" && index === 0) return;
     // A story counts as read once you move past it (or open it), not by time on screen (DECISIONS D-010).
     if (d === "next" && story) markRead(story.id);
-    if (d === "next" && index >= stories.length - 1) {
+    if (d === "next" && index >= stories.length - 1 && target === undefined) {
       // Last card: throw it off, then show the "edition complete" page.
       if (!el || reduced) return navigate(doneHref);
       const w = el.offsetWidth;
@@ -68,14 +73,21 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
       duration = Math.min(360, Math.max(180, remaining / -release.velocity));
     }
     if (el) el.style.transform = "";
-    setGhost({ key: ++seq.current, story, index, dir: d, from: release.from, duration });
-    setIndex(d === "next" ? index + 1 : index - 1);
+    setGhost({ key: ++seq.current, story, index, dir: d, from: release.from, duration, dragged: release.dx !== 0 });
+    setIndex(target ?? (d === "next" ? index + 1 : index - 1));
+  };
+  /** Jump to a story from the dots / bars, with the same animation as one step. */
+  const goTo = (i: number) => {
+    if (i === index || i < 0 || i >= stories.length) return;
+    transition(i > index ? "next" : "prev", { from: "none", dx: 0, velocity: 0 }, i);
   };
 
   const { handlers, commit } = useSwipe(cardRef, {
     onOpen: open, onCommit: transition, prevDragFactor: 0.4, openAnimation: false,
     canNext: stories.length > 0, canPrev: index > 0, reducedMotion: reduced,
+    onDrag: (dir) => setPeek(dir),
   });
+  const peekStory = peek === "next" ? stories[index + 1] : peek === "prev" ? stories[index - 1] : undefined;
 
   // Runs before paint, so the new card never shows unanimated.
   useLayoutEffect(() => {
@@ -96,8 +108,17 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
         { opacity: 1, offset: 0.75 },
         { transform: `translateX(${-w * 1.2}px) translateY(24px) rotate(-9deg)`, opacity: 0 },
       ], { duration: ghost.duration, easing: EASE_THROW, fill: "forwards" });
-      el.animate([{ transform: inStack, opacity: 0.6 }, { transform: "none", opacity: 1 }],
+      el.animate([{ transform: inStack, opacity: ghost.dragged ? 1 : 0.6 }, { transform: "none", opacity: 1 }],
         { duration: 380, delay: 30, easing: EASE_OUT, fill: "backwards" });
+    } else if (ghost.dragged) {
+      // Dragged right: the previous story was already lying underneath. The old card slides off to the
+      // right and the previous one lifts up into place.
+      const w = g.offsetWidth;
+      ghostAnim = g.animate([
+        { transform: ghost.from, opacity: 1 },
+        { transform: `translateX(${w * 1.1}px) translateY(16px) rotate(6deg)`, opacity: 0 },
+      ], { duration: 320, easing: EASE_THROW, fill: "forwards" });
+      el.animate([{ transform: inStack }, { transform: "none" }], { duration: 320, easing: EASE_OUT, fill: "backwards" });
     } else {
       const w = el.offsetWidth;
       el.animate([{ transform: `translateX(${-w * 1.15}px) rotate(-7deg)` }, { transform: "none" }],
@@ -140,17 +161,22 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
         </button>
         <PaperStack ref={cardRef} className={styles.stack} {...handlers} style={{ viewTransitionName: VT.sheet }} pile={{ index, total: stories.length }}
           ghost={ghost && {
-            key: ghost.key, above: ghost.dir === "next" || reduced, ref: ghostRef,
+            key: ghost.key, above: ghost.dir === "next" || reduced || ghost.dragged, ref: ghostRef,
             content: <StoryCard story={ghost.story} layout="desktop" storyHref={storyHref(ghost.story.id)}
               progress={<ProgressDots total={stories.length} current={ghost.index} readCount={ids.filter((id) => read.has(id)).length} readIds={read} ids={ids} />} />,
-          }}>
+          }}
+          under={peekStory && !ghost ? {
+            transform: pilePose("desktop", 1, index + 1),
+            content: <StoryCard story={peekStory} layout="desktop" storyHref={storyHref(peekStory.id)}
+              progress={<ProgressDots total={stories.length} current={index + (peek === "next" ? 1 : -1)} readCount={ids.filter((id) => read.has(id)).length} readIds={read} ids={ids} />} />,
+          } : null}>
           <StoryCard
             story={story}
             layout="desktop"
             storyHref={storyHref(story.id)}
             onOpen={open}
             morph
-            progress={<ProgressDots total={stories.length} current={index} readCount={ids.filter((id) => read.has(id)).length} readIds={read} ids={ids} />}
+            progress={<ProgressDots total={stories.length} current={index} readCount={ids.filter((id) => read.has(id)).length} readIds={read} ids={ids} onSelect={goTo} />}
           />
         </PaperStack>
         <button type="button" className={styles.arrow} onClick={() => commit("next")} aria-label={t("reader.next")}>
@@ -166,17 +192,22 @@ export function NewsCardShuffle({ stories, index, setIndex, date, layout, storyH
       {live}
       <div className={styles.deck} style={{ marginBottom: pileReserve(stories.length) }}>
         <Pile index={index} total={stories.length} layout="mobile" className={styles.sheet} />
+        {peekStory && !ghost && (
+          <div className={styles.ghost} aria-hidden="true" inert style={{ zIndex: 1, transform: pilePose("mobile", 1, index + 1) }}>
+            <StoryCard story={peekStory} layout="mobile" storyHref={storyHref(peekStory.id)} />
+          </div>
+        )}
         <div ref={cardRef} className={styles.top} {...handlers} style={{ viewTransitionName: VT.sheet }}>
           <StoryCard story={story} layout="mobile" storyHref={storyHref(story.id)} onOpen={open} morph />
         </div>
         {ghost && (
           <div key={ghost.key} ref={ghostRef} className={styles.ghost} aria-hidden="true" inert
-            style={{ zIndex: ghost.dir === "next" || reduced ? 3 : 1 }}>
+            style={{ zIndex: ghost.dir === "next" || reduced || ghost.dragged ? 3 : 1 }}>
             <StoryCard story={ghost.story} layout="mobile" storyHref={storyHref(ghost.story.id)} />
           </div>
         )}
       </div>
-      <Pager total={stories.length} current={index} />
+      <Pager total={stories.length} current={index} onSelect={goTo} />
       <div className={styles.buttons}>
         <button type="button" className={styles.navBtn} onClick={() => commit("prev")} disabled={index === 0} aria-label={t("reader.prev")}>
           <Icon name="prev" size={20} />

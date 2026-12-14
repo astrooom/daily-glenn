@@ -41,9 +41,12 @@ export function ScoreGuide() {
       : <span className={styles.out}>× {t("how.points.out")}</span>;
 
   return (
-    <section className={styles.guide} aria-labelledby="points-h">
-      <h2 id="points-h" className={styles.title}>{t("how.points.title")}</h2>
-      <p className={styles.intro}>{t("how.points.intro")}</p>
+    // Collapsed by default so "How we choose" stays short; the summary says what is inside.
+    <details className={styles.guide}>
+      <summary className={styles.summary}>
+        <h2 className={styles.title}>{t("how.points.title")}</h2>
+        <p className={styles.intro}>{t("how.points.intro")}</p>
+      </summary>
 
       <h3 className={styles.step}>{t("how.points.coverage")}</h3>
       <div className={styles.tableWrap}>
@@ -94,6 +97,6 @@ export function ScoreGuide() {
           </div>
         ))}
       </div>
-    </section>
+    </details>
   );
 }

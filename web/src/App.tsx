@@ -12,7 +12,7 @@ import { StoryPage } from "./pages/StoryPage";
 import { Shell } from "./shells/Shell";
 import { AppProvider } from "./state/AppContext";
 
-/** Onboarding shows once (SPEC 2.3 / 8); it can be re-run from Settings. */
+/** Onboarding shows once (SPEC 2.3 / 8); Settings → Advanced settings can restart it (for testing). */
 function FirstVisit() {
   const [onboarded] = useStored<boolean>(KEYS.onboarded, false);
   const nav = useNavigate();

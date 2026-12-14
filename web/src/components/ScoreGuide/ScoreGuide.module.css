@@ -29,3 +29,11 @@
 .in { color: var(--color-positive); font-weight: 700; font-size: var(--fs-label); }
 .out { color: var(--color-negative); font-weight: 700; font-size: var(--fs-label); }
 .caption { caption-side: top; text-align: left; font-size: var(--fs-label); color: var(--color-muted); padding-bottom: var(--space-1); }
+
+/* Expandable: the title row is the toggle. */
+.summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: 1fr auto; column-gap: var(--space-3); }
+.summary::-webkit-details-marker { display: none; }
+.summary > * { grid-column: 1; }
+.summary::after { content: "▾"; grid-column: 2; grid-row: 1; font-size: 1.2em; transition: transform 0.15s; }
+.guide[open] > .summary::after { transform: rotate(180deg); }
+.guide[open] > .summary { margin-bottom: var(--space-2); }

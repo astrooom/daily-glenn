@@ -13,11 +13,12 @@ const FEEDS = generated.feeds;
 export function HowWeChoosePage() {
   const { t } = useApp();
   const desktop = useIsDesktop();
+  // Each step opens on demand, so the page is a short list of questions first (all closed).
   const sections = [1, 2, 3, 4].map((n) => (
-    <section key={n} className={styles.howSection}>
-      <h2 className={styles.h2}>{t(`how.s${n}.title`)}</h2>
+    <details key={n} className={`${styles.howSection} ${styles.expander}`}>
+      <summary><h2 className={styles.h2}>{t(`how.s${n}.title`)}</h2></summary>
       <p className={styles.para}>{t(`how.s${n}.body`)}</p>
-    </section>
+    </details>
   ));
   const sourceGroup = (scope: "local" | "national") => (
     <div className={styles.sourceGroup}>

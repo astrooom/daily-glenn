@@ -51,12 +51,7 @@ export function StoryCard({ story, layout, progress, storyHref, onOpen, morph = 
 
   return (
     <article className={styles.mobile} aria-labelledby={`h-${story.id}`} style={bodyVT}>
-      {story.image?.url && (
-        <figure className={styles.figure}>
-          <img src={story.image.url} alt="" loading="lazy" draggable={false} referrerPolicy="no-referrer" />
-          <figcaption>{t("card.photo", { credit: story.image.credit })}</figcaption>
-        </figure>
-      )}
+      {/* No image on the phone card: it changed the card height between stories. It is on the full story. */}
       <div className={styles.body}>
         <p className={styles.mLabel} style={kickerVT}>{label}</p>
         <h2 id={`h-${story.id}`} className={styles.mHeadline} style={titleVT}>{text.headline}</h2>

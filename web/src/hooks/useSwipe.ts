@@ -15,6 +15,9 @@ export interface SwipeOptions {
   openAnimation?: boolean;      // how far the card follows a "previous" drag (1 = with the finger)
   /** Take over next/prev transitions (e.g. a two-layer card stack). Gets where the card was released. */
   onCommit?: (dir: "next" | "prev", release: Release) => void;
+  /** Which way a sideways drag is heading (null when it ends without a move), so the caller can show
+   *  the story that would come next underneath the card. */
+  onDrag?: (dir: "next" | "prev" | null) => void;
 }
 
 export interface Release { from: string; dx: number; velocity: number }
@@ -27,7 +30,7 @@ const EASE_OUT = "cubic-bezier(.2,.8,.2,1)";
  * via transform only; on release it commits or springs back. Returns handlers to spread on the card.
  */
 export function useSwipe(ref: RefObject<HTMLElement | null>, o: SwipeOptions) {
-  const st = useRef({ id: -1, x0: 0, y0: 0, t0: 0, dx: 0, dy: 0, axis: null as Axis, moved: false, lastX: 0, lastT: 0, vx: 0 });
+  const st = useRef({ id: -1, x0: 0, y0: 0, t0: 0, dx: 0, dy: 0, axis: null as Axis, moved: false, lastX: 0, lastT: 0, vx: 0, dir: null as "next" | "prev" | null });
   const opts = useRef(o);
   opts.current = o;
 
@@ -47,7 +50,14 @@ export function useSwipe(ref: RefObject<HTMLElement | null>, o: SwipeOptions) {
     });
   };
 
+  const report = (dir: "next" | "prev" | null) => {
+    if (st.current.dir === dir) return;
+    st.current.dir = dir;
+    opts.current.onDrag?.(dir);
+  };
+
   const springBack = () => {
+    report(null);
     const el = ref.current;
     if (!el) return;
     const from = el.style.transform || "none";
@@ -94,7 +104,7 @@ export function useSwipe(ref: RefObject<HTMLElement | null>, o: SwipeOptions) {
     if (e.button !== 0 || st.current.id !== -1) return;
     const target = e.target as HTMLElement;
     if (target.closest("input, select, textarea")) return;
-    st.current = { id: e.pointerId, x0: e.clientX, y0: e.clientY, t0: e.timeStamp, dx: 0, dy: 0, axis: null, moved: false, lastX: e.clientX, lastT: e.timeStamp, vx: 0 };
+    st.current = { id: e.pointerId, x0: e.clientX, y0: e.clientY, t0: e.timeStamp, dx: 0, dy: 0, axis: null, moved: false, lastX: e.clientX, lastT: e.timeStamp, vx: 0, dir: null };
   }, []);
 
   const onPointerMove = useCallback((e: RPointerEvent) => {
@@ -111,6 +121,7 @@ export function useSwipe(ref: RefObject<HTMLElement | null>, o: SwipeOptions) {
     if (dt > 0) s.vx = (e.clientX - s.lastX) / dt;
     s.lastX = e.clientX;
     s.lastT = e.timeStamp;
+    if (s.axis === "x") report(s.dx < 0 ? (opts.current.canNext ? "next" : null) : s.dx > 0 ? (opts.current.canPrev ? "prev" : null) : null);
     if (opts.current.reducedMotion) return;
     if (s.axis === "x") {
       const { canNext, canPrev } = opts.current;

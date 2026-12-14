@@ -83,8 +83,6 @@ export function StoryPage() {
         <>
           <h2 className={styles.h2}>{t("story.whatHappened")}</h2>
           <p className={styles.para}>{text.summary}</p>
-          <h2 className={styles.h2}>{t("story.forYou")}</h2>
-          <p className={styles.para}>{text.framing}</p>
         </>
       )}
       <section className={styles.sourceBox} aria-labelledby="src-h">

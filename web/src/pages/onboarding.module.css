@@ -27,6 +27,9 @@
 .exList li { font-family: var(--font-headline); font-weight: 700; font-size: calc(var(--fs-m-body) * 1.05); line-height: 1.25; padding: var(--space-2) 0; border-top: 1px solid var(--color-rule); }
 .exList li:first-child { border-top: 0; padding-top: 0; }
 .choose { margin-top: var(--space-2); }
+.chooseRow { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); }
+.ask { font-weight: 700; }
+.choose .small { margin: var(--space-2) 0 0; min-height: 2lh; }
 .actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .actions > * { flex: 1 1 200px; }
 .wide .actions { justify-content: center; }

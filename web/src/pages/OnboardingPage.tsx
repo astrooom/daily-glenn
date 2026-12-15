@@ -19,7 +19,7 @@ import styles from "./onboarding.module.css";
 
 // Lofi 2 onboarding 178:1984, built from the reader's parts so it looks and works like the rest of the
 // site: the same header, paper card (paper stack on desktop), bars, ← → arrows and keys, and the same
-// Less/More control as News preferences. Shown once; restart it from Settings → Advanced settings.
+// MORE switch as News preferences (D-017). Shown once; restart it from Settings → Advanced settings.
 export function OnboardingPage() {
   const { t, lang, prefsApi, settingsApi } = useApp();
   const { prefs, setMore } = prefsApi;
@@ -89,8 +89,12 @@ export function OnboardingPage() {
         </ul>
       </div>
       <div className={styles.choose}>
-        <MoreToggle on={prefs[topic.key] === "more"} label={t("prefs.groupLabel", { topic: topic[lang] })} text={t("prefs.more")}
-          onChange={(on) => setMore(topic.key, on)} />
+        <div className={styles.chooseRow}>
+          <span className={styles.ask}>{t("onb.moreAsk", { topic: topic[lang].toLocaleLowerCase(lang) })}</span>
+          <MoreToggle on={prefs[topic.key] === "more"} label={t("prefs.groupLabel", { topic: topic[lang] })} text={t("prefs.more")}
+            onChange={(on) => setMore(topic.key, on)} />
+        </div>
+        <p className={styles.small}>{prefs[topic.key] === "more" ? t("onb.moreOn") : t("onb.moreHint")}</p>
       </div>
     </div>
     );

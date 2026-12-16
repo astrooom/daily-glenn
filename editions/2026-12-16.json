@@ -1,0 +1,2885 @@
+{
+ "edition_date": "2026-12-16",
+ "published_at": "2026-12-16T07:00:00+01:00",
+ "generated_at": "2026-12-16T04:30:23+00:00",
+ "window": {
+  "from": "2026-12-14T07:00:00+01:00",
+  "to": "2026-12-15T07:00:00+01:00",
+  "delay_hours": 24
+ },
+ "pipeline_version": "0.1.0",
+ "prompt_version": "2026-12-16.1",
+ "mode": "plain",
+ "llm": {
+  "backend": "claude+agy",
+  "model": "gemini-4-neon-low",
+  "calls": 1,
+  "candidates": 119,
+  "written": 58,
+  "chars_in": 75338,
+  "chars_out": 0,
+  "input_tokens": 0,
+  "output_tokens": 0
+ },
+ "stories": [
+  {
+   "id": "8ce05a34dd21",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.8,
+   "score_parts": {
+    "coverage": 5.0,
+    "impact": 2.5
+   },
+   "source_count": 5,
+   "single_source": false,
+   "first_published": "2026-12-14T11:51:36+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/8e1c1a95-60b1-336c-812f-ef36df6e55f7?format=auto&w=1000&s=4db687a57453c3b6d79875ed82bd83a245649f01",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Helena Norlén är död – talmannen sjukanmäler sig",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Helena Norlén är död – talmannen sjukanmäler sig",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Helena Norlén är död – talmannen sjukanmäler sig",
+     "url": "https://www.aftonbladet.se/nyheter/a/2v3124/talmannens-fru-helena-norlen-ar-dod",
+     "published_at": "2026-12-14T11:51:36+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Talmannens fru död",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d1d14527-e8bf-460a-b36f-77703b532e61",
+     "published_at": "2026-12-14T11:53:26+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Talmannens fru Helena Norlén är död",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81190",
+     "published_at": "2026-12-14T11:53:34+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Talmannens fru Helena Norlén är död",
+     "url": "https://www.svt.se/nyheter/inrikes/talmannens-fru-ar-dod",
+     "published_at": "2026-12-14T11:53:41+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Talmannens hustru Helena Norlén är död",
+     "url": "https://www.aftonbladet.se/nyheter/a/yz7vQ2/talmannens-hustru-helena-norlen-ar-dod",
+     "published_at": "2026-12-14T11:55:09+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Talmannens hustru Helena Norlén är död",
+     "url": "https://www.svd.se/a/9BEm5w/talmannens-hustru-helena-norlen-ar-dod",
+     "published_at": "2026-12-14T11:55:09+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Talmannens fru Helena Norlén är död",
+     "url": "https://www.expressen.se/nyheter/politik/talmannens-fru-helena-norlen-ar-dod",
+     "published_at": "2026-12-14T11:55:23+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Talmannens hustru död: ”Hastigt och oväntat”",
+     "url": "https://www.svd.se/a/nLwg3J/talmannens-hustru-dod-hastigt-och-ovantat",
+     "published_at": "2026-12-14T12:07:35+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Talmannens fru Helena Norlén är död",
+     "url": "https://www.gp.se/nyheter/sverige/talmannens-fru-helena-norlen-ar-dod.ecb214e1-fb65-52db-bb45-8e458be7c7a1",
+     "published_at": "2026-12-14T12:10:50+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "98f88f9ae492",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.8,
+   "score_parts": {
+    "coverage": 5.0,
+    "impact": 2.5
+   },
+   "source_count": 5,
+   "single_source": false,
+   "first_published": "2026-12-14T10:09:21+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/add37afc-899a-3bc0-b04e-953a7549c6c0?format=auto&w=1000&s=268e2ad50e1e2b361e2216dff56989c620d68749",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Carl-Johan De Geer får köpa tillbaka ”Skända flaggan”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Carl-Johan De Geer får köpa tillbaka ”Skända flaggan”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Carl-Johan De Geer får köpa tillbaka ”Skända flaggan”",
+     "url": "https://www.aftonbladet.se/nyheter/a/wd8EL5/carl-johan-de-geer-far-kopa-tillbaka-skanda-flaggan",
+     "published_at": "2026-12-14T10:09:21+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Carl-Johan de Geer får köpa ”Skända flaggan”",
+     "url": "https://www.svd.se/a/aGW2xL/carl-johan-de-geer-far-kopa-skanda-flaggan",
+     "published_at": "2026-12-14T10:19:33+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Carl-Johan de Geer får köpa ”Skända flaggan”",
+     "url": "https://www.expressen.se/nyheter/sverige/carl-johan-de-geer-far-kopa-skanda-flaggan",
+     "published_at": "2026-12-14T10:27:43+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Vändningen: Carl-Johan de Geer får köpa tillbaka ”Skända flaggan”",
+     "url": "https://www.svt.se/kultur/vandningen-polisen-erbjuder-carl-johan-de-geer-kopa-tillbaka-sina-verk",
+     "published_at": "2026-12-14T10:29:55+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Carl Johan De Geer får köpa tillbaka beslagtagna ”Skända flaggan” från polisen",
+     "url": "https://www.dn.se/kultur/carl-johan-de-geer-far-kopa-tillbaka-beslagtagna-skanda-flaggan-fran-polisen",
+     "published_at": "2026-12-14T12:33:19+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "c11d40b63a37",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.2,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.5
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-14T07:52:09+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/c7d446b2-a6ea-35ed-9872-c5bc488c2347?format=auto&w=1000&s=16f4fa5c57059a3e92775b6c3997ce8af992570f",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "SMHI varnar för plötslig ishalka",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "SMHI varnar för plötslig ishalka",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "SMHI varnar för plötslig ishalka",
+     "url": "https://www.aftonbladet.se/nyheter/a/8PBlbE/smhi-varnar-for-plotslig-ishalka",
+     "published_at": "2026-12-14T07:52:09+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "SMHI varnar för plötslig ishalka",
+     "url": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-plotslig-ishalka-twdldp",
+     "published_at": "2026-12-14T08:09:53+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Gul varning för ishalka på tisdagen",
+     "url": "https://www.gp.se/nyheter/goteborg/smhi-varnar-for-ishalka-i-vastsverige.43fd9793-5bdb-57d5-9849-868c70f8ac11",
+     "published_at": "2026-12-14T16:55:54+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Varnar för plötslig ishalka",
+     "url": "https://www.expressen.se/nyheter/sverige/varnar-for-plotslig-ishalka",
+     "published_at": "2026-12-15T04:49:28+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Varnar för plötslig ishalka",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3f39be7b-7ab3-4de7-83e6-38f037ea2494",
+     "published_at": "2026-12-15T05:47:41+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Nya gula varningar för ishalka",
+     "url": "https://www.aftonbladet.se/nyheter/a/vkOeWm/nya-gula-varningar-for-ishalka",
+     "published_at": "2026-12-15T15:37:44+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "e0b8e0616364",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.2,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.5
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-14T11:17:49+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/e54071b3-b429-3778-ad12-1081f9ce6da0?format=auto&w=1000&s=dec2da42d99a4e7921333f46c12f425367476a29",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Ryssland: Vill bygga upp Ukraina ihop med USA",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Ryssland: Vill bygga upp Ukraina ihop med USA",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Ryssland: Vill bygga upp Ukraina ihop med USA",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81188",
+     "published_at": "2026-12-14T11:17:49+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Putin förnekar \"invasion\" av Ukraina",
+     "url": "https://www.aftonbladet.se/nyheter/a/Oy3pwl/putin-fornekar-invasion-av-ukraina",
+     "published_at": "2026-12-14T17:24:25+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Putin förnekar \"invasion\" av Ukraina",
+     "url": "https://www.svd.se/a/8PBmex/putin-fornekar-invasion-av-ukraina",
+     "published_at": "2026-12-14T17:24:26+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Putin förnekar ”invasion” av Ukraina",
+     "url": "https://www.tv4.se/artikel/tt-261214-usag20putin1-512c42d4/putin-fornekar-invasion-av-ukraina-sagas",
+     "published_at": "2026-12-14T17:24:26+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Putin förnekar invasion av Ukraina",
+     "url": "https://www.gp.se/nyheter/varlden/putin-fornekar-invasion-av-ukraina.486213f6-5504-593b-8c17-39b02130d378",
+     "published_at": "2026-12-14T21:45:10+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "8ab10b044464",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.2,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.5
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-14T14:46:31+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/76b5b1a7-9b10-358d-8df1-1f1422078fa2?format=auto&w=1000&s=0ff83e1978bbb01e3812e0f238d079234361ebbe",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Utesluter inte misstroende mot Bohlin",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Utesluter inte misstroende mot Bohlin",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Utesluter inte misstroende mot Bohlin",
+     "url": "https://www.aftonbladet.se/nyheter/a/7P50oo/utesluter-inte-misstroende-mot-bohlin",
+     "published_at": "2026-12-14T14:46:31+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Utesluter inte misstroende mot Bohlin",
+     "url": "https://www.svd.se/a/GPQGXJ/utesluter-inte-misstroende-mot-bohlin",
+     "published_at": "2026-12-14T14:46:32+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Bohlins svar efter elilskan: ”Kan inte ge dig ett exakt datum”",
+     "url": "https://www.tv4.se/artikel/3n4eVB1RzWkjOxnUpPbRJO/bohlins-svar-efter-eliskan-kan-inte-ge-dig-ett-exakt-datum",
+     "published_at": "2026-12-15T07:09:01+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Dadgostar och Bohlin i möte om elkrisen: ”Vansinniga priser”",
+     "url": "https://www.tv4.se/artikel/40phTDvVWYvzpbLi94enrj/dadgostar-och-bohlin-i-moete-om-elkrisen-vansinniga-elpriser",
+     "published_at": "2026-12-15T11:39:48+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Bohlin (M) utesluter inte V-förslag om Sverigepriser",
+     "url": "https://www.gp.se/politik/bohlin-m-utesluter-inte-v-forslag-om-sverigepriser.984abef4-f517-591c-838c-01574bd79658",
+     "published_at": "2026-12-15T11:55:55+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "f2ce0768b04a",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.2,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.5
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-14T15:11:47+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/13297374-7f36-384e-88e2-ba0f6a0d9799?format=auto&w=1000&s=162ee689ed084dea791d93282d14709fded154d4",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "V-ledarens krav inför mötet med ministern: ”Helt ohållbart”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "V-ledarens krav inför mötet med ministern: ”Helt ohållbart”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "V-ledarens krav inför mötet med ministern: ”Helt ohållbart”",
+     "url": "https://www.svt.se/nyheter/inrikes/v-ledarens-krav-infor-motet-med-ministern-helt-ohallbart",
+     "published_at": "2026-12-14T15:11:47+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Efter elprismötet mellan Dadgostar (V) och Bohlin (M): ”Konstruktiva idéer”",
+     "url": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
+     "published_at": "2026-12-15T10:34:22+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Bohlin efter elmötet med V: Värt köra i botten",
+     "url": "https://www.svd.se/a/oM6WWj/bohlin-efter-elmotet-med-v-vart-kora-i-botten",
+     "published_at": "2026-12-15T11:23:07+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Bohlin efter elmötet med V: Värt köra i botten",
+     "url": "https://www.expressen.se/nyheter/politik/bohlin-efter-elmotet-med-v-vart-kora-i-botten",
+     "published_at": "2026-12-15T11:39:32+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Dadgostar och Bohlin: ”Bra och konstruktivt möte”",
+     "url": "https://www.dn.se/sverige/dadgostar-och-bohlin-bra-och-konstruktivt-mote",
+     "published_at": "2026-12-15T12:42:41+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "25d02fcfa12d",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.2,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.5
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-14T08:35:18+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/7d6ef25f-ea4f-3bc6-ace6-fd555029a76b?format=auto&w=1000&s=979bbc5e5f242cfd5dd63c934ab523fc92b7c101",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Karin Falck död – producerade SVT:s folkkära tv-serier",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Karin Falck död – producerade SVT:s folkkära tv-serier",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Karin Falck död – producerade SVT:s folkkära tv-serier",
+     "url": "https://www.expressen.se/noje/tv-pionjaren-karin-falck-dod",
+     "published_at": "2026-12-14T08:35:18+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Tv-pionjären Karin Falck död",
+     "url": "https://www.svd.se/a/2v31vv/tv-pionjaren-karin-falck-dod",
+     "published_at": "2026-12-14T08:35:37+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Tv-pionjären Karin Falck är död",
+     "url": "https://www.dn.se/kultur/tv-pionjaren-karin-falck-ar-dod",
+     "published_at": "2026-12-14T09:08:27+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Karin Falck är död – blev 94 år",
+     "url": "https://www.tv4.se/artikel/DZKVjgL11gmKrfJBNGrMK/karin-falck-aer-doed-blev-94-ar",
+     "published_at": "2026-12-14T11:13:22+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "f3e518225774",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.2,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.5
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-14T14:19:13+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/87830498-ddf9-3d0c-b7ee-723f2117485e?format=auto&w=1000&s=d3e88d03b24472ac500b89be6e31745917cdd716",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Hultqvist (S) lämnar sitt uppdrag",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Hultqvist (S) lämnar sitt uppdrag",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Hultqvist (S) lämnar sitt uppdrag",
+     "url": "https://www.aftonbladet.se/nyheter/a/xJ4PwX/hultqvist-s-lamnar-sitt-uppdrag",
+     "published_at": "2026-12-14T14:19:13+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Peter Hultqvist slutar",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6f2276ca-ce14-49a9-883f-5779d5ddf2ec",
+     "published_at": "2026-12-14T14:19:23+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Hultqvist (S) lämnar sitt uppdrag: ”Är överens”",
+     "url": "https://www.svd.se/a/Wmqb3k/peter-hultqvist-slutar-som-talesperson-for-forsvarsfragor",
+     "published_at": "2026-12-14T14:30:07+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "S-toppen avgår: Överens med partiet",
+     "url": "https://www.gp.se/politik/s-toppen-avgar-overens-med-partiet.c190f9bc-8102-55f1-a419-0e03de0b2783",
+     "published_at": "2026-12-14T14:40:38+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "6fd7fb59e11f",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.2,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.5
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-14T17:08:55+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/7d657ad8-6815-31cb-a5aa-4ca371e42e89?format=auto&w=1000&s=5333a378c0803e734cbddca4bf25001197c926d2",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Kungen vann hyresbråk – Abba-Benny överklagar",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Kungen vann hyresbråk – Abba-Benny överklagar",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Kungen vann hyresbråk – Abba-Benny överklagar",
+     "url": "https://www.expressen.se/nyheter/kungligt/kungen-vann-hyresbrak-abba-benny-overklagar",
+     "published_at": "2026-12-14T17:08:55+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Abba-Benny drar kungen inför HD – bråk om hyran",
+     "url": "https://www.aftonbladet.se/nyheter/a/3B69k0/abba-benny-drar-kungen-infor-hd-brak-om-hyran",
+     "published_at": "2026-12-14T18:16:07+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Abba-Benny drar kungen inför högsta domstolen",
+     "url": "https://www.svd.se/a/j3zB9e/abba-benny-drar-kungen-infor-hd-brak-om-hyran",
+     "published_at": "2026-12-14T18:16:07+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Benny Andersson överklagar Kungens chockhöjning",
+     "url": "https://www.dn.se/sverige/benny-andersson-overklagar-kungens-chockhojning",
+     "published_at": "2026-12-15T09:59:09+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "8602544c0f55",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 3.5,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-14T06:35:51+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/c144deaa-56e9-4c31-9f19-42d55915c537.jpeg?io=1&width=1000",
+    "credit": "DN Göteborg"
+   },
+   "sv": {
+    "headline": "I dag håller Volvo Cars krismöte – hör experten om företagets utmaningar",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "I dag håller Volvo Cars krismöte – hör experten om företagets utmaningar",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "I dag håller Volvo Cars krismöte – hör experten om företagets utmaningar",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/idag-haller-volvo-cars-krismote-hor-expertern-om-foretagets-utmaningar",
+     "published_at": "2026-12-14T06:35:51+00:00"
+    },
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Volvo Cars om mötet: Inga nya varsel",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/volvo-cars-om-motet-inga-nya-varsel",
+     "published_at": "2026-12-14T12:02:47+00:00"
+    },
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "”Inget nytt” från Volvo Cars under ödesmötet",
+     "url": "https://www.dn.se/ekonomi/inget-nytt-fran-volvo-cars-under-odesmotet",
+     "published_at": "2026-12-14T14:26:38+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "d3c9aa1b1fa1",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-14T11:15:01+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/8e4668b3-8712-45a2-90db-38e23e36523a.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Drömmer du om en vit jul? Åk till fjällen",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Drömmer du om en vit jul? Åk till fjällen",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Drömmer du om en vit jul? Åk till fjällen",
+     "url": "https://www.dn.se/sverige/drommer-du-om-en-vit-jul-ak-till-fjallen",
+     "published_at": "2026-12-14T11:15:01+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Första prognosen – så blir julvädret",
+     "url": "https://www.expressen.se/nyheter/sverige/forsta-prognosen-sa-blir-julvadret",
+     "published_at": "2026-12-15T06:41:30+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Första prognosen – så blir julvädret",
+     "url": "https://www.expressen.se/nyheter/vader/forsta-prognosen-sa-blir-julvadret",
+     "published_at": "2026-12-15T07:46:33+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Prognosen: Ingen vit jul i stora delar av Sverige",
+     "url": "https://www.svd.se/a/M511mB/vit-jul-2026-sno-pa-julafton-i-sverige",
+     "published_at": "2026-12-15T16:58:59+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "2e82e38a0579",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-14T12:05:04+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/23c6c5ad-c060-4cc4-80b7-649251f2a5d8.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Stödet till talmannen efter fruns död: ”Mina tankar är hos er”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Stödet till talmannen efter fruns död: ”Mina tankar är hos er”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Stödet till talmannen efter fruns död: ”Mina tankar är hos er”",
+     "url": "https://www.expressen.se/nyheter/sverige/stodet-till-talmannen-efter-fruns-dod-mina-tankar-ar-hos-er",
+     "published_at": "2026-12-14T12:05:04+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Talmannens fru död – blev 51 år gammal: ”Hastigt och oväntat”",
+     "url": "https://www.tv4.se/artikel/3bq6eJAkJbTxcu8BbIQc7i/talmannens-fru-doed-blev-51-ar-gammal",
+     "published_at": "2026-12-14T12:09:39+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Talmannens hustru död",
+     "url": "https://www.dn.se/sverige/talmannens-hustru-dod",
+     "published_at": "2026-12-14T12:12:07+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Sänd dina kondoleanser till talmannen",
+     "url": "https://www.expressen.se/nyheter/politik/sand-dina-kondoleanser-till-talmannen",
+     "published_at": "2026-12-14T12:52:50+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "ed05429dcbed",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-14T14:14:29+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/445fda78-87f7-4acb-a9b8-77ba0a39656f.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Peter Hultqvist (S): Därför lämnar jag mitt uppdrag",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Peter Hultqvist (S): Därför lämnar jag mitt uppdrag",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Peter Hultqvist (S): Därför lämnar jag mitt uppdrag",
+     "url": "https://www.dn.se/sverige/peter-hultqvist-s-darfor-lamnar-jag-mitt-uppdrag",
+     "published_at": "2026-12-14T14:14:29+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Peter Hultqvist (S) lämnar sitt uppdrag – fler förändringar väntas",
+     "url": "https://www.expressen.se/nyheter/politik/peter-hultqvist-s-lamnar-sitt-uppdrag-fler-forandringar-vantas",
+     "published_at": "2026-12-14T14:35:00+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Hultqvist (S)lämnar: ”Släppa fram någon ny”",
+     "url": "https://www.svt.se/nyheter/inrikes/hultqvist-s-bor-gora-nagot-annat-eller-slappa-fram-nagon-ny",
+     "published_at": "2026-12-14T16:26:34+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Officer blir försvarspolitisk talesperson för S",
+     "url": "https://www.dn.se/sverige/officer-blir-forsvarspolitisk-talesperson-for-s",
+     "published_at": "2026-12-15T17:30:23+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "4b25ed35fa07",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-14T15:29:33+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/3975ca61-35e1-385c-bf0d-dbcd04e664dd?format=auto&w=1000&s=852e8e7a53c528cb5c6d3b5e5d35ba61c106d4be",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Volvos krisdrag",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Volvos krisdrag",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Volvos krisdrag",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c6c855ee-7fbc-4470-8bdf-c0c183a23281",
+     "published_at": "2026-12-14T15:29:33+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Volvo Cars-vd:ns drag: Ring gamla dieselkunder",
+     "url": "https://www.aftonbladet.se/nyheter/a/lMzAOo/volvo-cars-vd-hakan-samuelsson-om-krisen-och-framtiden",
+     "published_at": "2026-12-14T15:39:02+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Volvo Cars ska ringa till kunder med bensinbil",
+     "url": "https://www.svd.se/a/dJmO1w/volvo-cars-ska-ringa-till-kunder-med-bensinbil",
+     "published_at": "2026-12-14T15:45:41+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Volvos nya krisdrag – ska ringa upp kunderna",
+     "url": "https://www.expressen.se/nyheter/sverige/volvos-nya-krisdrag-ska-ringa-upp-kunderna",
+     "published_at": "2026-12-14T16:20:52+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "161db853b957",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-14T18:06:21+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/71167c47-5db5-3af7-a0bf-702ddc6e01cc?format=auto&w=1000&s=fe253ddc31143c257c9b8e54c290c0ff4f0d8447",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Nya eurosedlar klubbade – så ser de ut",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Nya eurosedlar klubbade – så ser de ut",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Nya eurosedlar klubbade – så ser de ut",
+     "url": "https://www.aftonbladet.se/nyheter/a/9BEvjp/nya-eurosedlar-klubbade-sa-ser-de-ut",
+     "published_at": "2026-12-14T18:06:21+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Så ser de nya eurosedlarna ut",
+     "url": "https://www.dn.se/varlden/sa-ser-de-nya-eurosedlarna-ut",
+     "published_at": "2026-12-14T18:48:18+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Så ser de nya eurosedlarna ut",
+     "url": "https://www.dn.se/ekonomi/sa-ser-de-nya-eurosedlarna-ut",
+     "published_at": "2026-12-14T18:48:18+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Eurosedlarna får ny design – då börjar de användas",
+     "url": "https://www.gp.se/ekonomi/klart-sa-ska-de-nya-eurosedlarna-se-ut.71a3c567-74e8-528c-903a-6e1a1387abda",
+     "published_at": "2026-12-14T19:24:54+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "84cbb32c569f",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-14T07:37:31+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/fa630b01-1e59-3bda-aa83-83d3f9d9e19e?format=auto&w=1000&s=2239ed41977ebda2bc173d1058b3b352aee9b007",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Så många kommuner höjer skatten nästa år",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Så många kommuner höjer skatten nästa år",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Så många kommuner höjer skatten nästa år",
+     "url": "https://www.svd.se/a/Pvyrke/sa-manga-kommuner-hojer-skatten-nasta-ar",
+     "published_at": "2026-12-14T07:37:31+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Här sänks skatten – och här höjs den",
+     "url": "https://www.expressen.se/nyheter/sverige/har-sanks-skatten-och-har-hojs-den",
+     "published_at": "2026-12-14T10:59:31+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Lista: Här sänks skatten nästa år – i flera västsvenska kommuner",
+     "url": "https://www.gp.se/nyheter/vastsverige/har-ar-kommunerna-som-far-lagre-skatt-2027.146ceaa3-d92b-515f-8606-29819902808d",
+     "published_at": "2026-12-15T04:43:14+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "d0d7bb07f62f",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-14T08:01:00+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/105f27d6-dda0-38ab-a3f5-2f84904d7e26?format=auto&w=1000&s=cab29f0b6c879dda2086f6c0083d7e11606430df",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Åtal dröjer ytterligare efter Fagerstadådet",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Åtal dröjer ytterligare efter Fagerstadådet",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Åtal dröjer ytterligare efter Fagerstadådet",
+     "url": "https://www.aftonbladet.se/nyheter/a/oM6RRW/atal-drojer-ytterligare-efter-fagerstadadet",
+     "published_at": "2026-12-14T08:01:00+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Skolattacken i Fagersta – åtal skjuts upp",
+     "url": "https://www.svt.se/nyheter/lokalt/vastmanland/skolattacken-i-fagersta-aklagaren-begar-mer-tid",
+     "published_at": "2026-12-14T08:03:34+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Åtal dröjer ytterligare efter Fagerstadådet",
+     "url": "https://www.expressen.se/nyheter/sverige/atal-drojer-ytterligare-efter-fagerstadadet",
+     "published_at": "2026-12-14T08:09:45+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "558c62c62828",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-14T10:18:02+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/77b7f966-f82e-467e-8f78-1c7dd1e762f3.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Efter branden i Älvsjö – SL skärper förbud mot elsparkcyklar",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Efter branden i Älvsjö – SL skärper förbud mot elsparkcyklar",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Efter branden i Älvsjö – SL skärper förbud mot elsparkcyklar",
+     "url": "https://www.dn.se/sverige/efter-branden-i-alvsjo-sl-skarper-forbud-mot-elsparkcyklar",
+     "published_at": "2026-12-14T10:18:02+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "SL förbjuder elsparkcyklar på pendeltåg",
+     "url": "https://www.svt.se/nyheter/lokalt/stockholm/sl-forbjuder-elsparkcyklar-pa-pendeltag",
+     "published_at": "2026-12-14T10:53:07+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Stopp för elsparkcyklar i SL:s spårtrafik",
+     "url": "https://www.expressen.se/nyheter/sverige/stopp-for-elsparkcyklar-i-sls-spartrafik",
+     "published_at": "2026-12-14T10:59:13+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "b27e7e946aa9",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-14T14:00:17+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/f4298616-935b-376c-b315-7af5c4d21bb9?format=auto&w=1000&s=bfdf035d6278841e9aafd9a15d44da4a9a7505f7",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Tillslag i tolv länder mot cyberutpressare",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Tillslag i tolv länder mot cyberutpressare",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Tillslag i tolv länder mot cyberutpressare",
+     "url": "https://www.aftonbladet.se/nyheter/a/dJmOGA/tillslag-i-tolv-lander-mot-cyberutpressare",
+     "published_at": "2026-12-14T14:00:17+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Tillslag i tolv länder mot cyberutpressare",
+     "url": "https://www.svd.se/a/JnEopm/tillslag-i-tolv-lander-mot-cyberutpressare",
+     "published_at": "2026-12-14T14:00:18+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Stort tillslag mot hackergruppen Akira – misstänks ha utpressat hundratals svenska mål",
+     "url": "https://www.dn.se/sverige/stort-tillslag-mot-hackergruppen-akira-misstanks-ha-utpressat-hundratals-svenska-mal",
+     "published_at": "2026-12-14T14:07:16+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "f6c9d0e33e96",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-14T22:35:58+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/4c9f4156-51ff-3a9e-937d-4e1a339e4063?format=auto&w=1000&s=bac38744eaafc83101429f535dc83487a4e4d7c0",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Här bryter Trump mot traditionen på G20-toppmötet",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Här bryter Trump mot traditionen på G20-toppmötet",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Här bryter Trump mot traditionen på G20-toppmötet",
+     "url": "https://www.expressen.se/nyheter/varlden/har-bryter-trump-mot-traditionen-pa-g20-toppmotet",
+     "published_at": "2026-12-14T22:35:58+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Trump: Zelenskyj vill inte ha avtal",
+     "url": "https://www.aftonbladet.se/nyheter/a/ezPJ3l/trump-zelenskyj-vill-inte-ha-avtal",
+     "published_at": "2026-12-15T23:13:12+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Trump: Zelenskyj vill inte ha avtal",
+     "url": "https://www.svd.se/a/g30Eba/trump-zelenskyj-vill-inte-ha-avtal",
+     "published_at": "2026-12-15T23:13:13+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "5c40f8e940d1",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T06:09:27+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/4067ca28-43fb-3721-8af2-3a880a42cb89",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Då flyger Försvarsmaktens julgran över Göteborg",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Då flyger Försvarsmaktens julgran över Göteborg",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Då flyger Försvarsmaktens julgran över Göteborg",
+     "url": "https://www.gp.se/nyheter/goteborg/darfor-flyger-stridsflyg-i-granformation.451a1752-0d3f-553c-a4b6-a470bb62de90",
+     "published_at": "2026-12-14T06:09:27+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "118ec656954f",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T08:00:09+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/0744feac-b49c-3f3e-8fe8-b786f6d14171",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Valter Nilsson tillbaka till Bananpiren",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Valter Nilsson tillbaka till Bananpiren",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Valter Nilsson tillbaka till Bananpiren",
+     "url": "https://www.gp.se/kultur/embargo-mandag-09-00-valter-nilsson-gor-ny-konsert-pa-bananpiren.5d1ec501-c502-5c22-a0a9-d1d864c73ce2",
+     "published_at": "2026-12-14T08:00:09+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "c98fa7a48ff3",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T09:04:11+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/c4fbf735-e9d8-3db8-979c-6244f02bcc8c",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Öppnar för att återvända till Göteborg",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Öppnar för att återvända till Göteborg",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Öppnar för att återvända till Göteborg",
+     "url": "https://www.gp.se/sport/uts-oppnar-for-att-atervanda-till-goteborg.37cb52b3-ab82-55e7-a958-a36fc0a9d138",
+     "published_at": "2026-12-14T09:04:11+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "S-toppen i Göteborg får ny topposition",
+     "url": "https://www.gp.se/politik/forandringar-i-s-efter-kritiken-goteborgaren-far-ny-roll.a63eb53a-c1f9-573f-97d2-feebfaccddd1",
+     "published_at": "2026-12-15T16:44:48+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "12b94dec72e0",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T09:04:32+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/73765b89-f564-3ad7-a64c-f21197210691",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Humor, jazz och en lagom dos musikalisk julnostalgi",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Humor, jazz och en lagom dos musikalisk julnostalgi",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Humor, jazz och en lagom dos musikalisk julnostalgi",
+     "url": "https://www.gp.se/kultur/musik/konsertrecension/recension-amanda-ginsburg-det-ar-jul-nu-igen-konserthuset-stenhammarsalen-13-december.72c0073a-0163-5dc7-83d4-85f1d7cae96a",
+     "published_at": "2026-12-14T09:04:32+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "2fa0eb9f96b7",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T09:13:08+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/07c6d216-84e7-32f0-ba34-4c75d8013976",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Här är Göteborgs nya medelpunkt",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Här är Göteborgs nya medelpunkt",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Här är Göteborgs nya medelpunkt",
+     "url": "https://www.gp.se/kultur/varldens-gang/har-ar-goteborgs-nya-medelpunkt.b1060fa3-5e74-5422-a466-a24b792fff95",
+     "published_at": "2026-12-14T09:13:08+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "289aedb39a76",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T09:51:49+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Efter succén – Valter Nilsson åter till Bananpiren",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Efter succén – Valter Nilsson åter till Bananpiren",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Efter succén – Valter Nilsson åter till Bananpiren",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/efter-succen-valter-nilsson-ater-till-bananpiren",
+     "published_at": "2026-12-14T09:51:49+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "eb1b83e21ad7",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T10:17:28+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/86d844ff-8edf-360a-859a-8eea47ffc97b",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Nyhetsshowen 14 december*Märkliga satsningen på flygande bilar",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Nyhetsshowen 14 december*Märkliga satsningen på flygande bilar",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Nyhetsshowen 14 december*Märkliga satsningen på flygande bilar",
+     "url": "https://www.gp.se/nyhetsshowen/markliga-satsningen-pa-flygande-bilar.2deef215-04f7-551d-a97f-57b655fbe12c",
+     "published_at": "2026-12-14T10:17:28+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "9230ce6fe813",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T10:30:04+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/359e72f7-1b58-3da4-9f86-9cd9db3cfb16",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "S-strategin sågas internt: ”Skadar förtroendet”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "S-strategin sågas internt: ”Skadar förtroendet”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "S-strategin sågas internt: ”Skadar förtroendet”",
+     "url": "https://www.gp.se/politik/s-strategin-sagas-internt-skadar-fortroendet.0dcc3d05-1c65-5da0-9f01-c74426c423f0",
+     "published_at": "2026-12-14T10:30:04+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "c287d6a08d5d",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T10:45:26+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/82671f6a-b51c-308d-8325-820d87226eae",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Facket om Volvo Cars-mötet: Jättejobbigt – finns en oro",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Facket om Volvo Cars-mötet: Jättejobbigt – finns en oro",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Facket om Volvo Cars-mötet: Jättejobbigt – finns en oro",
+     "url": "https://www.gp.se/ekonomi/fackordforanden-pa-volvo-cars-klart-att-folk-ar-oroliga.157d9eb1-ddad-572d-85c2-c274c8fe1ba1",
+     "published_at": "2026-12-14T10:45:26+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Volvo Cars kan varsla ytterligare konsulter",
+     "url": "https://www.gp.se/ekonomi/ytterligare-hundratals-konsulter-kan-fa-lamna-volvo-cars-ledningen-om-laget.b671f851-8c9c-5a42-9d39-6069e4b77936",
+     "published_at": "2026-12-14T18:26:51+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Felet som sinkat Volvo Cars – i månader",
+     "url": "https://www.gp.se/ekonomi/har-ar-strulet-volvo-cars-har-med-ex60.7e631403-bb36-56b9-9c5b-6c8211b5cdfd",
+     "published_at": "2026-12-15T18:20:29+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "85e9bcd17420",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T11:00:32+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/99a897ce-7cfc-3f86-9213-5d962433bffd",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Victor Leksell nobbar Göteborg – åker på stor sommarturné 2027",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Victor Leksell nobbar Göteborg – åker på stor sommarturné 2027",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Victor Leksell nobbar Göteborg – åker på stor sommarturné 2027",
+     "url": "https://www.gp.se/kultur/victor-leksell-pa-turne-2027-nobbar-goteborg.74ff32be-95e7-505d-bd80-957829215aad",
+     "published_at": "2026-12-14T11:00:32+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "ec3947f9402d",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T11:04:14+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/d06151bb-fef1-3861-8c4f-0d001662ddff",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Första morgonrusningen på nya stationen – hittar Alependlarna rätt? GP möter pendlare som för första gången ska hitta rä",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Första morgonrusningen på nya stationen – hittar Alependlarna rätt? GP möter pendlare som för första gången ska hitta rä",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Första morgonrusningen på nya stationen – hittar Alependlarna rätt? GP möter pendlare som för första gången ska hitta rätt i den nya stationsmiljön.",
+     "url": "https://www.gp.se/nyheter/goteborg/forsta-morgonrusningen-pa-nya-stationen-hittar-alependlarna-ratt.e4d28da2-c64d-5ceb-b890-f8fe74b615c1",
+     "published_at": "2026-12-14T11:04:14+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "6f828ea17b58",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T12:10:50+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/c2291732-11c4-312b-9bbc-8a7d4d5ec313",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Talmannens fru Helena Norlén är död",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Talmannens fru Helena Norlén är död",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Talmannens fru Helena Norlén är död",
+     "url": "https://www.gp.se/nyheter/sverige/talmannens-fru-helena-norlen-ar-dod.ecb214e1-fb65-52db-bb45-8e458be7c7a1",
+     "published_at": "2026-12-14T12:10:50+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "bc42a8f57cd5",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T13:46:32+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/a0465599-8555-3db3-aed3-6473cf81ac08",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "”När du var idiot” är en omskakande bok om patienterna på Vipeholm",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "”När du var idiot” är en omskakande bok om patienterna på Vipeholm",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "”När du var idiot” är en omskakande bok om patienterna på Vipeholm",
+     "url": "https://www.gp.se/kultur/litteratur/litteraturrecension/recension-nar-du-var-idiot-av-randi-mossige-norheim.1785db27-36c4-5a8a-8b82-3f2432029dfc",
+     "published_at": "2026-12-14T13:46:32+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "0bf990f3d7ec",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T14:13:40+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/1e57ef77-c8c0-3fd5-9b77-646a08f26b32",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "KD backar – Filipsson får inte toppjobbet",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "KD backar – Filipsson får inte toppjobbet",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "KD backar – Filipsson får inte toppjobbet",
+     "url": "https://www.gp.se/politik/kd-backar-filipsson-far-inte-jobbet.144252f0-c157-5329-a178-2c671e7a40d8",
+     "published_at": "2026-12-14T14:13:40+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "3343decb6f0a",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T14:40:38+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/5d7e6968-403e-35a3-852f-9d23da5479cd",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "S-toppen avgår: Överens med partiet",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "S-toppen avgår: Överens med partiet",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "S-toppen avgår: Överens med partiet",
+     "url": "https://www.gp.se/politik/s-toppen-avgar-overens-med-partiet.c190f9bc-8102-55f1-a419-0e03de0b2783",
+     "published_at": "2026-12-14T14:40:38+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "84517ba99a91",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T15:29:22+00:00",
+   "image": {
+    "url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Elever på Lindåsskolan skickades hem – var för kallt",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Elever på Lindåsskolan skickades hem – var för kallt",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Elever på Lindåsskolan skickades hem – var för kallt",
+     "url": "https://www.gp.se/nyheter/goteborg/elever-pa-lindasskolan-skickades-hem-for-kallt-i-lokalerna.645b8582-46b7-573e-aff1-620d82ec65e0",
+     "published_at": "2026-12-14T15:29:22+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "2b5fea1df3d6",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T15:30:08+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/19f2aff2-5ff3-39c4-a4f4-79fb09c0eb32",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Avslöjar: Blåvitts Ramon Pascal Lundqvist avslutar spelarkarriären",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Avslöjar: Blåvitts Ramon Pascal Lundqvist avslutar spelarkarriären",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Avslöjar: Blåvitts Ramon Pascal Lundqvist avslutar spelarkarriären",
+     "url": "https://www.gp.se/sport/fotboll/ifk-goteborg/avslojar-ramon-pascal-lundqvist-bryter-kontraktet-och-avslutar-fotbollskarriaren.09361e95-c245-5842-9321-de42ffdf7398",
+     "published_at": "2026-12-14T15:30:08+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "10976a63f8df",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T16:17:45+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/aebd8871-1bf6-3b94-a349-30df68d9e545",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Bilindustrin för viktig för att lämnas åt direktörerna",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Bilindustrin för viktig för att lämnas åt direktörerna",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Bilindustrin för viktig för att lämnas åt direktörerna",
+     "url": "https://www.gp.se/kultur/kommentar/bilindustrin-ar-for-viktig-for-att-lamnas-at-direktorerna.359de01f-486e-5278-8adc-24c850764070",
+     "published_at": "2026-12-14T16:17:45+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "d2f2114d7555",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T16:44:12+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/65f60ee1-59f2-34cc-84fe-72cdb6c65979",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Vad händer om tekniken tar över litteraturen?",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Vad händer om tekniken tar över litteraturen?",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Vad händer om tekniken tar över litteraturen?",
+     "url": "https://www.gp.se/kultur/kommentar/vem-moter-vi-nar-vi-laser.ea061dc3-d303-5071-9a84-06b61e45e69e",
+     "published_at": "2026-12-14T16:44:12+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "36243ec5f162",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T16:44:17+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/33478f2d-9b85-3ee8-b557-6e28da793652",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Analys: Putin men inte Zelenskyj – om Trump får välja",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Analys: Putin men inte Zelenskyj – om Trump får välja",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Analys: Putin men inte Zelenskyj – om Trump får välja",
+     "url": "https://www.gp.se/nyheter/varlden/putin-men-inte-zelenskyj-om-trump-far-valja.5398d917-8303-5620-8708-651c8ea3b98a",
+     "published_at": "2026-12-14T16:44:17+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "2ff8cb6c188a",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T16:55:54+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/0da2b480-b992-3bdf-acea-a5259552bd09",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Gul varning för ishalka på tisdagen",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Gul varning för ishalka på tisdagen",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Gul varning för ishalka på tisdagen",
+     "url": "https://www.gp.se/nyheter/goteborg/smhi-varnar-for-ishalka-i-vastsverige.43fd9793-5bdb-57d5-9849-868c70f8ac11",
+     "published_at": "2026-12-14T16:55:54+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "924006de6f80",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T16:56:33+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/29385646-0556-4113-873b-4abf85bbd2b2.jpeg?io=1&width=1000",
+    "credit": "DN Göteborg"
+   },
+   "sv": {
+    "headline": "Volvochefen: Det är inte ett fel – det är hundratals fel",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Volvochefen: Det är inte ett fel – det är hundratals fel",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Volvochefen: Det är inte ett fel – det är hundratals fel",
+     "url": "https://www.dn.se/ekonomi/volvochefen-det-ar-inte-ett-fel-det-ar-hundratals-fel",
+     "published_at": "2026-12-14T16:56:33+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "a339f8cf2dd6",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T16:56:36+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/7014d845-0328-4a48-8039-0f85d7c4f2eb.jpeg?io=1&width=1000",
+    "credit": "DN Göteborg"
+   },
+   "sv": {
+    "headline": "Jonas Fröberg: Hur länge har kineserna tålamod med Volvo?",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Jonas Fröberg: Hur länge har kineserna tålamod med Volvo?",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Jonas Fröberg: Hur länge har kineserna tålamod med Volvo?",
+     "url": "https://www.dn.se/ekonomi/jonas-froberg-hur-lange-har-kineserna-talamod-med-volvo",
+     "published_at": "2026-12-14T16:56:36+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "32494f7185c7",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T17:02:54+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Polisen: Fristadsbranden var en olycka",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Polisen: Fristadsbranden var en olycka",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Polisen: Fristadsbranden var en olycka",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/polisen-fristadsbranden-var-en-olycka",
+     "published_at": "2026-12-14T17:02:54+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "244f644fdee3",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T17:04:07+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Hagmans nya liv i Sverige: ”Annorlunda”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Hagmans nya liv i Sverige: ”Annorlunda”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Hagmans nya liv i Sverige: ”Annorlunda”",
+     "url": "https://www.expressen.se/sport/handboll/hagmans-nya-liv-i-sverige-annorlunda",
+     "published_at": "2026-12-14T17:04:07+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "ab70a8add82e",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T18:11:22+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/7a77bac0-f16e-3854-a18e-fc050810411a",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Dödshotade familj – får fängelse",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Dödshotade familj – får fängelse",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Dödshotade familj – får fängelse",
+     "url": "https://www.gp.se/krim/ali-khan-man-dodshotade-familj-doms-till-fangelse.7426bb4c-9ff5-5763-8bce-6c720292b1fb",
+     "published_at": "2026-12-14T18:11:22+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "c1e66acb3a78",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T18:32:29+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/7feb6a69-b44f-347d-8e91-adaf034bb354",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Blåvitt byter arena 2027 – två gånger: ”Då kokar det”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Blåvitt byter arena 2027 – två gånger: ”Då kokar det”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Blåvitt byter arena 2027 – två gånger: ”Då kokar det”",
+     "url": "https://www.gp.se/sport/fotboll/ifk-goteborg/ifk-goteborg-byter-allsvensk-hemmaarena-tva-ganger-2027.09263836-e520-5ed1-a879-74e67c4f7724",
+     "published_at": "2026-12-14T18:32:29+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "6aaeafaf79e4",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T19:24:54+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/b034ce2b-9355-3644-ba27-745c2fff9534",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Eurosedlarna får ny design – då börjar de användas",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Eurosedlarna får ny design – då börjar de användas",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Eurosedlarna får ny design – då börjar de användas",
+     "url": "https://www.gp.se/ekonomi/klart-sa-ska-de-nya-eurosedlarna-se-ut.71a3c567-74e8-528c-903a-6e1a1387abda",
+     "published_at": "2026-12-14T19:24:54+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "b547fa4a9d0d",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T19:55:31+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/b84f36a8-2023-337e-912f-243ed45fb188",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Ville lämna Comanches – skaffade vapen för skydd",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Ville lämna Comanches – skaffade vapen för skydd",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Ville lämna Comanches – skaffade vapen för skydd",
+     "url": "https://www.gp.se/krim/ville-lamna-comanches-skaffade-vapen-for-skydd.379da1e2-c81d-54b2-bb0c-4e585a31694c",
+     "published_at": "2026-12-14T19:55:31+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "baabba4ecb5b",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T20:00:26+00:00",
+   "image": null,
+   "sv": {
+    "headline": "IFK Göteborg i nya möten med polisen",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "IFK Göteborg i nya möten med polisen",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "IFK Göteborg i nya möten med polisen",
+     "url": "https://www.expressen.se/sport/fotboll/allsvenskan/ifk-goteborg-i-nya-moten-med-polisen",
+     "published_at": "2026-12-14T20:00:26+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "4491b89e407d",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-14T22:13:17+00:00",
+   "image": null,
+   "sv": {
+    "headline": "IFK Göteborgs medlemsmöte inifrån: ”Blåvitt hänger inte med”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "IFK Göteborgs medlemsmöte inifrån: ”Blåvitt hänger inte med”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "IFK Göteborgs medlemsmöte inifrån: ”Blåvitt hänger inte med”",
+     "url": "https://www.expressen.se/sport/fotboll/allsvenskan/ifk-goteborgs-medlemsmote-inifran-blavitt-hanger-inte-med",
+     "published_at": "2026-12-14T22:13:17+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "e3e18b6a91ed",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-15T04:00:00+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/0001cf95-8e51-36f1-8b05-7458ebe680e0",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Kvinnohatet mot Simona Mohamsson är inte klädsamt för vänstern",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Kvinnohatet mot Simona Mohamsson är inte klädsamt för vänstern",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Kvinnohatet mot Simona Mohamsson är inte klädsamt för vänstern",
+     "url": "https://www.gp.se/asikt-och-debatt/fria-ord/kvinnohatet-mot-simona-mohamsson-ar-inte-kladsamt-for-vanstern.ccb4b4b8-c5ee-55cd-9033-6b9be2970247",
+     "published_at": "2026-12-15T04:00:00+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "a7f6f7aa1d4f",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-15T04:46:05+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/b9293a2a-deef-3b3c-894f-0419b3dffad0",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Foxtrot växer i Göteborg – som en bläckfisk utan ansikte",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Foxtrot växer i Göteborg – som en bläckfisk utan ansikte",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Foxtrot växer i Göteborg – som en bläckfisk utan ansikte",
+     "url": "https://www.gp.se/krim/foxtrot-vaxer-i-goteborg-liknas-vid-en-blackfisk-utan-ansikte.ca1a0442-51ea-5eeb-b014-23d3e8f5fc9f",
+     "published_at": "2026-12-15T04:46:05+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "17b6a1de0aea",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-15T04:46:35+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/40937e3f-3cf6-3d08-b296-6336d40a82bb",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Bombdåd, knarklager och attacker mot anhöriga",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Bombdåd, knarklager och attacker mot anhöriga",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Bombdåd, knarklager och attacker mot anhöriga",
+     "url": "https://www.gp.se/krim/foxtrot-i-vastsverige-bombdad-knarklager-och-attacker-mot-anhoriga.2f5ad3a4-a425-5ea8-b9a1-d61d736776af",
+     "published_at": "2026-12-15T04:46:35+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "ef97ccb30ecf",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-15T04:47:20+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/b76632dd-fc34-329e-9fa4-03949c3b469b",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Kedjan stoppar distansarbete",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Kedjan stoppar distansarbete",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Kedjan stoppar distansarbete",
+     "url": "https://www.gp.se/ekonomi/scandic-slopar-distansarbete.c495e064-1858-5e8a-8c3d-0007297f2765",
+     "published_at": "2026-12-15T04:47:20+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "543e7a1edbae",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-15T04:49:02+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/7036837c-f41c-3b37-b7c4-679277c9d03d",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Varför köpa ny Volvo när man kan ha en klassisk gammal V70?",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Varför köpa ny Volvo när man kan ha en klassisk gammal V70?",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Varför köpa ny Volvo när man kan ha en klassisk gammal V70?",
+     "url": "https://www.gp.se/ekonomi/de-saknar-en-svunnen-tid-och-jag-forstar-dem.86a3470c-47d7-570b-ac18-f59a9f50d1ee",
+     "published_at": "2026-12-15T04:49:02+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "197da1c42c3c",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-15T04:54:26+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/46293e78-8029-3044-90b5-de855fbfb769",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Så vill sportchefen Hampus Andersson ta Blåvitt tillbaka till toppen",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Så vill sportchefen Hampus Andersson ta Blåvitt tillbaka till toppen",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Så vill sportchefen Hampus Andersson ta Blåvitt tillbaka till toppen",
+     "url": "https://www.gp.se/sport/fotboll/ifk-goteborg/hampus-andersson-om-hur-ifk-goteborg-ska-bli-ett-topplag-igen.f12aa929-2748-5304-b22a-1b99d0e3d952",
+     "published_at": "2026-12-15T04:54:26+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "af233a09db36",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-15T05:42:29+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/905c6398-5378-43c2-9c6d-79065d3813f1.jpeg?io=1&width=1000",
+    "credit": "DN Göteborg"
+   },
+   "sv": {
+    "headline": "Så avslöjades gängmännen som jobbade på Sis",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Så avslöjades gängmännen som jobbade på Sis",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Så avslöjades gängmännen som jobbade på Sis",
+     "url": "https://www.dn.se/sverige/sa-avslojades-gangmannen-som-jobbade-pa-sis",
+     "published_at": "2026-12-15T05:42:29+00:00"
+    }
+   ],
+   "fallback": true
+  }
+ ]
+}

@@ -1,0 +1,4178 @@
+{
+ "edition_date": "2026-12-18",
+ "published_at": "2026-12-18T07:00:00+01:00",
+ "generated_at": "2026-12-18T04:30:21+00:00",
+ "window": {
+  "from": "2026-12-16T07:00:00+01:00",
+  "to": "2026-12-17T07:00:00+01:00",
+  "delay_hours": 24
+ },
+ "pipeline_version": "0.1.0",
+ "prompt_version": "2026-12-16.1",
+ "mode": "plain",
+ "llm": {
+  "backend": "claude+agy",
+  "model": "gemini-4-neon-low",
+  "calls": 1,
+  "candidates": 118,
+  "written": 86,
+  "chars_in": 68832,
+  "chars_out": 0,
+  "input_tokens": 0,
+  "output_tokens": 0
+ },
+ "stories": [
+  {
+   "id": "4a471ab2865b",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.8,
+   "score_parts": {
+    "coverage": 5.0,
+    "impact": 2.5
+   },
+   "source_count": 5,
+   "single_source": false,
+   "first_published": "2026-12-17T05:36:29+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/589ae850-429e-474a-a7b7-9e8603c47e94.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Trump stoppar Epsteinlag – kort innan deadline",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Trump stoppar Epsteinlag – kort innan deadline",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Trump stoppar Epsteinlag – kort innan deadline",
+     "url": "https://www.svt.se/nyheter/utrikes/trump-stoppar-epsteinlag-kort-innan-deadline",
+     "published_at": "2026-12-17T05:36:29+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Trump lägger in veto mot fler Epsteinfiler",
+     "url": "https://www.dn.se/varlden/trump-lagger-in-veto-mot-fler-epsteinfiler",
+     "published_at": "2026-12-17T06:00:41+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Kritik mot Trumps Epstein-veto: ”Patetiskt”",
+     "url": "https://www.svd.se/a/AR3Rqj/donald-trump-lagger-veto-mot-lagforslag-kring-epsteinutredningen",
+     "published_at": "2026-12-17T06:35:25+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Representanthuset kör över Trump om ny Epsteinlag",
+     "url": "https://www.dn.se/varlden/representanthuset-kor-over-trump-om-ny-epsteinlag",
+     "published_at": "2026-12-17T15:39:31+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Röstar ja till att häva Trumps Epstein-veto",
+     "url": "https://www.expressen.se/nyheter/varlden/rostar-ja-till-att-hava-trumps-epstein-veto",
+     "published_at": "2026-12-17T15:49:26+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Ingmar Nevéus: Trumps veto ett kolossalt misstag – men han bryr sig inte",
+     "url": "https://www.dn.se/varlden/ingmar-neveus-trumps-veto-ett-kolossalt-misstag-men-han-bryr-sig-inte",
+     "published_at": "2026-12-17T17:21:36+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Trump efter överkörningen: ”Har inget att dölja”",
+     "url": "https://www.aftonbladet.se/nyheter/a/R1yOld/trump-efter-overkorningen-har-inget-att-dolja",
+     "published_at": "2026-12-17T19:56:02+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Trump efter överkörningen: ”Har inget att dölja”",
+     "url": "https://www.svd.se/a/lMzOly/trump-efter-overkorningen-har-inget-att-dolja",
+     "published_at": "2026-12-17T19:56:02+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Trumps Epstein-veto: Detta har hänt",
+     "url": "https://www.dn.se/varlden/trumps-epstein-veto-detta-har-hant",
+     "published_at": "2026-12-17T19:59:18+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Ytterligare ett nederlag för Trump: ”Börjar bli försvagad”",
+     "url": "https://www.dn.se/varlden/ytterligare-ett-nederlag-for-trump-borjar-bli-forsvagad",
+     "published_at": "2026-12-17T21:06:17+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "e087c82b4b42",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 3.8,
+   "score_parts": {
+    "coverage": 5.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-16T10:14:10+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/50f2f3e7-ce5d-3131-a444-16a3ef2a4794",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Lärare tejpade barns munnar – döms för brott",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Lärare tejpade barns munnar – döms för brott",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Lärare tejpade barns munnar – döms för brott",
+     "url": "https://www.dn.se/sverige/larare-tejpade-barns-munnar-doms-for-brott",
+     "published_at": "2026-12-16T10:14:10+00:00"
+    },
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Lärare satte tejp över barns munnar – döms i hovrätten",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/larare-satte-tejp-over-barns-munnar-doms-i-hovratten",
+     "published_at": "2026-12-16T10:17:05+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Tejpade elevers munnar – nu döms läraren",
+     "url": "https://www.gp.se/krim/tejpade-elevers-munnar-nu-doms-lararen.446236eb-fd6a-52c9-96bb-b372fd84bcb0",
+     "published_at": "2026-12-16T11:33:20+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "6b1181129e10",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.2,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.5
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-16T10:10:02+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/cb1f1cff-e208-36d9-808e-7e46a7e7b8ef?format=auto&w=1000&s=676f9c60ac3de0c98731d0edd0b5e5a23b879ea8",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Lärare döms för att ha tejpat elevers munnar",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Lärare döms för att ha tejpat elevers munnar",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Lärare döms för att ha tejpat elevers munnar",
+     "url": "https://www.aftonbladet.se/nyheter/a/wd8rRM/larare-doms-for-att-ha-tejpat-elevers-munnar",
+     "published_at": "2026-12-16T10:10:02+00:00"
+    },
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Lärare tejpade barns munnar – döms för brott",
+     "url": "https://www.dn.se/sverige/larare-tejpade-barns-munnar-doms-for-brott",
+     "published_at": "2026-12-16T10:14:10+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Tejpade munnar – döms",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e2386e8d-025d-43fe-a64b-c45c43825b75",
+     "published_at": "2026-12-16T10:17:38+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Lärare döms för att ha tejpat elevers munnar",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81244",
+     "published_at": "2026-12-16T10:18:41+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "138ad4274d24",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.2,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.5
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-16T10:49:38+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/eb188cab-68af-4ea7-bbc9-e1088b507200.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "TV4 klandras efter smygtagen bild på Mette-Marit",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "TV4 klandras efter smygtagen bild på Mette-Marit",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "TV4 klandras efter smygtagen bild på Mette-Marit",
+     "url": "https://www.tv4.se/artikel/3konGy5y14ANSOY7NlQyKL/tv4-klandras-efter-smygtagen-bild-pa-mette-marit",
+     "published_at": "2026-12-16T10:49:38+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "TV4 Nyheterna klandras för bild på norska kungaparet",
+     "url": "https://www.svt.se/kultur/tv4-nyheterna-klandras-for-bild-pa-norska-kungaparet",
+     "published_at": "2026-12-16T12:03:25+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "TV4 fälls för bild på drottning Mette-Marit",
+     "url": "https://www.dn.se/kultur/tv4-falls-for-bild-pa-drottning-mette-marit",
+     "published_at": "2026-12-16T12:27:11+00:00"
+    },
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "TV4 fälls för sjukhusbild på Mette-Marit",
+     "url": "https://www.expressen.se/nyheter/kungligt/tv4-falls-for-sjukhusbild-pa-mette-marit",
+     "published_at": "2026-12-16T13:45:02+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "c66eed2948fd",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.2,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.5
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-16T12:43:16+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/a42d3be3-cd75-36f2-a3cc-7be919a28af1?format=auto&w=1000&s=7a3b54669042df3117b5ee78060333c1dc8ca0ab",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "S besked: Kan rösta på förslag från SD",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "S besked: Kan rösta på förslag från SD",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "S besked: Kan rösta på förslag från SD",
+     "url": "https://www.aftonbladet.se/nyheter/a/dJm4Aq/s-besked-kan-rosta-pa-forslag-fran-sd",
+     "published_at": "2026-12-16T12:43:16+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "S besked: Kan rösta på förslag från SD",
+     "url": "https://www.svd.se/a/JnEOd7/s-besked-kan-rosta-pa-forslag-fran-sd",
+     "published_at": "2026-12-16T12:43:17+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "S besked: Kan rösta på förslag från SD",
+     "url": "https://www.dn.se/sverige/s-besked-kan-rosta-pa-forslag-fran-sd",
+     "published_at": "2026-12-16T12:58:07+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "S besked: Kan rösta på förslag från SD",
+     "url": "https://www.expressen.se/nyheter/politik/s-besked-kan-rosta-pa-forslag-fran-sd",
+     "published_at": "2026-12-16T13:41:26+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "d8770637406d",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 3.5,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T08:21:18+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/aaa61897-0ea3-3beb-9d0d-31ed84813d04",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Oljejätten får böta – efter askregn över Göteborg",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Oljejätten får böta – efter askregn över Göteborg",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Oljejätten får böta – efter askregn över Göteborg",
+     "url": "https://www.gp.se/nyheter/goteborg/oljejatten-kravs-pa-miljoner-efter-askregnet-over-goteborg.027b44d9-df2d-5c73-a3dc-4ef7b86936a3",
+     "published_at": "2026-12-16T08:21:18+00:00"
+    },
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Miljonböter för St1 efter askregnet",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/miljonboter-for-st1-efter-askregnet",
+     "published_at": "2026-12-16T09:31:10+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "b5222869bef4",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 3.5,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T15:26:39+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/513555d4-0563-3e05-9190-9c980637edc1",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Sahlgrenska universitetssjukhus uppmaning: ”Kom ensam”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Sahlgrenska universitetssjukhus uppmaning: ”Kom ensam”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Sahlgrenska universitetssjukhus uppmaning: ”Kom ensam”",
+     "url": "https://www.gp.se/nyheter/goteborg/sahlgrenska-universitetssjukhus-uppmaning-kom-garna-ensam.307ceef3-983b-522b-baf8-3076f4a1987e",
+     "published_at": "2026-12-16T15:26:39+00:00"
+    },
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Ökat tryck på flera av sjukhusen i Västra Götaland",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/okat-tryck-pa-flera-av-sjukhusen-i-vastra-gotaland",
+     "published_at": "2026-12-16T16:30:17+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "a76138966851",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-17T05:00:02+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/5f71b901-6c86-3de1-888c-aea508f9d6e7?format=auto&w=1000&s=5bf824fc0160102ecc1792b6e7d79875f0fb8aaf",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Aftonbladet/Demoskop: Moderaternas tidiga julklapp – största parti",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Aftonbladet/Demoskop: Moderaternas tidiga julklapp – största parti",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Aftonbladet/Demoskop: Moderaternas tidiga julklapp – största parti",
+     "url": "https://www.aftonbladet.se/nyheter/a/xJ4rpG/aftonbladet-demoskop-moderaternas-tidiga-julklapp-storsta-parti",
+     "published_at": "2026-12-17T05:00:02+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "M är största parti – S petas från första plats",
+     "url": "https://www.svd.se/a/Xo66pW/moderaterna-blir-storsta-parti-stodet-for-centerpartiet-halverat",
+     "published_at": "2026-12-17T05:00:02+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "My Rohwedder: Moderaterna är största parti",
+     "url": "https://tv.aftonbladet.se/video/412647/my-rohwedder-moderaterna-aer-stoersta-parti",
+     "published_at": "2026-12-17T05:01:17+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Rusar – blir största parti",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3dd9b202-2ff8-4ecb-b47c-43e1bfbe191d",
+     "published_at": "2026-12-17T05:32:42+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "M störst i ny mätning",
+     "url": "https://www.aftonbladet.se/nyheter/a/Pvyvm7/m-storst-i-ny-matning",
+     "published_at": "2026-12-17T05:34:52+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "c16f8d1e88c9",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-16T07:00:19+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/198c354c-4c99-3a52-b0a9-986f8b770168?format=auto&w=1000&s=f656122aa7ef0e352f02bede89ce40be20bbecbb",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Offer för Epstein i dokumentär: ”Andrew borde darra”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Offer för Epstein i dokumentär: ”Andrew borde darra”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Offer för Epstein i dokumentär: ”Andrew borde darra”",
+     "url": "https://www.aftonbladet.se/nyheter/a/0v4V02/offer-for-epstein-i-dokumentar-andrew-borde-darra",
+     "published_at": "2026-12-16T07:00:19+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Offer för Epstein i dokumentär: ”Andrew borde darra”",
+     "url": "https://www.svd.se/a/wd8gX1/offer-for-epstein-i-dokumentar-andrew-borde-darra",
+     "published_at": "2026-12-16T07:00:20+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Offer för Epstein i dokumentär: Andrew borde darra",
+     "url": "https://www.dn.se/varlden/offer-for-epstein-i-dokumentar-andrew-borde-darra",
+     "published_at": "2026-12-16T08:24:51+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "59cce4061508",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-16T11:33:48+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/d6502f19-56a8-393e-8bae-93a255e9db83?format=auto&w=1000&s=600530605db7e57b1cd4ef8a55eb689c9b827823",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "TV4 fälls för bild på Mette-Marit",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "TV4 fälls för bild på Mette-Marit",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "TV4 fälls för bild på Mette-Marit",
+     "url": "https://www.aftonbladet.se/nyheter/a/4Ez3lo/tv4-falls-for-bild-pa-mette-marit",
+     "published_at": "2026-12-16T11:33:48+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "TV4 fälls för bild på Mette-Marit",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3ac23a11-36e7-4099-9f7d-c42fc466cac2",
+     "published_at": "2026-12-16T11:35:03+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "TV4 fälls för bild på Mette-Marit",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81245",
+     "published_at": "2026-12-16T11:41:27+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "542f02f09774",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-16T11:55:13+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/cf503690-0604-427f-8d7a-175d66d42f99.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Alex Schulman om Oscarschansen: ”En dröm jag haft sedan jag var 15”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Alex Schulman om Oscarschansen: ”En dröm jag haft sedan jag var 15”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Alex Schulman om Oscarschansen: ”En dröm jag haft sedan jag var 15”",
+     "url": "https://www.dn.se/kultur/alex-schulman-om-oscarschansen-en-drom-jag-haft-sedan-jag-var-15",
+     "published_at": "2026-12-16T11:55:13+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Efter succén med Arkipelag – Alex Schulman gör ny film",
+     "url": "https://www.tv4.se/artikel/tt-261217-alexschulman1-f413a182/alex-schulman-gor-ny-film-ett-familjedrama",
+     "published_at": "2026-12-17T06:00:05+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Efter nomineringarna – Alex Schulman gör ny film",
+     "url": "https://www.svt.se/kultur/alex-schulman-gor-ny-film-ett-familjedrama",
+     "published_at": "2026-12-17T07:02:47+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "df5fc37684a3",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-16T12:35:25+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/d5bb74d4-7f98-3ef4-99b9-0f9a196cfc87",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Hon blir ny konstnärlig ledare för Folkteatern",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Hon blir ny konstnärlig ledare för Folkteatern",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Hon blir ny konstnärlig ledare för Folkteatern",
+     "url": "https://www.gp.se/kultur/hon-blir-ny-konstnarlig-ledare-for-folkteatern.f313fa28-4559-5306-8c1d-3622128b9ae5",
+     "published_at": "2026-12-16T12:35:25+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Hon blir ny chef på Folkteatern i Göteborg",
+     "url": "https://www.svt.se/kultur/hon-blir-ny-chef-pa-folkteatern-i-goteborg",
+     "published_at": "2026-12-16T12:52:27+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Helle Rossing till Folkteatern Göteborg",
+     "url": "https://www.svd.se/a/j3z0WL/helle-rossing-blir-ny-konstnarlig-ledare-for-folkteatern-goteborg",
+     "published_at": "2026-12-16T13:01:04+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "59ecbb41a6ff",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-16T13:04:15+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/0830b87a-cd82-3f7a-a637-3324e77f14c1?format=auto&w=1000&s=4dc85f184fef30df7b837b9524a68e87d22078e5",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Kvinna i Mora kommun dödade sin bebis – döms för mord",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Kvinna i Mora kommun dödade sin bebis – döms för mord",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Kvinna i Mora kommun dödade sin bebis – döms för mord",
+     "url": "https://www.svt.se/nyheter/lokalt/dalarna/kvinna-i-mora-kommun-dodade-sin-bebis-doms-for-mord",
+     "published_at": "2026-12-16T13:04:15+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Kvinna som dödade sin bebis döms till vård",
+     "url": "https://www.aftonbladet.se/nyheter/a/GPQx4Q/kvinna-som-dodade-sin-bebis-doms-till-vard",
+     "published_at": "2026-12-16T13:20:46+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Mamma dödade sin bebis – döms för mord",
+     "url": "https://www.expressen.se/nyheter/sverige/mamma-dodade-sin-bebis-doms-for-mord",
+     "published_at": "2026-12-16T17:03:12+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "03d55ae21ee7",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-16T15:44:10+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/d30d2234-22de-41d9-823f-37b646ed1edb.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "200 000 Coopkunder drabbade av dataintrång",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "200 000 Coopkunder drabbade av dataintrång",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "200 000 Coopkunder drabbade av dataintrång",
+     "url": "https://www.dn.se/ekonomi/200-000-coopkunder-drabbade-av-dataintrang",
+     "published_at": "2026-12-16T15:44:10+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Dataintrång hos Coop – 200 000 drabbade",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81249",
+     "published_at": "2026-12-16T15:46:42+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "200 000 Coopkunder drabbade av dataintrång",
+     "url": "https://www.svt.se/nyheter/inrikes/200-000-coopkunder-drabbade-av-dataintrang",
+     "published_at": "2026-12-16T15:57:27+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "c56711a6154b",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-16T16:33:14+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/2ec34bc9-0c78-3e59-ad25-7a0a04cb852d?format=auto&w=1000&s=8e35ddb434b6cc9076cb81019b5c7210ebd505e0",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Ex-politiker krävs på 132 000 – sökte för få jobb",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Ex-politiker krävs på 132 000 – sökte för få jobb",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Ex-politiker krävs på 132 000 – sökte för få jobb",
+     "url": "https://www.aftonbladet.se/nyheter/a/Wmqgej/ex-politiker-kravs-pa-132000-sokte-for-fa-jobb",
+     "published_at": "2026-12-16T16:33:14+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Ex-politiker krävs på 132 000 – sökte för få jobb",
+     "url": "https://www.expressen.se/nyheter/politik/ex-politiker-kravs-pa-132000-sokte-for-fa-jobb",
+     "published_at": "2026-12-16T16:38:43+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Ex-politiker krävs på 132 000",
+     "url": "https://www.svd.se/a/Pvygep/ex-politiker-kravs-pa-132000-sokte-for-fa-jobb",
+     "published_at": "2026-12-16T16:49:30+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "b27f9d64dfb0",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-16T17:05:28+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/dbe58bfb-6582-31ce-a870-2a92e661de51?format=auto&w=1000&s=84d269eb279e81fbdc7c820ff2a778175141fe39",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Prischock på el – nu erbjuds räntefri avbetalning",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Prischock på el – nu erbjuds räntefri avbetalning",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Prischock på el – nu erbjuds räntefri avbetalning",
+     "url": "https://www.svd.se/a/dJm7zw/prischock-pa-el-nu-erbjuds-rantefri-avbetalning",
+     "published_at": "2026-12-16T17:05:28+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Prischock på el – nu erbjuds räntefri avbetalning",
+     "url": "https://www.expressen.se/nyheter/sverige/prischock-pa-el-nu-erbjuds-rantefri-avbetalning",
+     "published_at": "2026-12-16T17:10:08+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Prischock på el – nu erbjuds räntefri avbetalning",
+     "url": "https://www.dn.se/ekonomi/prischock-pa-el-nu-erbjuds-rantefri-avbetalning",
+     "published_at": "2026-12-16T18:33:46+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "b98514990a71",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.5
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-16T18:14:34+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/49761d27-dc04-3574-a0c1-6e51ae636497?format=auto&w=1000&s=0ec1944c11512b3caa092d6f48a9b9ed4001c9c5",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Kristersson vill inte vara AI-alarmist",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Kristersson vill inte vara AI-alarmist",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Kristersson vill inte vara AI-alarmist",
+     "url": "https://www.aftonbladet.se/nyheter/a/vkOlK5/kristersson-vill-inte-vara-ai-alarmist",
+     "published_at": "2026-12-16T18:14:34+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Kristersson vill inte vara AI-alarmist",
+     "url": "https://www.svd.se/a/M51Abo/kristersson-vill-inte-vara-ai-alarmist",
+     "published_at": "2026-12-16T18:14:34+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Kristersson tonar ner AI-risken efter finska varningen",
+     "url": "https://www.tv4.se/artikel/72EWhWn0vyp7jApRCEdXLs/kristersson-tonar-ner-ai-risken-efter-finska-varningen",
+     "published_at": "2026-12-16T18:54:22+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "0f1cc62cf09f",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-17T04:55:15+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/017f12ae-522d-3d3f-8e03-6a082277d4ee?format=auto&w=1000&s=ff219c03a3f03d4d0358be0e478c5afc8ea01322",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Trump lägger in veto mot fler Epsteinfiler",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Trump lägger in veto mot fler Epsteinfiler",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Trump lägger in veto mot fler Epsteinfiler",
+     "url": "https://www.aftonbladet.se/nyheter/a/3B6Bo0/trump-lagger-in-veto-mot-fler-epsteinfiler",
+     "published_at": "2026-12-17T04:55:15+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Trump använde veto mot Epstein-förslag",
+     "url": "https://www.aftonbladet.se/nyheter/a/oM6Meg/trump-anvande-veto-mot-epstein-forslag",
+     "published_at": "2026-12-17T04:55:41+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Trump använde veto mot Epstein-förslag",
+     "url": "https://www.svd.se/a/2v3vya/trump-anvande-veto-mot-epstein-forslag",
+     "published_at": "2026-12-17T04:55:41+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Trump använder veto – stoppar Epstein-förslag",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81264",
+     "published_at": "2026-12-17T05:20:16+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Trumps Epstein-veto: Detta händer nu",
+     "url": "https://www.aftonbladet.se/nyheter/a/ezPabg/trumps-epstein-veto-detta-hander-nu",
+     "published_at": "2026-12-17T11:35:33+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Trumps Epstein-veto: Detta händer nu",
+     "url": "https://www.svd.se/a/g30vg9/trumps-epstein-veto-detta-hander-nu",
+     "published_at": "2026-12-17T11:35:34+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Röstar ja till att häva Trumps Epstein-veto",
+     "url": "https://www.aftonbladet.se/nyheter/a/g30LbA/rostar-ja-till-att-hava-trumps-epstein-veto",
+     "published_at": "2026-12-17T15:37:22+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Röstar ja till att häva Trumps Epstein-veto",
+     "url": "https://www.svd.se/a/lMzv6y/rostar-ja-till-att-hava-trumps-epstein-veto",
+     "published_at": "2026-12-17T15:37:23+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Kongressen kör över Trumps Epstein-veto",
+     "url": "https://www.svd.se/a/oM6MLm/kongressen-gar-mot-trumps-veto",
+     "published_at": "2026-12-17T15:39:40+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Trumps Epstein-veto totalt överkört",
+     "url": "https://www.aftonbladet.se/nyheter/a/1v7j1G/trumps-epstein-veto-far-nobben",
+     "published_at": "2026-12-17T15:52:46+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "49a2ff89fe9f",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T09:29:15+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/e9c10afe-d7cb-344a-ae9c-56db6a3d7e5e?format=auto&w=1000&s=eb7beab9f1152fda2a955e3ee4e9ada39c4c9ae4",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Kvarter i Stockholm avspärrat efter gaslarm",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Kvarter i Stockholm avspärrat efter gaslarm",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Kvarter i Stockholm avspärrat efter gaslarm",
+     "url": "https://www.aftonbladet.se/nyheter/a/xJ4r8X/kvarter-i-stockholm-avsparrat-efter-gaslarm",
+     "published_at": "2026-12-16T09:29:15+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Låter AI handlar fritt på börsen: ”Finns risk”",
+     "url": "https://www.svd.se/a/xJ48mG/nordnet-lanserar-ai-handel",
+     "published_at": "2026-12-17T09:00:26+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Fågelinfluensa bekräftad på gård – skyddszon",
+     "url": "https://www.aftonbladet.se/nyheter/a/JnE6rR/fagelinfluensa-bekraftad-pa-gard-skyddszon",
+     "published_at": "2026-12-17T09:12:53+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Hörde isen knaka – nu forsar vattnet: ”Fuck off”",
+     "url": "https://www.aftonbladet.se/nyheter/a/bkzLVq/overstamning-i-idre-stugor-tar-in-vatten",
+     "published_at": "2026-12-17T15:06:06+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "dc01b1086f4e",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T12:22:33+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/64dfd63c-f619-342e-9e98-179cf80cd17b?format=auto&w=1000&s=e628430ca4408c81298de9d396d42d2d96a30103",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "SD kräver möte med S för att köra över regeringen",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "SD kräver möte med S för att köra över regeringen",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "SD kräver möte med S för att köra över regeringen",
+     "url": "https://www.aftonbladet.se/nyheter/a/53npg1/sd-kraver-mote-med-s-for-att-kora-over-regeringen",
+     "published_at": "2026-12-16T12:22:33+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "SD kräver möte med S för att köra över regeringen",
+     "url": "https://www.svd.se/a/Oy3k9w/sd-kraver-mote-med-s-for-att-kora-over-regeringen",
+     "published_at": "2026-12-16T12:22:33+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Alla partier slöt upp bakom ny områdesarrest",
+     "url": "https://www.aftonbladet.se/nyheter/a/g30vOq/alla-partier-slot-upp-bakom-ny-omradesarrest",
+     "published_at": "2026-12-17T10:02:33+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Alla partier slöt upp bakom ny områdesarrest",
+     "url": "https://www.svd.se/a/R1y6BW/alla-partier-slot-upp-bakom-ny-omradesarrest",
+     "published_at": "2026-12-17T10:02:34+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "6e063c72dc80",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T07:29:56+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/776bba62-07ff-3ba6-8dc6-877aaeb990c9?format=auto&w=1000&s=a3a6b1806c3077bd9a401cc339b7069a5461a52c",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "”Man ser att vi båda har gått igenom mycket”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "”Man ser att vi båda har gått igenom mycket”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "”Man ser att vi båda har gått igenom mycket”",
+     "url": "https://www.svd.se/a/xJ3K3G/amanda-jansson-i-tunna-bla-linjen",
+     "published_at": "2026-12-16T07:29:56+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Sågar regeringen – trots löfte om ersättning: ”Kan inte vänta”",
+     "url": "https://www.tv4.se/artikel/5w0GOszmsFynPHPeUeWmMx/sagar-regeringen-trots-loefte-om-ersaettning-kan-inte-vaenta",
+     "published_at": "2026-12-16T16:15:11+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "”Miljö och trygghet ska bli bättre på boendena”",
+     "url": "https://www.svd.se/a/M516BJ/migrationsverket-svarar-pa-kritik-mot-mottagnings-och-atervandandecenter",
+     "published_at": "2026-12-17T13:00:00+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "bee052310e4d",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T09:10:11+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/3d9055b8-d52e-33f9-9b32-9d83ef949a02?format=auto&w=1000&s=8b9fee0037d57a68bcbd6d5cbe1dc069ce43f2d2",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Ung kvinna anhållen efter mordet i Jordbro",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Ung kvinna anhållen efter mordet i Jordbro",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Ung kvinna anhållen efter mordet i Jordbro",
+     "url": "https://www.aftonbladet.se/nyheter/a/yz75va/ung-kvinna-anhallen-efter-mordet-i-jordbro",
+     "published_at": "2026-12-16T09:10:11+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Tonåringar döms för dubbla morduppdrag",
+     "url": "https://www.aftonbladet.se/nyheter/a/xJ4MvR/16-aringar-doms-for-dubbla-morduppdrag",
+     "published_at": "2026-12-17T10:07:48+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Tonåringar döms för dubbla morduppdrag",
+     "url": "https://www.svd.se/a/bkzX25/16-aringar-doms-for-dubbla-morduppdrag",
+     "published_at": "2026-12-17T10:07:48+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "acc2a2fb9361",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T15:17:31+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/00f7d6cb-46bd-35f7-9196-ca5c879073f3?format=auto&w=1000&s=aef562b052d3e9eb6bce47c5ef03a7aedecd8c04",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "EU och Indien har skrivit på frihandelsavtal",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "EU och Indien har skrivit på frihandelsavtal",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "EU och Indien har skrivit på frihandelsavtal",
+     "url": "https://www.svt.se/nyheter/utrikes/eu-och-indien-har-skrivit-pa-frihandelsavtal",
+     "published_at": "2026-12-16T15:17:31+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "EU och Indien har tecknat frihandelsavtal",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81248",
+     "published_at": "2026-12-16T15:23:17+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Historiskt avtal kan ge 23 000 svenska jobb",
+     "url": "https://www.svd.se/a/z0rlkv/frihandelsavtal-mellan-eu-och-indien-klart-kan-ge-23000-ny-jobb-i-sverige",
+     "published_at": "2026-12-16T16:55:38+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "44fc900fccea",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T22:01:11+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/fc60eeec-dbc2-31ee-891e-685fa6266bee?format=auto&w=1000&s=ba0253ba2a5e721967e59d911d2d9846c6ffe098",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "FN misslyckades enas om ny chef för elfte gången",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "FN misslyckades enas om ny chef för elfte gången",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "FN misslyckades enas om ny chef för elfte gången",
+     "url": "https://www.aftonbladet.se/nyheter/a/53n30m/fn-misslyckades-enas-om-ny-chef-for-elfte-gangen",
+     "published_at": "2026-12-16T22:01:11+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "FN misslyckades enas om ny chef för elfte gången",
+     "url": "https://www.svd.se/a/Oy3yQb/fn-misslyckades-enas-om-ny-chef-for-elfte-gangen",
+     "published_at": "2026-12-16T22:01:12+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Guterres fördömer dödandet av fyra FN-anställda",
+     "url": "https://www.aftonbladet.se/nyheter/a/r8WnQ8/guterres-fordomer-dodandet-av-fyra-fn-anstallda",
+     "published_at": "2026-12-17T15:16:23+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "89cd53be3a83",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T06:00:04+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/ae00fae9-8da9-4c4b-a705-24a284df3b40.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Trippelsmocka kan nå sin topp vid jul och nyår",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Trippelsmocka kan nå sin topp vid jul och nyår",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Trippelsmocka kan nå sin topp vid jul och nyår",
+     "url": "https://www.expressen.se/nyheter/sverige/trippelsmocka-kan-na-sin-topp-vid-jul-och-nyar",
+     "published_at": "2026-12-16T06:00:04+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "”Trippelsmockan” slår till i jul och nyår",
+     "url": "https://www.dn.se/sverige/trippelsmockan-slar-till-i-jul-och-nyar",
+     "published_at": "2026-12-16T12:34:09+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "57aaadbed8b6",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T06:11:39+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/cbbbdf6f-3e0b-3216-897b-4b85f8da2de7?format=auto&w=1000&s=53f1efca283c23ceaa0cd6d3ccc3220b444d5c9f",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Övertänd villa i Finspång",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Övertänd villa i Finspång",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Övertänd villa i Finspång",
+     "url": "https://www.aftonbladet.se/nyheter/a/PvypaX/overtand-villa-i-finspang",
+     "published_at": "2026-12-16T06:11:39+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Väpnat rån i villa på Tyresö",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81266",
+     "published_at": "2026-12-17T06:04:53+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "a2907d0eedb0",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T06:29:02+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/1daaf587-1f5f-40a4-9161-69f3d8777779.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Arbetslösheten på väg ner: ”Behov av att anställa”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Arbetslösheten på väg ner: ”Behov av att anställa”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Arbetslösheten på väg ner: ”Behov av att anställa”",
+     "url": "https://www.expressen.se/ekonomi/arbetslosheten-pa-vag-ner-behov-av-att-anstalla",
+     "published_at": "2026-12-16T06:29:02+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Arbetslösheten på väg ner: ”Behov av att anställa”",
+     "url": "https://www.dn.se/ekonomi/arbetslosheten-pa-vag-ner-behov-av-att-anstalla",
+     "published_at": "2026-12-16T08:43:37+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "ca06cca31748",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T06:36:29+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/ba0b2156-2306-3305-8106-b95df568cd2d?format=auto&w=1000&s=812c7b6b4a115b31952fff640f0edeb90758fd27",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Varnar för halka – bussar ställs in",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Varnar för halka – bussar ställs in",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Varnar för halka – bussar ställs in",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5fde37f5-9243-4f80-9bcb-bd1489d47359",
+     "published_at": "2026-12-16T06:36:29+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Busslinjer ställs in efter halkan: ”Kaosartat”",
+     "url": "https://www.aftonbladet.se/nyheter/a/kM3wLa/flera-busslinjer-i-gavleborg-stalls-in",
+     "published_at": "2026-12-16T07:28:32+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "a86864fc508b",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T06:55:49+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/84e942e6-1274-312f-b86f-c9e831c33da1?format=auto&w=1000&s=d8fac326867d13017d67d0323d7ca8f8d69fb979",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Årets sista räntebesked – tros lämnas orörd",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Årets sista räntebesked – tros lämnas orörd",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Årets sista räntebesked – tros lämnas orörd",
+     "url": "https://www.expressen.se/ekonomi/bostad/arets-sista-rantebesked-tros-lamnas-orord",
+     "published_at": "2026-12-16T06:55:49+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Minskad risk för räntehöjningar nästa år",
+     "url": "https://www.svd.se/a/53nE2b/riksbanken-ror-inte-styrrantan",
+     "published_at": "2026-12-16T08:30:22+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "1b2b030ce067",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T07:09:47+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/a58c5579-10a5-3cc0-85bb-aa9634c0d510?format=auto&w=1000&s=218697bb4d3403f21481ddf577b94be00b47f2ab",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Mångmiljonböter för Folksam och KPA",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Mångmiljonböter för Folksam och KPA",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Mångmiljonböter för Folksam och KPA",
+     "url": "https://www.svd.se/a/EbwyXa/mangmiljonboter-for-folksam",
+     "published_at": "2026-12-16T07:09:47+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Finansinspektionen ger mångmiljonböter till Folksam och KPA",
+     "url": "https://www.expressen.se/ekonomi/finansinspektionen-ger-mangmiljonboter-till-folksam-och-kpa",
+     "published_at": "2026-12-16T07:30:52+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "6f44c6e05f60",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T07:44:18+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/dd133f04-27b3-3004-be6c-c2e5b4bf83fa?format=auto&w=1000&s=073e03c26363f51a800c61e58996f8b40ecce00e",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Statens skydd av dricksvatten döms ut",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Statens skydd av dricksvatten döms ut",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Statens skydd av dricksvatten döms ut",
+     "url": "https://www.aftonbladet.se/nyheter/a/Oy3oJk/statens-skydd-av-dricksvatten-doms-ut",
+     "published_at": "2026-12-16T07:44:18+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Statens skydd av dricksvatten döms ut",
+     "url": "https://www.expressen.se/nyheter/sverige/statens-skydd-av-dricksvatten-doms-ut",
+     "published_at": "2026-12-16T07:54:22+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "d09e5da694ac",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T08:19:41+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/64abdb76-93da-40e0-a01e-e0ce99eab84b.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Varning för halka – busstrafik ställs in",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Varning för halka – busstrafik ställs in",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Varning för halka – busstrafik ställs in",
+     "url": "https://www.expressen.se/nyheter/vader/varning-for-halka--busstrafik-stalls-in",
+     "published_at": "2026-12-16T08:19:41+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Trippla varningar för plötslig halka",
+     "url": "https://www.dn.se/sverige/trippla-varningar-for-plotslig-halka",
+     "published_at": "2026-12-16T11:45:50+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "7fcda7bf4926",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T09:00:38+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/fbf155eb-58c4-3976-a4b3-3bbf98a16ed8?format=auto&w=1000&s=7087480739cb14080cb50c5cf1c572c6a25b297a",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Räddningsinsats i Stockholm – gas från källare",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Räddningsinsats i Stockholm – gas från källare",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Räddningsinsats i Stockholm – gas från källare",
+     "url": "https://www.aftonbladet.se/nyheter/a/pMpP0w/raddningsinsats-i-stockholm",
+     "published_at": "2026-12-16T09:00:38+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Larm om gas i centrala Stockholm",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3febcd31-5464-44ec-8c29-a956c38ae9ef",
+     "published_at": "2026-12-16T09:41:12+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "4219f9e407fe",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T09:42:15+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/428d8685-0432-3d90-ad3c-64554f76a203?format=auto&w=1000&s=284b6b5d2c00f8703666c605801c15e671100bb9",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Tysk delstat vill bryta med public service-bolag",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Tysk delstat vill bryta med public service-bolag",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Tysk delstat vill bryta med public service-bolag",
+     "url": "https://www.svt.se/kultur/tysk-delstat-vill-bryta-med-public-service-bolag",
+     "published_at": "2026-12-16T09:42:15+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "AFD säger upp avtal med public servicebolag",
+     "url": "https://www.aftonbladet.se/nyheter/a/GPQr6J/afd-sager-upp-avtal-med-public-servicebolag",
+     "published_at": "2026-12-16T16:06:32+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "6786e1ffc251",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T10:58:17+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Akademiska sjukhuset går upp i epidemiläge",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Akademiska sjukhuset går upp i epidemiläge",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Akademiska sjukhuset går upp i epidemiläge",
+     "url": "https://www.expressen.se/nyheter/sverige/akademiska-sjukhuset-gar-upp-i-epidemilage",
+     "published_at": "2026-12-16T10:58:17+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Influensa och covid ökar – två sjukhus i stabsläge",
+     "url": "https://www.svt.se/nyheter/inrikes/influensa-och-covid-okar-tva-sjukhus-i-stabslage",
+     "published_at": "2026-12-16T19:04:43+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "52115c7a2d5c",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T11:45:40+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Flickans sms till mamman: ”Förlåt – vill inte åka in i fängelse”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Flickans sms till mamman: ”Förlåt – vill inte åka in i fängelse”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Flickans sms till mamman: ”Förlåt – vill inte åka in i fängelse”",
+     "url": "https://www.tv4.se/artikel/6mgNk60mNczeGXOpZg6PT8/flickans-sms-till-mamman-foerlat-vill-inte-aka-in-i-faengelse",
+     "published_at": "2026-12-16T11:45:40+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Två tjejer i Umeå frias för ”Katten i hatten”-hot",
+     "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/tva-tjejer-i-umea-frias-for-katten-i-hatten-hot",
+     "published_at": "2026-12-17T15:06:17+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "c90625baf117",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T14:30:43+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Fyndet: Nvidiachip för miljarder",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Fyndet: Nvidiachip för miljarder",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Fyndet: Nvidiachip för miljarder",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=89b9b935-1179-4562-a548-e03ddf968a2b",
+     "published_at": "2026-12-16T14:30:43+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Nvidia utreds av åklagare i New York",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81252",
+     "published_at": "2026-12-16T18:01:16+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "ad0502fa00eb",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T14:54:41+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Kristersson: Kommer stora återbetalningar",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Kristersson: Kommer stora återbetalningar",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Kristersson: Kommer stora återbetalningar",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81247",
+     "published_at": "2026-12-16T14:54:41+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Kristersson: ”Stora belopp” ska betalas ut",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=96d63ecc-8348-4384-b569-71c8679baa65",
+     "published_at": "2026-12-16T15:08:27+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "0cf462bc9fde",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T15:29:16+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Två FN-anställda dödade i israelisk beskjutning",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Två FN-anställda dödade i israelisk beskjutning",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Två FN-anställda dödade i israelisk beskjutning",
+     "url": "https://www.aftonbladet.se/nyheter/a/Oy3gjk/tva-fn-anstallda-dodade-i-israelisk-beskjutning",
+     "published_at": "2026-12-16T15:29:16+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Två FN-anställda dödade i israelisk beskjutning",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2b521d7e-7f26-4cb3-afb2-420c909408d7",
+     "published_at": "2026-12-16T15:39:43+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "eafd12f7b100",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T15:58:34+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Samnytt nekas stöd",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Samnytt nekas stöd",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Samnytt nekas stöd",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=56b17c18-923f-43bf-b184-24077277ddaa",
+     "published_at": "2026-12-16T15:58:34+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Samnytt nekas mediestöd",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81250",
+     "published_at": "2026-12-16T16:20:34+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "b57cc4ea81fb",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T18:42:53+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
+     "url": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen",
+     "published_at": "2026-12-16T18:42:53+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Sex av åtta partier vill sänka elskatten",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81255",
+     "published_at": "2026-12-16T21:16:25+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "9a398f7a4efb",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T19:18:56+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/878ceab6-09e1-4302-bcbc-08cdfa3f011a.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Viktor Gyökeres vinner Guldbollen 2026",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Viktor Gyökeres vinner Guldbollen 2026",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Viktor Gyökeres vinner Guldbollen 2026",
+     "url": "https://www.svt.se/sport/fotboll/viktor-gyokeres-vinner-guldbollen-2026",
+     "published_at": "2026-12-16T19:18:56+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Viktor Gyökeres tilldelas Guldbollen",
+     "url": "https://www.dn.se/sport/viktor-gyokeres-tilldelas-guldbollen",
+     "published_at": "2026-12-16T19:26:05+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "4b6ff55fe98a",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T20:09:09+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/b7d27fac-1bc7-4298-8d64-86ffaa4b433f.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Kristersson: De kidnappar Ukraina",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Kristersson: De kidnappar Ukraina",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Kristersson: De kidnappar Ukraina",
+     "url": "https://www.expressen.se/nyheter/sverige/kristersson-de-kidnappar-ukraina",
+     "published_at": "2026-12-16T20:09:09+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Kristersson: De kidnappar Ukraina",
+     "url": "https://www.dn.se/varlden/kristersson-de-kidnappar-ukraina",
+     "published_at": "2026-12-16T20:09:23+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "7c99796209db",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T22:41:59+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/b73a3e87-8169-4fce-a574-2f25a50eccbb.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Skandalen kring Nvidia kommer allt närmare Trump",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Skandalen kring Nvidia kommer allt närmare Trump",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Skandalen kring Nvidia kommer allt närmare Trump",
+     "url": "https://www.dn.se/varlden/skandalen-kring-nvidia-kommer-allt-narmare-trump",
+     "published_at": "2026-12-16T22:41:59+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Howard Lutnick skyller på alla andra – hånas av alla",
+     "url": "https://www.expressen.se/nyheter/varlden/howard-lutnick-skyller-pa-alla-andra-hanas-av-alla",
+     "published_at": "2026-12-18T02:03:28+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "3b582eeefa00",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-16T23:36:59+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Kidnappade gruvarbetare fritagna",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Kidnappade gruvarbetare fritagna",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Kidnappade gruvarbetare fritagna",
+     "url": "https://www.aftonbladet.se/nyheter/a/9BEB3E/kidnappade-gruvarbetare-fritagna",
+     "published_at": "2026-12-16T23:36:59+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Kidnappade gruvarbetare fritagna",
+     "url": "https://www.svd.se/a/xJ4Jm8/kidnappade-gruvarbetare-fritagna",
+     "published_at": "2026-12-16T23:36:59+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "299e130e85cb",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-17T01:05:51+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/45dc8449-becf-3a71-a7c1-fff946861396?format=auto&w=1000&s=620244ddb08434f948916568fa00a5bd94e747e2",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "20 personer döda i mässling i USA",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "20 personer döda i mässling i USA",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "20 personer döda i mässling i USA",
+     "url": "https://www.aftonbladet.se/nyheter/a/Pvyvg5/20-personer-doda-i-massling-i-usa",
+     "published_at": "2026-12-17T01:05:51+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "20 personer döda i mässling i USA",
+     "url": "https://www.svd.se/a/mM1MKL/20-personer-doda-i-massling-i-usa",
+     "published_at": "2026-12-17T01:05:52+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "6cda7fe60771",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-17T01:51:57+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/1c68d54a-b59f-3b39-b9e2-af6630f2f06e?format=auto&w=1000&s=9ba751a76118b28317514ea08cf27a5f11106938",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Militär utlämnas från Australien",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Militär utlämnas från Australien",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Militär utlämnas från Australien",
+     "url": "https://www.aftonbladet.se/nyheter/a/JnEnn6/militar-utlamnas-fran-australien",
+     "published_at": "2026-12-17T01:51:57+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Militär utlämnas från Australien",
+     "url": "https://www.svd.se/a/z0r004/militar-utlamnas-fran-australien",
+     "published_at": "2026-12-17T01:51:58+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "1cd348fca786",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-17T04:24:35+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/8fd032d0-38e5-49dd-a3da-7e88083a730e.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Hanna Hellquist: Plötsligt drabbas jag av sådan ömhet för min kropp",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Hanna Hellquist: Plötsligt drabbas jag av sådan ömhet för min kropp",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Hanna Hellquist: Plötsligt drabbas jag av sådan ömhet för min kropp",
+     "url": "https://www.dn.se/kultur/hanna-hellquist-plotsligt-drabbas-jag-av-sadan-omhet-for-min-kropp",
+     "published_at": "2026-12-17T04:24:35+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Vårdpersonalens oro inför jul: ”På bekostnad av vår egen hälsa”",
+     "url": "https://www.aftonbladet.se/nyheter/a/kM30AB/vardpersonalens-oro-infor-jul-pa-bekostnad-av-var-egen-halsa",
+     "published_at": "2026-12-17T11:51:03+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "17534be6eec5",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-17T04:50:11+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/6ed49d6c-4701-31ad-b588-81e4f7b6f988?format=auto&w=1000&s=402c101db7442319d6fc23fd5d78d34ab2b6ef91",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Facket om elkrisen: Jobben kan hamna utomlands",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Facket om elkrisen: Jobben kan hamna utomlands",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Facket om elkrisen: Jobben kan hamna utomlands",
+     "url": "https://www.svd.se/a/R1y1E2/facket-om-elkrisen-jobben-kan-hamna-utomlands",
+     "published_at": "2026-12-17T04:50:11+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Facket om elkrisen: Jobben kan hamna utomlands",
+     "url": "https://www.expressen.se/ekonomi/facket-om-elkrisen-jobben-kan-hamna-utomlands",
+     "published_at": "2026-12-17T05:49:46+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "26e35fa6d322",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-17T05:10:13+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/46169d7b-c834-3cd4-bd11-a06eb037b3cb?format=auto&w=1000&s=d00d6c9090f00a1e0c143ff115b655828abcc3e4",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Sigtunaelev: ”Aldrig blivit så kränkt”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Sigtunaelev: ”Aldrig blivit så kränkt”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Sigtunaelev: ”Aldrig blivit så kränkt”",
+     "url": "https://www.aftonbladet.se/nyheter/a/oM6MlR/sigtunaelev-aldrig-blivit-sa-krankt",
+     "published_at": "2026-12-17T05:10:13+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Sigtunaelev: ”Aldrig blivit så kränkt”",
+     "url": "https://www.svd.se/a/2v3vJG/sigtunaelev-aldrig-blivit-sa-krankt",
+     "published_at": "2026-12-17T05:10:14+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "35fd04a3f215",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-17T05:11:09+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/27240799-7a7a-3cc0-a24d-276bc02f386a?format=auto&w=1000&s=7a487064759ef6480c65a51151bb0e5cb17b06dc",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Ilska efter ekonomens SD-förslag: ”Självmordsstrategi”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Ilska efter ekonomens SD-förslag: ”Självmordsstrategi”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Ilska efter ekonomens SD-förslag: ”Självmordsstrategi”",
+     "url": "https://www.aftonbladet.se/nyheter/a/dJm4XX/ilska-efter-max-jernecks-utspel-om-sd",
+     "published_at": "2026-12-17T05:11:09+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "SD går med på S-förslag",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=4e60e226-8dd4-49d3-a955-6724589c25e5",
+     "published_at": "2026-12-17T10:00:07+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "0e410abde5cb",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T06:27:37+00:00",
+   "image": null,
+   "sv": {
+    "headline": "En till sjukhus efter villabrand i Billdal",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "En till sjukhus efter villabrand i Billdal",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "En till sjukhus efter villabrand i Billdal",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/en-till-sjukhus-efter-villabrand-i-billdal",
+     "published_at": "2026-12-16T06:27:37+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "6b87e34736c8",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T08:00:00+00:00",
+   "image": null,
+   "sv": {
+    "headline": "”Unga mammor” gör comeback – efter sex år",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "”Unga mammor” gör comeback – efter sex år",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "”Unga mammor” gör comeback – efter sex år",
+     "url": "https://www.expressen.se/noje/tv-och-streaming/unga-mammor-gor-comeback-efter-sex-ar",
+     "published_at": "2026-12-16T08:00:00+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "2a4c45e28505",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T08:30:52+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Nya domen om arenan – riskerar miljonböter",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Nya domen om arenan – riskerar miljonböter",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Nya domen om arenan – riskerar miljonböter",
+     "url": "https://www.expressen.se/sport/fotboll/allsvenskan/nya-domen-om-arenan-riskerar-miljonboter",
+     "published_at": "2026-12-16T08:30:52+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "4925a301ac8f",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T09:15:24+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/b9616df0-090e-3374-b4b8-9cb82b4250e2",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Lennart, 76, om elpriset: ”En katastrof”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Lennart, 76, om elpriset: ”En katastrof”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Lennart, 76, om elpriset: ”En katastrof”",
+     "url": "https://www.gp.se/nyheter/goteborg/elpriserna-oroar-lennart-76-en-katastrof.e419bd53-e373-57ac-ba00-7b79c5c0b470",
+     "published_at": "2026-12-16T09:15:24+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "40e8ed84c144",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T10:09:26+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/c5a53861-7914-38aa-a4f5-28a652832622",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Våldtog kvinna som sov – nu döms mannen",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Våldtog kvinna som sov – nu döms mannen",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Våldtog kvinna som sov – nu döms mannen",
+     "url": "https://www.gp.se/krim/valdtog-kvinna-som-sov-nu-doms-mannen.afca28d7-2e47-5e6e-98ce-4f4348c4eb7d",
+     "published_at": "2026-12-16T10:09:26+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "87ac2d02c658",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T10:09:38+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/e200b5d1-9f06-3209-891f-c90fc714b24d",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Nyhetsshowen 16 december*Hysterisk stämning när kycklingrestaurang öppnade",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Nyhetsshowen 16 december*Hysterisk stämning när kycklingrestaurang öppnade",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Nyhetsshowen 16 december*Hysterisk stämning när kycklingrestaurang öppnade",
+     "url": "https://www.gp.se/nyhetsshowen/hysterisk-stamning-nar-kycklingrestaurang-oppnade.63d8af9d-fc08-52bf-9cea-5cc07f261be9",
+     "published_at": "2026-12-16T10:09:38+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "eb5acdf0bbe5",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T10:24:59+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/4f9ce27a-a2ed-3f2b-9ca9-cfb2e5698f1c",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Göteborgsfartyg till insats i Finska viken",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Göteborgsfartyg till insats i Finska viken",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Göteborgsfartyg till insats i Finska viken",
+     "url": "https://www.gp.se/nyheter/varlden/orlogsfartyg-fran-goteborg-pa-insats-i-finska-viken.9af0873e-fb67-5929-8662-55c425ff2ae3",
+     "published_at": "2026-12-16T10:24:59+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "8f1c737c8bf3",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T10:42:26+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/d181a59e-591a-366b-ac24-bc9a77996837",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "12 000 har köpt konsertbiljett utan att veta vem artisten är",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "12 000 har köpt konsertbiljett utan att veta vem artisten är",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "12 000 har köpt konsertbiljett utan att veta vem artisten är",
+     "url": "https://www.gp.se/kultur/varldsrekord-nar-12-000-ska-se-konsert-med-hemlig-artist-pa-bananpiren.020c3be8-0357-58b9-935d-e839fc589af9",
+     "published_at": "2026-12-16T10:42:26+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "a2777004f85e",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T11:19:21+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/fa49cb3a-9a49-3bd8-bbab-3e61f19851eb",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Blåvitt går ihop med AIK och Malmö FF – vill visa mer av spelaraffärerna",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Blåvitt går ihop med AIK och Malmö FF – vill visa mer av spelaraffärerna",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Blåvitt går ihop med AIK och Malmö FF – vill visa mer av spelaraffärerna",
+     "url": "https://www.gp.se/sport/fotboll/ifk-goteborg/ifk-goteborg-gar-ihop-med-rivaler-vill-ge-fansen-mer-insyn.59dba538-a805-5732-ac20-f2a2d960248a",
+     "published_at": "2026-12-16T11:19:21+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "d629a6db264e",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T12:35:25+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/d5bb74d4-7f98-3ef4-99b9-0f9a196cfc87",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Hon blir ny konstnärlig ledare för Folkteatern",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Hon blir ny konstnärlig ledare för Folkteatern",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Hon blir ny konstnärlig ledare för Folkteatern",
+     "url": "https://www.gp.se/kultur/hon-blir-ny-konstnarlig-ledare-for-folkteatern.f313fa28-4559-5306-8c1d-3622128b9ae5",
+     "published_at": "2026-12-16T12:35:25+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "f7d86c0af648",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T13:11:49+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Västsvensk lärare avstängd – hängdes ut på pedofiljägarsajt",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Västsvensk lärare avstängd – hängdes ut på pedofiljägarsajt",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Västsvensk lärare avstängd – hängdes ut på pedofiljägarsajt",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/vastsvensk-larare-avstangd-hangdes-ut-pa-pedofiljagarsajt",
+     "published_at": "2026-12-16T13:11:49+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "d0a7ca89f23b",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T13:45:02+00:00",
+   "image": null,
+   "sv": {
+    "headline": "TV4 fälls för sjukhusbild på Mette-Marit",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "TV4 fälls för sjukhusbild på Mette-Marit",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "TV4 fälls för sjukhusbild på Mette-Marit",
+     "url": "https://www.expressen.se/nyheter/kungligt/tv4-falls-for-sjukhusbild-pa-mette-marit",
+     "published_at": "2026-12-16T13:45:02+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "7f2171449d0b",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T13:45:46+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/fccd0818-b796-3085-9e84-2cc7ef6f0791",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Fråga Wedel: Var börjar och slutar egentligen Majorna?",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Fråga Wedel: Var börjar och slutar egentligen Majorna?",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Fråga Wedel: Var börjar och slutar egentligen Majorna?",
+     "url": "https://www.gp.se/kultur/gp-historia/fraga-wedel-var-borjar-och-slutar-egentligen-majorna.149b306c-86eb-5402-9cb2-f226f1d39d1e",
+     "published_at": "2026-12-16T13:45:46+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "75814f4ffcb7",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T14:11:37+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/1b4939f0-04de-3aa5-8634-93a4e7524b0c",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Så vill Snälltåget hjälpa Oslos pendlare – men Norge säger nej",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Så vill Snälltåget hjälpa Oslos pendlare – men Norge säger nej",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Så vill Snälltåget hjälpa Oslos pendlare – men Norge säger nej",
+     "url": "https://www.gp.se/nyheter/varlden/sverige-erbjuder-taghjalp-norge-sager-nei-takk.9311a556-c059-5ee4-901f-799798baeea8",
+     "published_at": "2026-12-16T14:11:37+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "19e86f0a1761",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T15:44:23+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/092fab63-952b-33bd-90d4-ef9b8af63e08",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Finns goda skäl till att bara en förälder kan gå med in på barnakuten",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Finns goda skäl till att bara en förälder kan gå med in på barnakuten",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Finns goda skäl till att bara en förälder kan gå med in på barnakuten",
+     "url": "https://www.gp.se/asikt-och-debatt/fria-ord/finns-goda-skal-till-att-bara-en-foralder-kan-ga-med-in-pa-barnakuten.e83459cd-b25f-593a-ba59-96fc68240b8d",
+     "published_at": "2026-12-16T15:44:23+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "7ead9b06f530",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T15:48:26+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Ansträngt läge på akuten i Stockholm – förbereder för trippelsmockan",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Ansträngt läge på akuten i Stockholm – förbereder för trippelsmockan",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Ansträngt läge på akuten i Stockholm – förbereder för trippelsmockan",
+     "url": "https://www.expressen.se/nyheter/sverige/anstrangt-lage-pa-akuten-i-stockholm-forbereder-for-trippelsmockan",
+     "published_at": "2026-12-16T15:48:26+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "e31c03a56089",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T16:12:45+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/59baba5d-f7cf-4f2a-a5a7-d7424d22e179.jpeg?io=1&width=1000",
+    "credit": "DN Göteborg"
+   },
+   "sv": {
+    "headline": "Vårdare hindrade brukare använda trygghetslarm – för att själv kunna sova",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Vårdare hindrade brukare använda trygghetslarm – för att själv kunna sova",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Vårdare hindrade brukare använda trygghetslarm – för att själv kunna sova",
+     "url": "https://www.dn.se/sverige/vardare-hindrade-brukare-anvanda-trygghetslarm-for-att-sjalv-kunna-sova",
+     "published_at": "2026-12-16T16:12:45+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "9fed1dfb65a7",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T16:36:32+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/aa034345-90ab-3cd2-8fc6-aca16d188ee7",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Britt-Marie Mattsson: Vad sades bakom stängda dörrar på G20-mötet?",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Britt-Marie Mattsson: Vad sades bakom stängda dörrar på G20-mötet?",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Britt-Marie Mattsson: Vad sades bakom stängda dörrar på G20-mötet?",
+     "url": "https://www.gp.se/nyheter/varlden/vad-sades-bakom-stangda-dorrar-pa-g20-motet.4bb0811a-67b1-5627-abf9-ef3c228763ec",
+     "published_at": "2026-12-16T16:36:32+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "2b7afee093f6",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T16:36:58+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/8f3f14a5-df1d-3f58-b8f9-9814ac581a22",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Nya siffror: Nu är Sverige rökfritt – eller?",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Nya siffror: Nu är Sverige rökfritt – eller?",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Nya siffror: Nu är Sverige rökfritt – eller?",
+     "url": "https://www.gp.se/nyheter/sverige/nu-ar-sverige-rokfritt-eller.9b0b3b47-271b-57e7-baa8-a164dcfcdee8",
+     "published_at": "2026-12-16T16:36:58+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "9180c9164269",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T17:17:49+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/7f8a7578-4300-3767-81c4-1e9befbf66fd",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Politikerna om Carl Schütz boendesituation: ”Haveri från kommunen”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Politikerna om Carl Schütz boendesituation: ”Haveri från kommunen”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Politikerna om Carl Schütz boendesituation: ”Haveri från kommunen”",
+     "url": "https://www.gp.se/politik/politikerna-om-carl-schutz-situation-haveri-fran-kommunen.29ec64a0-8794-55a5-8dfa-5c9abe4e0d26",
+     "published_at": "2026-12-16T17:17:49+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "b971555bc807",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T18:17:49+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/c7dc1942-44a3-3c21-981f-f084b5260c09",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Utsikten nekas elitlicens – degraderas till division 3",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Utsikten nekas elitlicens – degraderas till division 3",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Utsikten nekas elitlicens – degraderas till division 3",
+     "url": "https://www.gp.se/sport/fotboll/utsiktens-bk-nekas-elitlicens-tvangsdegraderas-till-division-3.27ed8998-f4b8-508e-a4ef-2f29bd696563",
+     "published_at": "2026-12-16T18:17:49+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "74d8bb7b220f",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T19:12:22+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/30039e4c-c188-3191-a0bc-70bda6f44264",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Tvättbjörn dödade bebis hos dagmamma",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Tvättbjörn dödade bebis hos dagmamma",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Tvättbjörn dödade bebis hos dagmamma",
+     "url": "https://www.gp.se/nyheter/varlden/tvattbjorn-dodade-bebis-hos-dagmamma-par-gripet.847da4d4-07f2-5eb8-a391-a3f2bc789b89",
+     "published_at": "2026-12-16T19:12:22+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "0de94a816e22",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T19:12:27+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/dd1e96d3-5fb4-338c-8ea6-cc83a3473804",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Här ska drönare testas utanför Göteborg",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Här ska drönare testas utanför Göteborg",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Här ska drönare testas utanför Göteborg",
+     "url": "https://www.gp.se/nyheter/storgoteborg/sa-ska-europa-forsvaras-tack-vare-goteborg.bc180174-13dd-50a7-8bae-8e8d1f13f2d8",
+     "published_at": "2026-12-16T19:12:27+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "3aa3bba56b37",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T19:12:30+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/cc7c69b4-f0a4-329f-a168-d8d7123e3be7",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Här är årets bästa deckare",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Här är årets bästa deckare",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Här är årets bästa deckare",
+     "url": "https://www.gp.se/kultur/litteratur/litteraturrecension/tio-deckare-du-inte-far-missa.ec047a7f-bb24-5ba4-af82-34c68450087c",
+     "published_at": "2026-12-16T19:12:30+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "4a5bd1a9abc8",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T19:12:33+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/7015affe-0b32-41d8-953b-6615989dab58.jpeg?io=1&width=1000",
+    "credit": "DN Göteborg"
+   },
+   "sv": {
+    "headline": "Presentkortskaoset fortsätter – med en vecka kvar till jul",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Presentkortskaoset fortsätter – med en vecka kvar till jul",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Presentkortskaoset fortsätter – med en vecka kvar till jul",
+     "url": "https://www.dn.se/ekonomi/presentkortskaoset-fortsatter-med-en-vecka-kvar-till-jul",
+     "published_at": "2026-12-16T19:12:33+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "969369b39170",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T19:12:59+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/e0cffa52-cd52-3399-b9cf-7b9549bc7973",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Högt gnissel från rulltrapporna på Grand central",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Högt gnissel från rulltrapporna på Grand central",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Högt gnissel från rulltrapporna på Grand central",
+     "url": "https://www.gp.se/nyheter/goteborg/hogt-gnissel-fran-rulltrapporna-pa-grand-central-i-goteborg.0a4c8232-55b7-5e10-a5e5-2a0bbbc6976a",
+     "published_at": "2026-12-16T19:12:59+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "609ea8c3f598",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T19:19:04+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/b1b4ec67-d02a-3ac2-b98d-df02e9bc1edf",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Gyökeres tilldelas Guldbollen",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Gyökeres tilldelas Guldbollen",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Gyökeres tilldelas Guldbollen",
+     "url": "https://www.gp.se/sport/fotboll/viktor-gyokeres-tilldelas-guldbollen-2026.ea994c04-812e-5d7f-a5e7-a9ab7acd2017",
+     "published_at": "2026-12-16T19:19:04+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "dfe3f66b7b0c",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-16T21:52:49+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/3b0ca4b2-9647-320e-8556-f033a9e92511",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Föll mot giganten Lyon – CL-spelet över",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Föll mot giganten Lyon – CL-spelet över",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Föll mot giganten Lyon – CL-spelet över",
+     "url": "https://www.gp.se/sport/fotboll/bk-hacken-ff/hacken-foll-mot-giganten-lyon-champions-league-spelet-over.a1a4f94e-b71d-5358-b334-c053a5b5ff2c",
+     "published_at": "2026-12-16T21:52:49+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "523573f45002",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-17T04:00:00+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/c908e3ac-68b2-356b-bc66-4a7ca99a2700",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Jag saknar de gamla charmiga små spårvagnarna",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Jag saknar de gamla charmiga små spårvagnarna",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Jag saknar de gamla charmiga små spårvagnarna",
+     "url": "https://www.gp.se/asikt-och-debatt/fria-ord/jag-saknar-de-gamla-charmiga-sma-sparvagnarna.283889c2-229f-5af4-8044-8e916f3658f4",
+     "published_at": "2026-12-17T04:00:00+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "4e1195937485",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-17T04:00:00+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Linnea Jarnrots okända liv innan vinsten i ”Sveriges Mästerkock”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Linnea Jarnrots okända liv innan vinsten i ”Sveriges Mästerkock”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Linnea Jarnrots okända liv innan vinsten i ”Sveriges Mästerkock”",
+     "url": "https://www.expressen.se/sport/fotboll/linnea-jarnrots-okanda-liv-innan-vinsten-i-sveriges-masterkock",
+     "published_at": "2026-12-17T04:00:00+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "911ee58c298e",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-17T04:30:00+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Se hur Saab-fabriken i Trollhättan fått nytt liv – stål smält till Volvos lastbilar",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Se hur Saab-fabriken i Trollhättan fått nytt liv – stål smält till Volvos lastbilar",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Se hur Saab-fabriken i Trollhättan fått nytt liv – stål smält till Volvos lastbilar",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/sa-fick-saab-fabriken-i-trollhattan-nytt-liv-i-volvos-lastbilar",
+     "published_at": "2026-12-17T04:30:00+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "f26b395549cb",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-17T04:41:09+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/4e503c6a-8f28-3439-89fc-414d8fbe6ed3",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Mår svenska barn sämre än danska? Allt fler får antidepressiva",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Mår svenska barn sämre än danska? Allt fler får antidepressiva",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Mår svenska barn sämre än danska? Allt fler får antidepressiva",
+     "url": "https://www.gp.se/livsstil/var-tionde-svensk-tonarstjej-far-antidepp.d2212f00-22c7-582c-92b7-0ab755a42b99",
+     "published_at": "2026-12-17T04:41:09+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "8c19663879bb",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-17T04:42:53+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/949e9c1a-b679-36fd-b237-9fc58c239e21",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Amanda, Julia och Nicole har tagit antidepp sen barnsben",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Amanda, Julia och Nicole har tagit antidepp sen barnsben",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Amanda, Julia och Nicole har tagit antidepp sen barnsben",
+     "url": "https://www.gp.se/livsstil/vaxte-upp-pa-antidepp-blev-helt-avtrubbad.d8bcd287-62d7-55aa-baab-79a7d3f401ad",
+     "published_at": "2026-12-17T04:42:53+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "ab22bd4e9112",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-17T04:43:36+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/acad1e8a-1f87-3b6c-a29b-26dba5c40c73",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Åt smittat flodhästkött – fem döda",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Åt smittat flodhästkött – fem döda",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Åt smittat flodhästkött – fem döda",
+     "url": "https://www.gp.se/nyheter/varlden/fem-doda-i-kenya-efter-att-ha-atit-kott-fran-smittad-flodhast.02c19403-b87c-5873-9f4a-4a41d3155f91",
+     "published_at": "2026-12-17T04:43:36+00:00"
+    }
+   ],
+   "fallback": true
+  },
+  {
+   "id": "a95447bed841",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.2,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.5
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-17T04:45:10+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/cb7440eb-124c-31e2-a9f2-8ead41262d9d",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Det här har alla missat i ”Sommaren med Monika”",
+    "summary": "",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Det här har alla missat i ”Sommaren med Monika”",
+    "summary": "",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Det här har alla missat i ”Sommaren med Monika”",
+     "url": "https://www.gp.se/kultur/kulturkronika/det-har-har-alla-missat-i-sommaren-med-monika.38b1e391-c7dd-51ad-ac78-04bce9eb7e05",
+     "published_at": "2026-12-17T04:45:10+00:00"
+    }
+   ],
+   "fallback": true
+  }
+ ]
+}

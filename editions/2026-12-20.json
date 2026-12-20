@@ -1,0 +1,3881 @@
+{
+ "edition_date": "2026-12-20",
+ "published_at": "2026-12-20T07:00:00+01:00",
+ "generated_at": "2026-12-20T04:33:54+00:00",
+ "window": {
+  "from": "2026-12-18T07:00:00+01:00",
+  "to": "2026-12-19T07:00:00+01:00",
+  "delay_hours": 24
+ },
+ "pipeline_version": "0.1.0",
+ "prompt_version": "2026-12-16.1",
+ "mode": "light",
+ "llm": {
+  "backend": "claude",
+  "model": "claude-haiku-5-5",
+  "calls": 9,
+  "candidates": 126,
+  "written": 79,
+  "chars_in": 131493,
+  "chars_out": 56539,
+  "input_tokens": 69554,
+  "output_tokens": 53718
+ },
+ "stories": [
+  {
+   "id": "244c888f7c0b",
+   "scope": "local",
+   "topic": "business",
+   "base_score": 4.5,
+   "score_parts": {
+    "coverage": 5.0,
+    "impact": 4.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-18T11:13:50+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/0ada7297-52a7-3577-b33c-1e039c276236",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Volvo Cars säljer fabrik i Kina och del av fabrik i Belgien",
+    "summary": "Volvo Cars säljer sin fabrik i Chengdu i Kina och merparten av fabriken i Gent i Belgien. Bolaget får in drygt sex miljarder kronor, enligt pressmeddelanden. Göteborgs-Posten skriver att köparna är Geely och Geely Auto.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Volvo Cars sells factory in China and part of one in Belgium",
+    "summary": "Volvo Cars is selling its factory in Chengdu, China, and most of its factory in Gent, Belgium. The company will receive just over six billion kronor, according to press releases. Göteborgs-Posten writes that the buyers are Geely and Geely Auto.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Volvo Cars säljer fabrik i Kina",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/volvo-cars-saljer-fabrik-i-kina",
+     "published_at": "2026-12-18T11:13:50+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Volvo Cars säljer fabriker",
+     "url": "https://www.gp.se/ekonomi/volvo-cars-saljer-fabriker-ska-anvanda-pengarna-till-nya-bilar.f395c74e-7c0f-58b1-8c96-3a0e9fca7197",
+     "published_at": "2026-12-18T12:16:00+00:00"
+    },
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Jonas Fröberg: Volvo köper tid – Kina flyttar fram positionerna",
+     "url": "https://www.dn.se/ekonomi/jonas-froberg-volvo-koper-tid-kina-flyttar-fram-positionerna",
+     "published_at": "2026-12-18T13:53:28+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "2533e9842055",
+   "scope": "national",
+   "topic": "business",
+   "base_score": 3.5,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 3.0
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-18T10:23:17+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/685883bd-4dba-3c1c-93ce-159e5e481a6c?format=auto&w=1000&s=52582bd0b646a0d33243f43630861de9250f998e",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Uppgifter om att staten går in i stålbolaget Stegra",
+    "summary": "Enligt Dagens Industri är staten nära att bli storägare i stålbolaget Stegra, som är i kris. Regeringen är inte överens i frågan. Liberalerna säger nej till statligt ägande.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Reports say the state may become a major owner of Stegra",
+    "summary": "According to Dagens Industri, the state is close to becoming a major owner of the steel company Stegra, which is in crisis. The government is not in agreement on the matter. The Liberals say no to state ownership.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Staten som storägare i Stegra dementeras",
+     "url": "https://www.svd.se/a/dJmMdB/uppgifter-staten-pa-vag-in-som-storagare-i-stegra",
+     "published_at": "2026-12-18T10:23:17+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Uppgifter: Staten på väg in som storägare i Stegra",
+     "url": "https://www.svt.se/nyheter/lokalt/norrbotten/uppgifter-staten-pa-vag-in-som-storagare-i-stegra",
+     "published_at": "2026-12-18T10:34:44+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Uppgifter: Staten kan bli delägare i Stegra",
+     "url": "https://www.dn.se/ekonomi/uppgifter-staten-kan-bli-delagare-i-stegra",
+     "published_at": "2026-12-18T13:11:35+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "L-toppen: Staten ska inte äga Stegra",
+     "url": "https://www.expressen.se/nyheter/politik/l-toppen-staten-ska-inte-aga-stegra",
+     "published_at": "2026-12-18T13:13:41+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "SVT:s ekonomireporter om Stegra: ”Tyder på viss desperation”",
+     "url": "https://www.svt.se/nyheter/inrikes/svts-ekonomireporter-om-stegra-tyder-pa-viss-desperation",
+     "published_at": "2026-12-18T18:06:46+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "ef5b7e23529d",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 3.5,
+   "score_parts": {
+    "coverage": 5.0,
+    "impact": 2.0
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-18T09:57:48+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/3b753d89-3172-3c4e-ac1f-bb452f873acf",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Agneta Bergenheim döms för brott mot patientsäkerhetslagen",
+    "summary": "Alingsås tingsrätt har dömt Agneta Bergenheim, 75, för brott mot patientsäkerhetslagen. Hon förlöste kvinnor i hemmet trots förbud från Ivo. Hon säger att domen inte ändrar något för henne.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Agneta Bergenheim convicted of breaching the Patient Safety Act",
+    "summary": "Alingsås District Court has convicted Agneta Bergenheim, 75, of breaching the Patient Safety Act. She delivered babies at home despite a ban from Ivo. She says the verdict changes nothing for her.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Barnmorskan Agneta Bergenheim åtalad – nu kommer domen",
+     "url": "https://www.expressen.se/nyheter/sverige/barnmorskan-agneta-bergenheim-atalad-nu-kommer-domen",
+     "published_at": "2026-12-18T09:57:48+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Barnmorskan Agneta Bergenheim döms för brott",
+     "url": "https://www.gp.se/nyheter/vastsverige/barnmorskan-agneta-bergenheim-falls.32bfc068-350c-5e03-b005-7bb1160b1f67",
+     "published_at": "2026-12-18T10:04:56+00:00"
+    },
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Barnmorskan Agneta Bergenheim döms för brott mot patientsäkerhetslagen",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/barnmorskan-agneta-bergenheim-doms-for-brott-mot-patientsakerhetslagen",
+     "published_at": "2026-12-18T10:07:16+00:00"
+    },
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Hon fortsatte med hemfödslar trots förbud – döms",
+     "url": "https://www.dn.se/sverige/hon-fortsatte-med-hemfodslar-trots-forbud-doms",
+     "published_at": "2026-12-18T10:33:50+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "ce5615736212",
+   "scope": "national",
+   "topic": "health",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 5.0,
+    "impact": 1.0
+   },
+   "source_count": 6,
+   "single_source": false,
+   "first_published": "2026-12-18T15:43:02+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/37f29b84-56b3-3e22-9915-cff3515df54d?format=auto&w=1000&s=2415cdb30719704e0a21a60a141603fead1abbdb",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Annie Lööf berättar att hon opererats för bröstcancer",
+    "summary": "Tidigare partiledaren Annie Lööf (C) opererades för bröstcancer i oktober. Hon skriver på Instagram att hon nu är cancerfri. Hon uppmanar kvinnor att vara uppmärksamma på förändringar i brösten.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Annie Lööf says she had surgery for breast cancer",
+    "summary": "Former party leader Annie Lööf (C) had surgery for breast cancer in October. She writes on Instagram that she is now cancer-free. She urges women to watch for changes in their breasts.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Annie Lööf opererad för bröstcancer",
+     "url": "https://www.expressen.se/nyheter/politik/annie-loof-opererad-for-brostcancer",
+     "published_at": "2026-12-18T15:43:02+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Tidigare C-ledaren Annie Lööf opererad för bröstcancer",
+     "url": "https://www.svt.se/nyheter/inrikes/tidigare-c-ledaren-annie-loof-opererad-for-brostcancer",
+     "published_at": "2026-12-18T15:43:12+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Annie Lööf opererad för cancer",
+     "url": "https://www.aftonbladet.se/nyheter/a/j3zwl9/annie-loof-opererad-for-cancer",
+     "published_at": "2026-12-18T15:43:37+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Annie Lööf opererad för bröstcancer",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81317",
+     "published_at": "2026-12-18T15:46:11+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Annie Lööf har opererats för bröstcancer",
+     "url": "https://www.aftonbladet.se/nyheter/a/8PBXJG/annie-loof-har-opererats-for-brostcancer",
+     "published_at": "2026-12-18T15:46:16+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Annie Lööf har opererats för bröstcancer",
+     "url": "https://www.svd.se/a/4EzroE/annie-loof-har-opererats-for-brostcancer",
+     "published_at": "2026-12-18T15:46:17+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Annie Lööf har opererats för bröstcancer",
+     "url": "https://www.dn.se/sverige/annie-loof-har-opererats-for-brostcancer",
+     "published_at": "2026-12-18T16:10:24+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Annie Lööf opererad för bröstcancer: ”Cancerfri”",
+     "url": "https://www.tv4.se/artikel/5IYDYEsB0xbY6QvuPbmurW/annie-loeoef-opererad-foer-broestcancer",
+     "published_at": "2026-12-18T16:10:50+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "0ed14ffb113b",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.0
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-18T12:57:51+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/65e57ea5-1aad-3d92-b984-a08f3e2d00bc?format=auto&w=1000&s=0c4cc8e7e2c6021c4c51949a2cfd3dcadb7cb3d5",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Ayman Ali döms till livstids fängelse för bussmordet",
+    "summary": "Ayman Ali, 22, döms till livstids fängelse för mordet på Ghaith, 18, i Tyresö. Ghaith sköts på bussen på väg hem från skolan i mars. Enligt domen var han inte det tilltänkta offret.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Ayman Ali sentenced to life for the bus murder in Tyresö",
+    "summary": "Ayman Ali, 22, is sentenced to life in prison for the murder of Ghaith, 18, in Tyresö. Ghaith was shot on a bus on his way home from school in March. The court found that he was not the intended victim.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Ayman Ali döms till livstids fängelse för mordet på Ghaith, 18",
+     "url": "https://www.aftonbladet.se/nyheter/a/53nRWz/ghaith-18-skots-till-dods-i-tyreso-nu-kommer-domen",
+     "published_at": "2026-12-18T12:57:51+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Ayman Ali, 22, döms för bussmordet i Tyresö",
+     "url": "https://www.tv4.se/artikel/14yVuEhl1JTYUzsf8tTgU2/ayman-ali-22-doems-foer-bussmordet-i-tyresoe",
+     "published_at": "2026-12-18T13:02:40+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "18-åring sköts till döds på buss – livstids fängelse för skytten",
+     "url": "https://www.dn.se/sverige/18-aring-skots-till-dods-pa-buss-livstids-fangelse-for-skytten",
+     "published_at": "2026-12-18T13:17:25+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Livstids fängelse för bussmordet på Ghaith, 18",
+     "url": "https://www.expressen.se/nyheter/krim/livstids-fangelse-for-bussmordet-pa-ghaith-18",
+     "published_at": "2026-12-18T14:01:21+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "81f64c4e5e31",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 4.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-19T05:47:40+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Mohamsson (L) vill samarbeta med SD",
+    "summary": "Simona Mohamsson (L) säger att regeringen bör samarbeta med det parti som står närmast, vilket hon menar är SD. De fyra regeringspartierna M, C, KD och L har en minoritet av mandaten och kunde tillträda för att SD släppte fram dem. Frågan är känslig, eftersom C gick till val på att inte bli beroende av SD.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Mohamsson (L) wants cooperation with SD",
+    "summary": "Simona Mohamsson (L) says the government should work with the party closest to it, which she says is SD. The four government parties M, C, KD and L hold a minority of seats and took office because SD let them through. The question is sensitive, since C campaigned on not depending on SD.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Mohamsson (L) vill samarbeta med SD",
+     "url": "https://www.tv4.se/artikel/tt-261219-mohamsson1-4023af02/mohamsson-l-vill-samarbeta-med-sd",
+     "published_at": "2026-12-19T05:47:40+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Mohamsson (L) vill se samarbete med SD",
+     "url": "https://www.expressen.se/nyheter/politik/mohamsson-l-vill-se-samarbete-med-sd",
+     "published_at": "2026-12-19T06:13:30+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Mohamsson (L) vill samarbeta med SD: ”Rätt uppenbart”",
+     "url": "https://www.tv4.se/artikel/6DrMuzaAJrUONLbYdfPJUi/mohamsson-l-vill-samarbeta-med-sd-raett-uppenbart",
+     "published_at": "2026-12-19T07:01:40+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e97165d1b614",
+   "scope": "national",
+   "topic": "business",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 4.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T08:00:06+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/48af1d46-313b-378e-a1e4-5c7ec28f023b?format=auto&w=1000&s=f69e0ad5d3c18769807c3fd4c975a9afec8f01e5",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "De flesta pensionärer får högre pension nästa år",
+    "summary": "De flesta pensionärer får en höjning på mellan 110 och 670 kronor i total pension efter skatt, enligt Pensionsmyndigheten. Garantipensionen höjs med 0,7 procent, men 80 procent av pensionärerna får en minskning av garantipensionen på mellan 11 och 117 kronor.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Most pensioners get higher pension next year",
+    "summary": "Most pensioners will get between 110 and 670 kronor more in total pension after tax, according to the Swedish Pensions Agency. The guarantee pension rises by 0.7 percent, but 80 percent of pensioners will see their guarantee pension fall by between 11 and 117 kronor.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Så mycket höjs din pension nästa år",
+     "url": "https://www.tv4.se/artikel/tt-261218-pension1-a7b49ab3/sa-mycket-hojs-din-pension-nasta-ar",
+     "published_at": "2026-12-18T08:00:06+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Så mycket höjs din pension nästa år",
+     "url": "https://www.svd.se/a/GPQweB/sa-mycket-hojs-din-pension-nasta-ar",
+     "published_at": "2026-12-18T08:00:11+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "cd19aa307901",
+   "scope": "local",
+   "topic": "health",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 4.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T09:11:33+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/02fefc8a-a03f-3562-b06a-4e05b5d220f4",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Uppsala tar bort kritiserad gräns för bröstcancerkontroll",
+    "summary": "Uppsala tar bort en gräns som har kritiserats i fråga om bröstcancerkontroller. Äldre ska nu också kunna kontrolleras. Västra Götaland kan följa efter.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Uppsala removes criticised limit for breast cancer screening",
+    "summary": "Uppsala is removing a limit that has been criticised in breast cancer screening. Older women are now also to be checked. Västra Götaland may follow.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Nu ska även äldre kollas för bröstcancer",
+     "url": "https://www.gp.se/livsstil/tar-bort-kritiserad-cancergrans-vastra-gotaland-kan-folja-efter.e5f0db3e-dbfe-5493-845a-b2bc4cf0491c",
+     "published_at": "2026-12-18T09:11:33+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "5737652ae511",
+   "scope": "local",
+   "topic": "business",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 4.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T13:51:37+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/938d1219-931b-3cb7-b1d8-8531245e120e",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Attenius: Volvo-frågan rör många människor i Göteborg",
+    "summary": "Kommunstyrelsens ordförande Attenius kommenterar oron kring Volvo Cars. Han säger att frågan handlar om väldigt många människor i Göteborg.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Attenius: Volvo matter affects many people in Gothenburg",
+    "summary": "Attenius, chair of the municipal executive committee, comments on the worry about Volvo Cars. He says the matter concerns a very large number of people.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Attenius om Volvokrisen: ”Rör Göteborgs själ”",
+     "url": "https://www.gp.se/politik/attenius-om-volvokrisen-ror-goteborgs-sjal.eaf01d40-e242-5466-a32c-2eabe92486c1",
+     "published_at": "2026-12-18T13:51:37+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "90dc1e1c16a9",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.8,
+   "score_parts": {
+    "coverage": 3.5,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T23:41:07+00:00",
+   "image": {
+    "url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Misstänkt försök till människorov i Johanneberg",
+    "summary": "Flera personer försökte sent på fredagskvällen ta sig in i en bostad i Johanneberg i Göteborg. En kvinna och en man fanns i bostaden, och gärningsmännen ska ha varit beväpnade. Polisen söker efter de misstänkta med helikopter och säger att ett försök till människorov inte kan uteslutas.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Suspected attempted kidnapping in Johanneberg",
+    "summary": "Several people tried to enter a home in Johanneberg, Gothenburg, late on Friday evening. A woman and a man were in the home, and the suspects are said to have been armed. Police are searching for them by helicopter and say an attempted kidnapping cannot be ruled out.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Inbrottsförsök i Johanneberg – helikopter söker i området",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/inbrottsforsok-i-johanneberg-helikopter-soker-i-omradet",
+     "published_at": "2026-12-18T23:41:07+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Misstänkt kidnappningsförsök i Johanneberg – helikopterjakt efter gärningsmän",
+     "url": "https://www.gp.se/nyheter/goteborg/misstankt-kidnappningsforsok-i-johanneberg-helikopterjakt-efter-garningsman.be6755ce-2ed1-543b-92b3-375119a01e2b",
+     "published_at": "2026-12-19T06:54:19+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Misstanken: Kryptorånare slog till i Johanneberg",
+     "url": "https://www.gp.se/krim/misstankt-kidnappningsforsok-i-johanneberg-helikopterjakt-efter-garningsman.be6755ce-2ed1-543b-92b3-375119a01e2b",
+     "published_at": "2026-12-19T06:54:19+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "d87678502f14",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 1.0
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-18T19:18:58+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/78fc409f-54d8-415d-a1ed-fdee814947ed.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Luigi Mangione döms till över 35 års fängelse i USA",
+    "summary": "Luigi Mangione döms i en federal domstol i New York till fängelse i 35 år och fem månader. Han ska också genomgå psykiatrisk öppenvård. Åklagaren hade krävt livstids fängelse.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Luigi Mangione sentenced to over 35 years in US court",
+    "summary": "Luigi Mangione is sentenced in a federal court in New York to 35 years and five months in prison. He must also undergo outpatient psychiatric treatment. The prosecutor had asked for life in prison.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Mangione kan få livstid – offrets änka bröt ihop",
+     "url": "https://www.expressen.se/nyheter/varlden/mangione-kan-fa-livstid-offrets-anka-brot-ihop",
+     "published_at": "2026-12-18T19:18:58+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Mangione i rätten – änkan till offret bröt ihop",
+     "url": "https://www.dn.se/varlden/mangione-i-ratten-ankan-till-offret-brot-ihop",
+     "published_at": "2026-12-18T20:21:33+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Mangione döms till 35 års fängelse – bad om ursäkt i rätten",
+     "url": "https://www.tv4.se/artikel/6N213ESgBwvhvsmq4wirjD/mangione-beraettelsen-att-jag-skulle-vara-hjaelte-aer-bakvaend",
+     "published_at": "2026-12-18T21:06:01+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Luigi Mangione döms för mord på vd i New York",
+     "url": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york",
+     "published_at": "2026-12-18T21:28:03+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e08de3e2c325",
+   "scope": "national",
+   "topic": "business",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-18T12:36:02+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/bf766632-6b76-3cad-b912-bd1b5d27e4ad?format=auto&w=1000&s=0a8730d22e0405311e8848b4f82bb249cf692a29",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Brasilien köper 16 fler Gripen-plan av Saab",
+    "summary": "Saab har tecknat ett tilläggsavtal med Brasilien om 16 ytterligare Gripen E. Affären är värd 22,6 miljarder kronor, enligt ett pressmeddelande.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Brazil orders 16 more Gripen aircraft from Saab",
+    "summary": "Saab has signed an additional agreement with Brazil for 16 more Gripen E aircraft. The deal is worth 22.6 billion Swedish kronor, according to a press release.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Brasilien köper ytterligare 16 Gripen-plan av Saab",
+     "url": "https://www.svd.se/a/M51dqM/brasilien-bestaller-16-gripen-plan",
+     "published_at": "2026-12-18T12:36:02+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Brasilien beställer ytterligare 16 Gripen-plan",
+     "url": "https://www.svt.se/nyheter/utrikes/brasilien-bestaller-16-gripen-plan",
+     "published_at": "2026-12-18T12:36:20+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Brasilien beställer 16 Gripen-plan",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81306",
+     "published_at": "2026-12-18T12:36:20+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "16 Gripen-plan till Brasilien",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=ac3728f0-368a-4a92-9bde-6387d7d99b80",
+     "published_at": "2026-12-18T12:38:46+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "91c942250767",
+   "scope": "national",
+   "topic": "health",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-18T09:53:11+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/ffaae713-587d-33d4-bb99-2797c8d6ed3e",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Läsarchatt med infektionsläkaren Magnus Gisslén",
+    "summary": "Magnus Gisslén, överläkare och professor i infektionssjukdomar, svarar på läsarnas frågor. Ämnena är covid, influensa och vinterkräksjuka. Chatten hålls i Göteborgs-Posten.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Reader chat with infectious disease doctor Magnus Gisslén",
+    "summary": "Magnus Gisslén, senior physician and professor of infectious diseases, answers readers' questions. The topics are covid, influenza and winter vomiting bug. The chat is held by Göteborgs-Posten.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Ställ din fråga – och undvik sjukstuga i jul",
+     "url": "https://www.gp.se/nyheter/sverige/stall-dina-fragor-om-trippelsmittan-infor-jul.f705157c-ab2b-5962-b57b-297272accb05",
+     "published_at": "2026-12-18T09:53:11+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Trippla smittor – chatta med Magnus Gisslén",
+     "url": "https://www.dn.se/sverige/trippla-smittor-chatta-med-magnus-gisslen",
+     "published_at": "2026-12-18T11:42:26+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Chatta med professorn om julsmittan",
+     "url": "https://www.aftonbladet.se/nyheter/a/EbwKMG/chatta-med-professorn-om-julsmittan",
+     "published_at": "2026-12-19T13:52:53+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "da0f6f533b5e",
+   "scope": "national",
+   "topic": "health",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-18T09:56:45+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/78fb3797-9708-3b60-afed-8a723426c486?format=auto&w=1000&s=13c03eed472dea4cdfd9fb972d4915b3ba84e79b",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Agneta Bergenheim döms för brott mot patientsäkerhetslagen",
+    "summary": "Den tidigare barnmorskan Agneta Bergenheim döms i Alingsås tingsrätt till 60 dagsböter. Hon fortsatte med hemförlossningar trots att Inspektionen för vård och omsorg (Ivo) hade förbjudit henne att arbeta. Hon säger att hon fortsätter som vanligt.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Agneta Bergenheim convicted of breaching patient safety law",
+    "summary": "Former midwife Agneta Bergenheim is sentenced to 60 day-fines by the Alingsås District Court. She continued home births even though the Health and Social Care Inspectorate (Ivo) had banned her from working. She says she will carry on as before.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Barnmorskan döms – trotsar domen: ”Fortsätter som vanligt”",
+     "url": "https://www.tv4.se/artikel/58KXKIzZ7dHstl8Cr5bLvL/foerloeste-barn-trots-foerbud-nu-kommer-domen",
+     "published_at": "2026-12-18T09:56:45+00:00"
+    },
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Barnmorskan Agneta Bergenheim åtalad – nu kommer domen",
+     "url": "https://www.expressen.se/nyheter/sverige/barnmorskan-agneta-bergenheim-atalad-nu-kommer-domen",
+     "published_at": "2026-12-18T09:57:48+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Trots förbudet – bistod vid hemförlossningar",
+     "url": "https://www.svd.se/a/z0r6jb/tidigare-barnmorskan-agneta-bergenheim-domd-for-brott-mot-patientsakerhetslagen",
+     "published_at": "2026-12-18T10:45:27+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "2a20a4f4d33e",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T09:00:15+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/5570f8a1-a890-3207-8303-802c63f376e7?format=auto&w=1000&s=aa0fdac3b1c11e2237e9222c02088e3395c244ff",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Sverige behöver tydligare styrning för klimatanpassning",
+    "summary": "En rapport säger att Sverige behöver tydligare nationell styrning, mer resurser och skärpta krav för att klimatanpassa landet. Sverige är enligt rapporten inte förberett på klimatförändringarna. Den nya klimatministern Emma Ytterell (C) är i nyheterna samma dag.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Sweden needs clearer steering for climate adaptation",
+    "summary": "A report says Sweden needs clearer national steering, more resources and stricter demands to adapt to climate change. According to the report, Sweden is not prepared for climate change. New Climate Minister Emma Ytterell (C) is also in the news the same day.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Så ska Sverige rusta för klimatförändringarna",
+     "url": "https://www.aftonbladet.se/nyheter/a/8PBRA1/sa-ska-sverige-rusta-for-klimatforandringarna",
+     "published_at": "2026-12-18T09:00:15+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Så ska Sverige rusta för klimatförändringarna",
+     "url": "https://www.svd.se/a/4EzRAg/sa-ska-sverige-rusta-for-klimatforandringarna",
+     "published_at": "2026-12-18T09:00:16+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "”Ett stort dilemma att det är så attraktivt”",
+     "url": "https://www.svd.se/a/53np5O/ett-stort-dilemma-att-det-ar-sa-attraktivt",
+     "published_at": "2026-12-18T09:03:30+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "SD om nya ministern: ”Gapig och skrikig”",
+     "url": "https://www.svd.se/a/kM36LB/sd-varnar-klimatminister-emma-ytterell-for-uppgorelser-med-de-rodgrona",
+     "published_at": "2026-12-18T10:31:52+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "452d4b26f632",
+   "scope": "national",
+   "topic": "business",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T10:40:42+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Staten nära att bli storägare i krisande Stegra",
+    "summary": "Enligt källor till Dagens Industri är staten nära att bli storägare i Stegra. Expressen skriver att staten går in i det krisande företaget, enligt uppgifter.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "State close to becoming major owner of Stegra",
+    "summary": "According to sources to Dagens Industri, the state is close to becoming a major owner of Stegra. Expressen writes that the state is stepping in to the company, which is in crisis, according to reports.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Källor till Di: Staten nära att bli storägare i Stegra",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81301",
+     "published_at": "2026-12-18T10:40:42+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Staten går in i krisande Stegra",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=41efcefc-f650-415f-b943-52dffaa1311a",
+     "published_at": "2026-12-18T11:10:29+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "57900ac976c7",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T11:56:09+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/03596085-216c-30f4-8d75-8ffa9fba1983?format=auto&w=1000&s=73a9f267d0402939c39d1a0d804eaadd6f3554b4",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Uppgifter om eftersöksjägare kan ha läckt i cyberattack",
+    "summary": "En av polisens systemleverantörer har utsatts för en misstänkt ransomwareattack. Uppgifter om eftersöksjägares adresser och vapeninnehav kan ha berörts. Runt 1 000 personer kan ha drabbats, och de har fått information, enligt Jägarnas riksförbund.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Hunter data may have leaked in cyberattack on police system",
+    "summary": "One of the police's system suppliers has been hit by a suspected ransomware attack. Addresses and gun ownership of search hunters may have been affected. Around 1,000 people may be affected, and they have been informed, according to the Swedish Hunters' Association.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Polisens jägaruppgifter kan ha läckt i cyberattack",
+     "url": "https://www.aftonbladet.se/nyheter/a/aGWK3M/polisens-systemleverantor-utsatt-for-cyberattack",
+     "published_at": "2026-12-18T11:56:09+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Cyberattack mot polisens system för eftersöksjägare",
+     "url": "https://www.svt.se/nyheter/inrikes/cyberattack-mot-polisen-jaktregistret-kan-ha-lackt",
+     "published_at": "2026-12-18T11:58:24+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e0860e4536dd",
+   "scope": "national",
+   "topic": "health",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T15:34:38+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/f0eee3fd-6b78-48a4-bd12-3d975859df51.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Läkare larmar om hög belastning på akuten på Sös",
+    "summary": "Läkare på akutmottagningen på Södersjukhuset i Stockholm varnar för hård press. Läkarföreningen säger att 200 patienter togs emot av sju läkare under luciahelgen. Fredrik Hjärne säger att 40 patienter saknade sängplats.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Doctors warn of heavy strain at Söder hospital emergency ward",
+    "summary": "Doctors at the emergency ward at Södersjukhuset in Stockholm warn of heavy pressure. The doctors' association says 200 patients were treated by seven doctors during the Lucia weekend. Fredrik Hjärne says 40 patients had no hospital bed.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Läkare larmar om vårdkaos lagom till ”Kalle Anka”",
+     "url": "https://www.dn.se/sverige/lakare-larmar-om-vardkaos-lagom-till-kalle-anka",
+     "published_at": "2026-12-18T15:34:38+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Larmet från akuten på Sös: ”Vi kan inte springa längre”",
+     "url": "https://www.svt.se/nyheter/lokalt/stockholm/larmet-fran-akuten-pa-sos-vi-kan-inte-springa-langre",
+     "published_at": "2026-12-18T15:52:16+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "2158c1460ef0",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T18:58:33+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/1042fc9d-abd0-3e65-b29e-95908be5c510?format=auto&w=1000&s=34e2350ea3fdb7c8d216b77de09f097241f4f663",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Fler kryptorån i Sverige, enligt vd för Safello",
+    "summary": "Expressen skriver om en våg av kryptorån i Sverige. Tillslagen kan kopplas till läckor efter cyberattacker. Frank Schuil, vd för Safello, säger att Sverige just nu är farligt för kryptoinnehavare.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "More crypto robberies in Sweden, says Safello chief",
+    "summary": "Expressen writes about a wave of crypto robberies in Sweden. The attacks may be linked to data leaks after cyberattacks. Frank Schuil, CEO of Safello, says Sweden is currently a dangerous country for crypto holders.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Kryptoprofilen: Sverige otryggast i världen",
+     "url": "https://www.svd.se/a/vkOx9V/kryptoprofil-sverige-ar-varldens-farligaste-land",
+     "published_at": "2026-12-18T18:58:33+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Våg av kryptorån: ”Farligast att bo i Sverige”",
+     "url": "https://www.expressen.se/nyheter/krim/vag-av-kryptoran-farligast-att-bo-i-sverige",
+     "published_at": "2026-12-19T12:48:14+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "cab72b06bcfe",
+   "scope": "local",
+   "topic": "business",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T06:55:41+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Villapriserna har sjunkit i södra Sverige sedan 2022",
+    "summary": "Villor i södra Sverige har minskat i värde med hundratusentals kronor sedan pristoppen 2022. Värdeminskningen är störst i de dyraste elprisområdena. Hans Flink på Svensk Mäklarstatistik säger att många villaägare får en dubbel ekonomisk belastning.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Villa prices in southern Sweden have fallen since 2022",
+    "summary": "Villas in southern Sweden have lost hundreds of thousands of kronor in value since the price peak in 2022. The drop is largest in the most expensive electricity price areas. Hans Flink at Svensk Mäklarstatistik says many villa owners face a double financial burden.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Skenande elpriser – dykande villapriser",
+     "url": "https://www.expressen.se/nyheter/sverige/skenande-elpriser-dykande-villapriser",
+     "published_at": "2026-12-18T06:55:41+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "32dcdd5a87e6",
+   "scope": "local",
+   "topic": "health",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T09:06:47+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/0f95036e-35ec-349c-9f02-66254a56aa0e",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Covid-19 och influensa sprids mer inför julen",
+    "summary": "Covid-19 och influensan sprids nu runt om i Sverige. Antalet covid-19-fall är de flesta sedan hösten 2024, enligt GP. Läget märks extra inför julen.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Covid-19 and flu spread more ahead of Christmas",
+    "summary": "Covid-19 and influenza are now spreading across Sweden. The number of covid-19 cases is the highest since autumn 2024, according to GP. The situation is especially noticeable ahead of Christmas.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Flest antal covid-19-fall sedan hösten 2024",
+     "url": "https://www.gp.se/nyheter/sverige/flest-antal-covid-19-fall-sedan-hosten-2024.72dad586-0e4a-5f55-8204-d626d10ebc72",
+     "published_at": "2026-12-18T09:06:47+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "2b63dcc2be4c",
+   "scope": "local",
+   "topic": "business",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T09:19:17+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/92df1b0f-e1df-32c8-bdb2-1d563c15fbb6",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Clas Ohlson försämrade villkoren – 100 har lämnat",
+    "summary": "Clas Ohlson har försämrat villkoren för anställda, och 100 personer har lämnat företaget. Facket är kritiskt efter att bolaget redovisat en stor vinst. Facket kallar det ”helt galet”.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Clas Ohlson worsened terms, 100 employees have left",
+    "summary": "Clas Ohlson has worsened terms for employees, and 100 people have left the company. The union is critical after the company reported a large profit. The union calls it \"completely crazy\".",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Clas Ohlson försämrade villkoren – 100 har lämnat",
+     "url": "https://www.gp.se/ekonomi/omkring-100-medarbetare-har-lamnat-clas-ohlson.e5fb8d66-5bd6-58c8-901d-eba1bb3abe65",
+     "published_at": "2026-12-18T09:19:17+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "98b4598f5825",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-19T04:00:00+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Expressen: 35 män och en kvinna portade i Göteborg",
+    "summary": "Expressen har kartlagt 35 män och en kvinna som portats från stora delar av Göteborg på grund av sina roller i gängen. Polisen pekar ut dem som gängens strateger och ledande i nätverken. De flesta kopplas till konflikten i Biskopsgården.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Expressen: 35 men and one woman barred from parts of Gothenburg",
+    "summary": "Expressen has mapped 35 men and one woman who have been barred from large parts of Gothenburg because of their roles in gangs. Police describe them as gang strategists and leaders in the networks. Most are linked to the conflict in Biskopsgården.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Farliga gängmännen portade i Göteborg",
+     "url": "https://www.expressen.se/nyheter/krim/farliga-gangmannen-portade-i-goteborg",
+     "published_at": "2026-12-19T04:00:00+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e79c5f86bdcf",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-19T04:30:08+00:00",
+   "image": null,
+   "sv": {
+    "headline": "IVO drar in tillståndet för HVB-hemmet på Kulabodan",
+    "summary": "IVO har ddragit in tillståndet för HVB-hemmet på Kulabodan efter allvarliga brister. Hemmet fortsätter ändå att drivas, eftersom beslutet har överklagats. En 16-årig flicka tog sitt liv på hemmet, där tillsynsansvaret låg hos en nyanställd, outbildad och brottsdömd man.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "IVO withdraws permit for Kulabodan residential home",
+    "summary": "IVO has withdrawn the permit for the HVB home at Kulabodan after serious faults. The home keeps running, because the decision has been appealed. A 16-year-old girl died by suicide at the home, where the supervisor was newly hired, untrained and had a criminal conviction.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Drar tillbaka tillståndet för Kulabodan – men verksamheten fortsätter",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/ivo-drar-tillbaka-tillstandet-verksamheten-pa-hemmet-fortsatter",
+     "published_at": "2026-12-19T04:30:08+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "634ff518c37a",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 1.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-18T15:39:14+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/771f63c9-4a53-3fbd-aac5-7d0ab2099fa6?format=auto&w=1000&s=8fda6699d1c3e7d8a00a2dc046d33c5e0fe7fa21",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Mangione döms till 35 års fängelse för mord i New York",
+    "summary": "Luigi Mangione döms till över 35 års fängelse efter mordet på vd:n för United Healthcare, Brian Thompson. Domen föll i en federal domstol i New York. Han slapp därmed livstids fängelse.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Mangione sentenced to 35 years for murder in New York",
+    "summary": "Luigi Mangione is sentenced to over 35 years in prison for the murder of United Healthcare chief executive Brian Thompson. The verdict was given in a federal court in New York. He did not receive life imprisonment.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Mangione kan dömas till livstids fängelse",
+     "url": "https://www.aftonbladet.se/nyheter/a/vkO95X/mangione-kan-domas-till-livstids-fangelse",
+     "published_at": "2026-12-18T15:39:14+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Mangione kan dömas till livstids fängelse",
+     "url": "https://www.svd.se/a/M519LJ/mangione-kan-domas-till-livstids-fangelse",
+     "published_at": "2026-12-18T15:39:15+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Luigi Mangione döms till 35 års fängelse",
+     "url": "https://www.aftonbladet.se/nyheter/a/4EzrKV/luigi-mangione-doms-till-35-ars-fangelse",
+     "published_at": "2026-12-18T21:25:56+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Luigi Mangione döms till 35 års fängelse",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81323",
+     "published_at": "2026-12-18T21:29:59+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Mangione slipper livstid – får 35 år",
+     "url": "https://www.gp.se/nyheter/varlden/mangione-slipper-livstid-far-35-ar.a8da3956-b744-583c-87f7-c63893f70710",
+     "published_at": "2026-12-18T21:55:38+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "a117e9716822",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 1.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-18T15:14:42+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/99ccc012-90b8-380c-9ef5-c5f311bb6859?format=auto&w=1000&s=5551066a50a836b32d8768079894846fb33fe177",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "16-årig flicka häktas efter skjutning i Gävle",
+    "summary": "En 16-årig flicka häktas misstänkt för medhjälp till mordförsök. Uppgifterna kommer från Gefle Dagblad. Skjutningen hände i Gävle.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "16-year-old girl remanded after shooting in Gävle",
+    "summary": "A 16-year-old girl is remanded in custody on suspicion of aiding attempted murder. The information comes from Gefle Dagblad. The shooting took place in Gävle.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Tonårsflicka häktas efter skjutning i Gävle",
+     "url": "https://www.aftonbladet.se/nyheter/a/dJmGlO/tonarsflicka-haktas-efter-skjutning-i-gavle",
+     "published_at": "2026-12-18T15:14:42+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Tonårsflicka häktas efter skjutning i Gävle",
+     "url": "https://www.svd.se/a/JnEpJJ/tonarsflicka-haktas-efter-skjutning-i-gavle",
+     "published_at": "2026-12-18T15:14:42+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Tonårsflicka häktas efter skjutning i Gävle",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=173c288a-e40e-4103-a770-a742775bd0e5",
+     "published_at": "2026-12-18T15:18:58+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "16-årig flicka häktas efter skjutning",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81316",
+     "published_at": "2026-12-18T15:23:08+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "003090c1de39",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 1.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-18T10:15:06+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/1ab30428-f8e7-39f7-bbc8-19422a48b697?format=auto&w=1000&s=b9c74e2dd8ebef9f92e09924c3839f5acd6bfed8",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "29-årig man döms för grova bedrägerier",
+    "summary": "En 29-årig man döms till fängelse i ett och ett halvt år för grova bedrägerier. Enligt Expressen frias han från 24 av de åtalade brotten. Uppgifterna om beloppen skiljer sig mellan medierna.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "29-year-old man convicted of aggravated fraud",
+    "summary": "A 29-year-old man is sentenced to one and a half years in prison for aggravated fraud. According to Expressen, he is acquitted of 24 of the charges. The sums involved differ between the reports.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Man döms för mångmiljonbedrägerier",
+     "url": "https://www.aftonbladet.se/nyheter/a/pMpr0o/man-doms-for-mangmiljonbedragerier",
+     "published_at": "2026-12-18T10:15:06+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Man döms för mångmiljonbedrägerier",
+     "url": "https://www.svt.se/nyheter/lokalt/stockholm/man-doms-for-mangmiljonbedragerier",
+     "published_at": "2026-12-18T10:25:31+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Man döms för grovt bedrägeri – men frias i 24 fall",
+     "url": "https://www.expressen.se/nyheter/sverige/man-doms-for-grovt-bedrageri-men-frias-i-24-fall",
+     "published_at": "2026-12-18T11:06:51+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "eb705f8c6f42",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 1.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-18T13:38:03+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/cfcdn-screen9/img/2/S/2SdhvbYzk1YXYn3T_V9R_g_image/image.jpg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Slussens nya bussterminal i Stockholm öppnar i helgen",
+    "summary": "Slussens bussterminal i Stockholm öppnar på lördag, efter åtta års väntan. Terminalen kostade 6,3 miljarder kronor. Arbetet har försenats och säkerheten har kritiserats.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Slussen's new bus terminal in Stockholm opens this weekend",
+    "summary": "The bus terminal at Slussen in Stockholm opens on Saturday, after eight years of waiting. The terminal cost 6.3 billion Swedish kronor. The work was delayed and the safety has been criticised.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Nu kan du titta in i den nya bussterminalen vid Slussen",
+     "url": "https://www.dn.se/sverige/nu-kan-du-titta-in-i-den-nya-bussterminalen-vid-slussen",
+     "published_at": "2026-12-18T13:38:03+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Nu öppnar nya bussterminalen i Slussen",
+     "url": "https://www.aftonbladet.se/nyheter/a/R1y4y2/nu-oppnar-nya-bussterminalen-i-slussen",
+     "published_at": "2026-12-18T15:25:58+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "En katedral i berget – nu öppnar bussterminalen",
+     "url": "https://www.svd.se/a/Br3Mwl/en-katedral-i-berget-nu-oppnar-bussterminalen",
+     "published_at": "2026-12-18T18:55:00+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "75da9977f434",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 1.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-18T22:08:22+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/1f45cc64-5310-34ce-b8d3-80d69bd96e69?format=auto&w=1000&s=7a8a201768c3b20833cc9ff2758ba169280f9dee",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Trump säger att möte med Kim Jong-Un är planerat",
+    "summary": "USA:s president Donald Trump säger att ett möte med Nordkoreas ledare Kim Jong-Un är planerat. Han talar om en bra relation. Mer information om tid och plats finns inte i uppgifterna.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Trump says a meeting with Kim Jong-Un is planned",
+    "summary": "US President Donald Trump says a meeting with North Korean leader Kim Jong-Un is planned. He speaks of a good relationship. The reports do not give more details on time or place.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Trump planerar möte med Nordkoreas Kim Jong-Un",
+     "url": "https://www.aftonbladet.se/nyheter/a/Qrx81P/trump-planerar-mote-med-nordkoreas-kim-jong-un",
+     "published_at": "2026-12-18T22:08:22+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Fällde hot – mitt under presidentbesök",
+     "url": "https://www.svd.se/a/vkO9Mw/trump-planerar-mote-med-nordkoreas-kim-jong-un",
+     "published_at": "2026-12-18T22:08:22+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Trump planerar möte med Kim Jong-Un",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=71f5e857-8d65-499e-900a-0b55054c9b67",
+     "published_at": "2026-12-18T22:19:48+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "d35e3c5aba57",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T12:45:51+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/4a9330c9-9b21-3947-a2a5-f002f51ac139?format=auto&w=1000&s=d592dac336a72cd674bc8a8bd02024d93769af1c",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Häktad för terrorbrott efter skoldådet i Fagersta",
+    "summary": "Den 18-årige mannen som misstänks för skoldådet i Fagersta i höstas har häktats för terroristbrott. Två män åtalas för en brandattack mot Socialdemokraternas partilokal i Sölvesborg. Det fanns också en känd hotbild mot utrikesminister Ebba Busch.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Remanded for terror offences after the Fagersta school attack",
+    "summary": "The 18-year-old man suspected of the school attack in Fagersta this autumn has been remanded in custody for terrorist offences. Two men are charged over an arson attack on the Social Democrats' local office in Sölvesborg. There was also a known threat against Foreign Minister Ebba Busch.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Två åtalas för brandattack mot S-lokal",
+     "url": "https://www.aftonbladet.se/nyheter/a/pMpKmj/tva-atalas-for-brandattack-mot-s-lokal",
+     "published_at": "2026-12-18T12:45:51+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Fagerstadådet: Häktad för terroristbrott",
+     "url": "https://www.aftonbladet.se/nyheter/a/M51d2J/fagerstadadet-haktad-for-terroristbrott",
+     "published_at": "2026-12-18T13:03:34+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Häktas för terrorbrott efter Fagerstadådet",
+     "url": "https://www.svd.se/a/1v7Wze/fagerstadadet-haktad-for-terroristbrott",
+     "published_at": "2026-12-18T13:03:34+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Misstänkt rånförsök mot bostad – flera jagas",
+     "url": "https://www.aftonbladet.se/nyheter/a/2v3bPG/misstankt-ranforsok-mot-bostad-flera-jagas",
+     "published_at": "2026-12-19T07:26:58+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Fanns hotbild mot Ebba Busch",
+     "url": "https://www.aftonbladet.se/nyheter/a/mM1VV0/fanns-hotbild-mot-ebba-busch",
+     "published_at": "2026-12-19T09:23:57+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Fanns hotbild mot Ebba Busch",
+     "url": "https://www.svd.se/a/EbwKKl/fanns-hotbild-mot-ebba-busch",
+     "published_at": "2026-12-19T09:23:57+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "8dda5dff6ab8",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T10:58:41+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/cd4df060-3e8c-37f9-90bc-5c6f258e7d83?format=auto&w=1000&s=515bb7018c19f1393c4552590577746ce23667b2",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Stabsläge på Kiruna sjukhus på grund av hög belastning",
+    "summary": "Kiruna sjukhus har gått in i stabsläge eftersom vårdläget är mycket ansträngt. Samma dagar rapporteras också en bostadsbrand i Halmstad och ett slagsmål i Göteborg med flera skadade.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Kiruna hospital in crisis mode due to heavy strain",
+    "summary": "Kiruna hospital has moved into staff crisis mode because the care situation is very strained. On the same days, a housing fire in Halmstad and a fight in Gothenburg with several people taken to hospital were reported.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Stabsläge på Kiruna sjukhus: ”Mycket ansträngt”",
+     "url": "https://www.aftonbladet.se/nyheter/a/EbwvQ5/kiruna-i-stabslage",
+     "published_at": "2026-12-18T10:58:41+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Bostadsbrand i Halmstad – två till sjukhus",
+     "url": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1513471",
+     "published_at": "2026-12-19T19:51:36+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Kraftig brand i flerfamiljshus",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=ad60f312-4ccc-4ebb-a115-77a394dcfd86",
+     "published_at": "2026-12-19T20:05:19+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Jätteslagsmål i Göteborg",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29023f5f-8f30-4df1-8fe3-6c97c69b0dd5",
+     "published_at": "2026-12-20T03:03:01+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "166c2d66bd9b",
+   "scope": "national",
+   "topic": "health",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T09:58:46+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/aee028ef-7455-31d6-b6e5-49e7de3cbf4d?format=auto&w=1000&s=07ebf95d7df63cdf9af6ee5117110644c22e564a",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Tidigare barnmorska Agneta Bergenheim döms",
+    "summary": "Den tidigare barnmorskan Agneta Bergenheim har dömts. Hon assisterade vid hemförlossningar.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Former midwife Agneta Bergenheim sentenced",
+    "summary": "Former midwife Agneta Bergenheim has been sentenced. She assisted at home births.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Tidigare barnmorska döms efter hemförlossningar",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81297",
+     "published_at": "2026-12-18T09:58:46+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Tidigare barnmorska döms för hemförlossning",
+     "url": "https://www.aftonbladet.se/nyheter/a/z0r6Wr/tidigare-barnmorska-doms-for-hemforlossning",
+     "published_at": "2026-12-18T10:05:26+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Tidigare barnmorskan Agneta Bergenheim döms",
+     "url": "https://www.aftonbladet.se/nyheter/a/4EzRgq/barnmorskan-doms-i-alingsas-tingsratt",
+     "published_at": "2026-12-18T10:05:41+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "c2c98ffd883c",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T10:22:10+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Livstid för bussmordet i Tyresö",
+    "summary": "En person har dömts till livstid för bussmordet i Tyresö. Medhjälparna har dömts till 14 år. En separat livstidsdom gäller ett mord vid en moské.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Life sentence for bus murder in Tyresö",
+    "summary": "One person has been sentenced to life in prison for the bus murder in Tyresö. The accomplices have been sentenced to 14 years. A separate life sentence concerns a murder at a mosque.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Livstidsdom efter mord vid moské",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81300",
+     "published_at": "2026-12-18T10:22:10+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Döms till livstid efter bussmordet i Tyresö",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81309",
+     "published_at": "2026-12-18T13:04:14+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Livstid för bussmordet",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=4343d671-3c4b-4e31-8966-f07945bfada4",
+     "published_at": "2026-12-18T13:06:10+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "4e6fbaa55115",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T07:00:48+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/7559cf5a-4f1a-394b-a8c3-2c7438294ec4?format=auto&w=1000&s=6cde2329058f915001f68e29a91c34aabc9a9aa3",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Tullverket beslagtar över 55 000 smällare i år",
+    "summary": "Hittills i år har Tullverket beslagtagit över 55 000 smällare och andra olagliga fyrverkerier. Det är ett rekord för ett enskilt år. Smällarna beställs ofta på nätet, och var tredje mottagare är under 18 år.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Customs seizes over 55,000 firecrackers this year",
+    "summary": "So far this year, Swedish Customs has seized over 55,000 firecrackers and other illegal fireworks. This is a record for one year. The firecrackers are often ordered online, and one in three recipients is under 18.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Rekordmånga smällare smugglas in",
+     "url": "https://www.aftonbladet.se/nyheter/a/EbwzJG/rekordmanga-smallare-smugglas-in",
+     "published_at": "2026-12-18T07:00:48+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Rekordmånga smällare smugglas in i Sverige",
+     "url": "https://www.svt.se/nyheter/lokalt/ost/rekordmanga-smallare-smugglas-in-i-sverige",
+     "published_at": "2026-12-18T12:06:43+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "d1dae7fb4a64",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T08:31:35+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/fa4795a3-eedf-390c-9710-0e91d5a0c67a?format=auto&w=1000&s=cde7457d1a3b292bc8d9033b09657c0f67c8ac4d",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "S anmäler tillsättningen av FN-ambassadör till KU",
+    "summary": "Socialdemokraterna anmäler tillsättningen av Sveriges FN-ambassadör i New York till KU. Jobbet gick till en statssekreterare hos justitieminister Gunnar Strömmer (M), enligt Aftonbladet. Flera ambassadörer och en FN-topp sökte också jobbet, enligt Svenska Dagbladet.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "S reports appointment of UN ambassador to KU",
+    "summary": "The Social Democrats report the appointment of Sweden's UN ambassador in New York to KU. The job went to a state secretary to Justice Minister Gunnar Strömmer (M), according to Aftonbladet. Several ambassadors and a UN top official also applied, according to Svenska Dagbladet.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "S KU-anmäler tillsättning av FN-ambassadör",
+     "url": "https://www.aftonbladet.se/nyheter/a/8PBRLd/s-ku-anmaler-tillsattning-av-fn-ambassador",
+     "published_at": "2026-12-18T08:31:35+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "S anmäler den tidigare utrikesministern till KU",
+     "url": "https://www.svd.se/a/2v3qzy/s-anmaler-den-tidigare-utrikesministern-till-ku",
+     "published_at": "2026-12-18T10:52:20+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "74114b36bad6",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T08:45:31+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Tidigare minister anmäls till KU efter granskning",
+    "summary": "S vill att en tidigare minister granskas av KU efter en granskning i Svenska Dagbladet. Expressen skriver att partiet anmäler henne efter avslöjandet.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Former minister reported to KU after review",
+    "summary": "The Social Democrats want a former minister reviewed by KU after a review by Svenska Dagbladet. Expressen writes that the party is reporting her after the revelation.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Tidigare minister KU-anmäls efter SvD:s granskning",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81294",
+     "published_at": "2026-12-18T08:45:31+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "S anmäler ex-ministern",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5f559410-b1f4-4137-8119-a53248b1a417",
+     "published_at": "2026-12-18T08:51:27+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "22b558e2c45d",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T09:53:23+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/74cd0d68-ab0f-37fb-ade8-8ecd15c253fe?format=auto&w=1000&s=4949e098561fba75c765eb1fad2e6abfe1837388",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "SMHI varnar för plötslig ishalka i Norrland",
+    "summary": "SMHI har utfärdat en gul varning för plötslig ishalka längs mellersta Norrlandskusten. Expressen skriver om risk för inställda avgångar i helgen.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "SMHI warns of sudden icy roads in Norrland",
+    "summary": "SMHI has issued a yellow warning for sudden icy roads along the middle Norrland coast. Expressen writes about a risk of cancelled departures this weekend.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Gul varning för ishalka i helgen",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=ce1c6bbf-1756-4399-8d4d-58872fe62973",
+     "published_at": "2026-12-18T09:53:23+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Varning för plötslig ishalka",
+     "url": "https://www.aftonbladet.se/nyheter/a/3B6Rl0/varning-for-plotslig-ishalka",
+     "published_at": "2026-12-18T10:08:30+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "cdce9d1a696d",
+   "scope": "national",
+   "topic": "business",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T11:13:08+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/ec5ee34f-07d6-387d-b912-5fb750693b8a?format=auto&w=1000&s=29272f265b6d932c5204b5de285d5dd1dd8c5d35",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Volvo Cars säljer fabriker i Kina och Belgien",
+    "summary": "Volvo Cars säljer sin fabrik i Chengdu i Kina och största delen av fabriken i Gent i Belgien. Bolaget får in drygt 6 miljarder kronor på affärerna, enligt pressmeddelanden.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Volvo Cars sells factories in China and Belgium",
+    "summary": "Volvo Cars is selling its factory in Chengdu, China, and most of its factory in Ghent, Belgium. The company will receive just over 6 billion kronor from the deals, according to press releases.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Volvo säljer fabriker för sex miljarder",
+     "url": "https://www.svd.se/a/3B6P19/volvo-cars-saljer-fabrik-i-kina",
+     "published_at": "2026-12-18T11:13:08+00:00"
+    },
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Volvo Cars säljer fabrik i Kina",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/volvo-cars-saljer-fabrik-i-kina",
+     "published_at": "2026-12-18T11:13:50+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "c3ce49540cf1",
+   "scope": "national",
+   "topic": "business",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T11:13:50+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Volvo Cars säljer en fabrik i Kina",
+    "summary": "Volvo Cars säljer en fabrik i Kina. Expressen skriver att affären är värd miljarder.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Volvo Cars sells a factory in China",
+    "summary": "Volvo Cars is selling a factory in China. Expressen writes that the deal is worth billions.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Volvo Cars säljer fabrik i Kina",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81303",
+     "published_at": "2026-12-18T11:13:50+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Säljer fabriken i Kina",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1d5e98ec-06d4-4f5d-b860-912196a88cf7",
+     "published_at": "2026-12-18T11:17:44+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "9a3c4e44bbc5",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T11:53:27+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Polisen utsatt för en cyberattack",
+    "summary": "Polisen har utsatts för en cyberattack. Expressen skriver att en sårbarhet har upptäckts.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Police hit by a cyberattack",
+    "summary": "The police have been hit by a cyberattack. Expressen writes that a weakness has been found.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Polisen utsatt för cyberattack",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81305",
+     "published_at": "2026-12-18T11:53:27+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Polisen utsatt för IT-attack",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e6cec560-e154-4af7-9af7-20f857dd0761",
+     "published_at": "2026-12-18T12:13:51+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "a2f963fcad0e",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T12:50:58+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Tåg krockade med träd mellan Hälleforsnäs och Eskilstuna",
+    "summary": "Ett tåg krockade med ett träd mellan Hälleforsnäs och Eskilstuna. Trafikverket har stoppat trafiken på sträckan, och ersättningsbussar sätts in. Passagerare satt fast i flera timmar.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Train hit tree between Hälleforsnäs and Eskilstuna",
+    "summary": "A train hit a tree between Hälleforsnäs and Eskilstuna. The Swedish Transport Administration has stopped traffic on the route, and replacement buses are being used. Passengers were stuck for several hours.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Stopp i tågtrafiken efter trädolycka – ersättningsbussar sätts in",
+     "url": "https://www.svt.se/nyheter/lokalt/sormland/stopp-i-tagtrafiken-mellan-sala-och-linkoping-efter-nedfallet-trad",
+     "published_at": "2026-12-18T12:50:58+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Tåg krockat med träd – fast i flera timmar",
+     "url": "https://www.expressen.se/nyheter/sverige/tag-krockat-med-trad-fast-i-flera-timmar",
+     "published_at": "2026-12-18T18:14:04+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "0896a4e11f0e",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T13:46:41+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/7f62a590-cad1-3823-8544-4d9c167da77f?format=auto&w=1000&s=1d01c45d4f42e015b3ecb4b1d0836795ea4c31d9",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Diesel läckt efter lastbilsolycka – kommuner larmade vid Vinga",
+    "summary": "En lastbil var med i en olycka på motorvägen, och hundratals liter diesel läckte ut. Aftonbladet skriver att dieselolja har hamnat i havet vid Vinga. Kustkommuner runt Göteborg har larmats.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Diesel leaked after truck crash, coastal towns alerted at Vinga",
+    "summary": "A truck was in an accident on the motorway, and hundreds of litres of diesel leaked out. Aftonbladet reports that diesel oil has reached the sea at Vinga. Coastal municipalities around Gothenburg have been alerted.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Lastbil i olycka – hundratals liter diesel läckt",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=918a4fdc-22eb-48cc-852e-3dbb1fea6016",
+     "published_at": "2026-12-18T13:46:41+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Dieselolja i havet vid Vinga – kommuner larmade",
+     "url": "https://www.aftonbladet.se/nyheter/a/xJ453R/dieselutslapp-vid-vinga-kommuner-runt-goteborg-varnas",
+     "published_at": "2026-12-18T14:00:00+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "642c2acbec10",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T20:07:08+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/f7a11e9d-6ccd-4813-b5fb-c2b6fe23ecfb.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "USA planerar möjlig militär operation mot Kuba, enligt källor",
+    "summary": "Enligt fyra källor med insyn för CNN planerar USA för en möjlig militär operation på Kuba. Dagens Nyheter och Svenska Dagbladet skriver om ett möte med militära företrädare.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "US plans possible military operation against Cuba, sources say",
+    "summary": "According to four sources with insight, cited by CNN, the US is planning for a possible military operation in Cuba. Dagens Nyheter and Svenska Dagbladet write about a meeting with military leaders.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Källor: USA i hemligt militärt möte om Kubainvasion",
+     "url": "https://www.dn.se/varlden/kallor-usa-i-hemligt-militart-mote-om-kubainvasion",
+     "published_at": "2026-12-18T20:07:08+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Källor: Generaler i möte – om operation på Kuba",
+     "url": "https://www.svd.se/a/EbwKJA/kallor-generaler-i-mote-om-operation-pa-kuba",
+     "published_at": "2026-12-19T20:04:53+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "a503c77cf273",
+   "scope": "national",
+   "topic": "tech",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T07:27:56+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/79cd70b5-6115-44a3-86cc-a737ea6b362e.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Integritetsmyndigheten vill ha starkare kryptering före 2030",
+    "summary": "Integritetsmyndigheten säger att dagens kryptering snart inte kan litas på. Hot från AI och kvantdatorer ligger bakom. Journalsystem och annan känslig information behöver starkare skydd senast 2030.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Swedish privacy authority wants stronger encryption before 2030",
+    "summary": "The Swedish Authority for Privacy Protection says today's encryption will soon not be trusted. Threats from AI and quantum computers are the reason. Medical record systems and other sensitive personal data need stronger protection by 2030.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Efter AI-larmen: Krypteringen i Sverige ska skärpas",
+     "url": "https://www.dn.se/sverige/efter-ai-larmen-krypteringen-i-sverige-ska-skarpas",
+     "published_at": "2026-12-18T07:27:56+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "806d5c7069f3",
+   "scope": "national",
+   "topic": "health",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T08:40:46+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Expert ger råd om virus inför julen",
+    "summary": "Experten Björn Olsen ger råd inför julhelgen. Tre virus sprids samtidigt, enligt artikeln. Han säger att man bör köpa julklappar i tid.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Expert gives advice on viruses ahead of Christmas",
+    "summary": "Expert Björn Olsen gives advice ahead of the Christmas holidays. Three viruses are spreading at the same time, according to the article. He says people should buy Christmas presents in time.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Expert: Så ska du tänka inför trippelsmockan i jul",
+     "url": "https://www.expressen.se/nyheter/sverige/expert-sa-ska-du-tanka-infor-trippelsmockan-i-jul",
+     "published_at": "2026-12-18T08:40:46+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "5f7a07ee96de",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T10:13:12+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Förskolechef i Göteborg sparkas efter dubbla chefsjobb",
+    "summary": "En förskolechef i Göteborg hade även ett chefsjobb i Uddevalla kommun. Hon har nu fått lämna båda jobben. HR-chefen i Göteborg, Maria Axberg, säger att man ser allvarligt på detta.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Gothenburg preschool manager fired after holding two jobs",
+    "summary": "A preschool manager in Gothenburg also held a management job in Uddevalla municipality. She has now left both jobs. Maria Axberg, HR manager in Gothenburg, says the city takes this very seriously.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Hade två chefsjobb samtidigt – sparkas",
+     "url": "https://www.expressen.se/nyheter/sverige/hade-tva-chefsjobb-samtidigt-sparkas",
+     "published_at": "2026-12-18T10:13:12+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "542f2f151a11",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T10:43:16+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/8dea0743-d17b-311c-8d5c-694040e1a124",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Göteborgsregissörens tredje långfilm inviger festivalen",
+    "summary": "Göteborgs filmfestival öppnas med en film av en regissör från Göteborg. Det är regissörens tredje långfilm.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Gothenburg director's third feature opens the film festival",
+    "summary": "The Gothenburg Film Festival opens with a film by a director from Gothenburg. It is the director's third feature film.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Här är filmen som öppnar Göteborgs filmfestival",
+     "url": "https://www.gp.se/kultur/film/johannes-nyholms-nya-film-inviger-goteborgs-filmfestival.dacfb154-b725-505b-b4f6-ac476f7b272d",
+     "published_at": "2026-12-18T10:43:16+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "904a267fcd2e",
+   "scope": "local",
+   "topic": "politics",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T11:13:02+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Mikael Strandman (SD) lämnar ordförandeposten i Värmland",
+    "summary": "SD-toppen Mikael Strandman lämnar sin post som ordförande för SD Värmland. Expressen Göteborg har tidigare avslöjat att han i privata chattar kallade kvinnor för ”finsk slyna” och ”ögongodis”.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Mikael Strandman (SD) leaves chair post in Värmland",
+    "summary": "Mikael Strandman, a senior figure in the Sweden Democrats, is leaving his post as chair of SD Värmland. Expressen Göteborg had earlier revealed that he used the terms \"finsk slyna\" and \"ögongodis\" about women in private chats.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Mikael Strandman (SD) lämnar – efter granskning",
+     "url": "https://www.expressen.se/nyheter/politik/mikael-strandman-sd-lamnar-efter-granskning",
+     "published_at": "2026-12-18T11:13:02+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "464b2c8a3ea9",
+   "scope": "local",
+   "topic": "health",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T13:32:57+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Stabsläget på Kungälvs sjukhus är hävt",
+    "summary": "Kungälvs sjukhus gick upp i stabsläge eftersom covid och influensa slagit hårt mot flera sjukhus i Västsverige. Sjukhuset meddelar nu att stabsläget har hävts.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Staff mode at Kungälv hospital has been lifted",
+    "summary": "Kungälv hospital went into staff mode because covid and influenza hit several hospitals in western Sweden hard. The hospital now says the staff mode has been lifted.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Stabsläget på Kungälvs sjukhus hävt",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/stabslaget-pa-kungalvs-sjukhus-havt",
+     "published_at": "2026-12-18T13:32:57+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "a98fe4dea333",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T16:13:21+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/44575246-cd45-39bb-bee6-18eeab2e1a85",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Trafikverket ger råd inför jultrafiken",
+    "summary": "Trafikverket ger råd om hur man bör tänka i jultrafiken och vilka vägar man ska välja. Göteborgs-Posten beskriver rådet som motsägelsefullt.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Transport Agency gives advice for Christmas traffic",
+    "summary": "The Swedish Transport Administration gives advice on how to think about Christmas traffic and which roads to choose. Göteborgs-Posten describes the advice as contradictory.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Trafikverket: Så ska du tänka i jultrafiken",
+     "url": "https://www.gp.se/nyheter/goteborg/sa-ska-du-tanka-i-jultrafiken.fd5fbdc8-83ab-5fa3-a500-fa31f78910f2",
+     "published_at": "2026-12-18T16:13:21+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "37e726935c3a",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T17:13:03+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Trafikverket: flest olyckor på Europavägar inför julafton",
+    "summary": "Inför julafton närmar sig en av årets stora trafikhelger. Flest trafikolyckor sker på de stora Europavägarna, men de allvarligaste inträffar oftare på mindre vägar utan mitträcke. Trafikverkets pressekreterare Ulf Mossberg säger att man är redo att göra insatser där det behövs.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Transport Agency: most crashes on European roads before Christmas Eve",
+    "summary": "Christmas Eve is approaching, and it is one of the busy travel weekends of the year. Most traffic accidents happen on the large European roads, but the most serious ones happen more often on smaller roads without median barriers. Press officer Ulf Mossberg of the Transport Agency says they are ready to act where needed.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Larmet om trafikkaoset inför julafton",
+     "url": "https://www.expressen.se/nyheter/sverige/larmet-om-trafikkaoset-infor-julafton",
+     "published_at": "2026-12-18T17:13:03+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "8fffe20542a7",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T19:31:58+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/5f8efa39-1209-3dfc-ad8f-d3758e8427d3",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Ett barn miste livet i branden i Tostared",
+    "summary": "Ett barn omkom i en brand i Tostared, enligt uppgifter till Göteborgs-Posten. Insatsledaren säger att det inte fanns några möjligheter att ta sig in i byggnaden.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "A child died in the fire in Tostared",
+    "summary": "A child died in a fire in Tostared, according to information given to Göteborgs-Posten. The operation leader says there was no way to get inside.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Insatsledaren om branden i Tostared: ”Fanns inga möjligheter att ta sig in”",
+     "url": "https://www.gp.se/nyheter/vastsverige/insatsledaren-om-branden-fanns-inga-mojligheter-att-ta-sig-in.cd428079-36fe-50a2-8153-1a2557ecb3ce",
+     "published_at": "2026-12-18T19:31:58+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "417aee992108",
+   "scope": "local",
+   "topic": "business",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T19:37:03+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/302958c0-d920-3f21-8109-30738cb1d0d6",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Sommarscen i Slottsskogen måste läggas ner",
+    "summary": "En sommarscen i Slottsskogen i Göteborg tvingas läggas ner. Krögaren kritiserar beslutsfattarna och säger att de inte bryr sig om hur företag ska kunna utvecklas i Göteborg.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Summer stage in Slottsskogen must close",
+    "summary": "A summer stage in Slottsskogen in Gothenburg has to close. The restaurant owner criticises decision-makers and says they do not care how businesses can develop in Gothenburg.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Sommarscen i Slottsskogen tvingas lägga ner",
+     "url": "https://www.gp.se/kultur/sommarscenen-tvingas-sla-igen.035e0566-31f9-579c-ad26-5d43f7f67258",
+     "published_at": "2026-12-18T19:37:03+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "5b3706d4eb7d",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-19T04:00:00+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Portade män kritiserar portningarna i Göteborg",
+    "summary": "Några av de portade männen säger att de har svårt att hitta jobb och känner sig förföljda. De anser att polisen utan skäl stämplar dem som gängledare. Den 24-årige Yousef Mohamed kritiserar portningarna.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Barred men criticise the bans in Gothenburg",
+    "summary": "Some of the men who have been barred say they find it hard to get jobs and feel followed. They think the police label them as gang leaders without good reason. Yousef Mohamed, 24, criticises the bans.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Portade männens missnöje: ”Bullshit” att vi är kriminella”",
+     "url": "https://www.expressen.se/nyheter/krim/portade-mannens-missnoje-bullshit-att-vi-ar-kriminella",
+     "published_at": "2026-12-19T04:00:00+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "9aa903914ed1",
+   "scope": "local",
+   "topic": "health",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-19T05:00:45+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/c7566977-b075-3005-a407-a61a62757351",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Smittspridningen inför julen: kartor och grafer",
+    "summary": "Göteborgs-Posten visar kartor och grafer över smittspridningen just nu. Tidningen skriver att en topp kan komma. Artikeln handlar om läget inför julfirandet.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Infection spread before Christmas: maps and graphs",
+    "summary": "Göteborgs-Posten shows maps and graphs of the current spread of infection. The paper says a peak may still come. The article looks at the situation ahead of Christmas celebrations.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Så ser smittan ut – där du ska fira jul",
+     "url": "https://www.gp.se/nyheter/sverige/sa-ser-smittspridningen-ut-i-sverige-da-kan-smittotoppen-komma.2e3b1a47-17c8-546a-9cea-1983c00f09c6",
+     "published_at": "2026-12-19T05:00:45+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "0d4851c775d3",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T23:29:58+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/cb26ee7d-734a-31ec-8aeb-bf8530ced23d?format=auto&w=1000&s=a6f712d0cb7973cae2bcfbcb9c2cbcd581c0dd16",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Soldat döms efter händelse vid Maduros gripande",
+    "summary": "En soldat som var med när Venezuelas dåvarande president Nicolás Maduro tillfångatogs av USA döms. De korta uppgifterna säger inte mer.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Soldier sentenced after incident at Maduro's capture",
+    "summary": "A soldier who was present when Venezuela's former president Nicolás Maduro was captured by the USA has been sentenced. The short reports do not say more.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Soldat bettade på Maduro – döms",
+     "url": "https://www.aftonbladet.se/nyheter/a/7P5jEB/soldat-bettade-pa-maduro-doms",
+     "published_at": "2026-12-18T23:29:58+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Soldat bettade på Maduro – döms",
+     "url": "https://www.svd.se/a/GPQ6o6/soldat-bettade-pa-maduro-doms",
+     "published_at": "2026-12-18T23:29:59+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Hon hoppas på rättvisa med nya Epsteinfilerna",
+     "url": "https://www.aftonbladet.se/nyheter/a/8PBxEW/hon-hoppas-pa-rattvisa-med-nya-epsteinfilerna",
+     "published_at": "2026-12-19T08:00:13+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Hon hoppas på rättvisa med nya Epsteinfilerna",
+     "url": "https://www.svd.se/a/4EzxmG/hon-hoppas-pa-rattvisa-med-nya-epsteinfilerna",
+     "published_at": "2026-12-19T08:00:13+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "456951d86fd9",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T06:21:15+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/29935d34-0919-3744-a95a-3ea7e30baf3b?format=auto&w=979&s=b88ec52c90d40db8c95c8668d35299441754f6a3",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Uppgifter om attacker mot bro och olja i Ryssland",
+    "summary": "Expressen skriver om höga smällar vid en stor bro i Ryssland. Enligt uppgifter har också en ny ukrainsk attack riktats mot rysk olja. Aftonbladet skriver att Ryssland kan ligga bakom en explosion, och en svensk militärexpert kallar det oroväckande.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Reports of attacks on bridge and oil in Russia",
+    "summary": "Expressen reports loud blasts near a large bridge in Russia. Reports also say a new Ukrainian attack has targeted Russian oil. Aftonbladet writes that Russia may be behind an explosion, and a Swedish military expert calls it worrying.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Uppgifter: Anfaller Putins bro",
+     "url": "https://www.expressen.se/tv/nyheter/varlden/uppgifter-ukraina-attackerar-krimbron",
+     "published_at": "2026-12-18T06:21:15+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Attackerar Putins olja",
+     "url": "https://www.expressen.se/tv/nyheter/varlden/ukrainsk-attack-mot-ryska-oljan",
+     "published_at": "2026-12-18T21:09:17+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Uppgifter att Ryssland ligger bakom explosion – ”Oroväckande”",
+     "url": "https://www.aftonbladet.se/nyheter/a/KLplyX/medieuppgifter-ryssland-bakom-explosion-i-serbien",
+     "published_at": "2026-12-19T17:38:19+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "12223b541fd8",
+   "scope": "national",
+   "topic": "business",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T11:05:06+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/cf3ad48b-c1c9-369a-bda8-0bdc73c74212?format=auto&w=1000&s=301949806ee581d88f79de11c52e752d91c39362",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "USA godkänner vapenaffär med Israel för 6 miljarder dollar",
+    "summary": "Vita huset har godkänt en vapenförsäljning till Israel för 6 miljarder dollar. Det sker trots invändningar från flera håll. Danmark köper också ett fransk-italienskt luftvärnssystem för drygt 12 miljarder kronor.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "USA approves arms sale to Israel worth $6 billion",
+    "summary": "The White House has approved an arms sale to Israel worth 6 billion dollars. It was made despite objections from several sides. Denmark is also buying a French-Italian air defence system for just over 12 billion kronor.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Danmark köper luftvärn i miljardaffär",
+     "url": "https://www.aftonbladet.se/nyheter/a/j3zkQq/danmark-koper-luftvarn-i-miljardaffar",
+     "published_at": "2026-12-18T11:05:06+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "USA säljer vapen till Israel – rundar kongressen",
+     "url": "https://www.aftonbladet.se/nyheter/a/yz7V9g/usa-saljer-vapen-till-israel-rundar-kongressen",
+     "published_at": "2026-12-19T09:02:14+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "USA säljer vapen till Israel – rundar kongressen",
+     "url": "https://www.svd.se/a/9BExrq/usa-saljer-vapen-till-israel-rundar-kongressen",
+     "published_at": "2026-12-19T09:02:14+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "2a26557fce9b",
+   "scope": "national",
+   "topic": "business",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T18:58:43+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/ae67a89c-3876-3be7-954b-f6c25dfdab9f?format=auto&w=1000&s=13f599595e2e82e6095db9ec3b5d62de9d391210",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Google-forskare slutar och varnar för AI-risker",
+    "summary": "Neel Nanda, som har arbetat på Googles AI-avdelning, säger upp sig. Han varnar för ett ”AI-Tjernobyl”, enligt Svenska Dagbladet och Aftonbladet.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Google researcher quits and warns of AI risks",
+    "summary": "Neel Nanda, who has worked in Google's AI unit, is leaving the company. He warns of an \"AI Chernobyl\", according to Svenska Dagbladet and Aftonbladet.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Miljardsmällen: ”Gedigen utredning”",
+     "url": "https://www.svd.se/a/Lo1k0V/nya-skattesmallar-skakar-riskkapitalet",
+     "published_at": "2026-12-18T18:58:43+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Slutar – varnar för ”AI-Tjernobyl”",
+     "url": "https://www.svd.se/a/Xo6zLE/slutar-varnar-for-ai-tjernobyl",
+     "published_at": "2026-12-18T20:53:26+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Hoppar av – och varnar för ”AI-Tjernobyl”",
+     "url": "https://www.aftonbladet.se/nyheter/a/wd89G4/neel-nanda-hoppar-av-varnar-for-ai-tjernobyl",
+     "published_at": "2026-12-18T23:01:06+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "3ae02f4513bc",
+   "scope": "national",
+   "topic": "health",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T11:40:27+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/1ef46578-91bd-336d-ae52-7da2cc4e9ec6?format=auto&w=1000&s=92188e53af45dff95043eb51e6f60d2e35f3930e",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Över 200 elever frånvarande i Hammarö på grund av magsjuka",
+    "summary": "En låg- och mellanstadieskola i Hammarö i Värmland har ett stort utbrott av magsjuka. Över 200 elever är frånvarande.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Over 200 pupils absent in Hammarö due to stomach virus",
+    "summary": "A primary school in Hammarö in Värmland has a large outbreak of stomach flu. Over 200 pupils are absent.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Över 200 elever frånvarande efter våg av magsjuka",
+     "url": "https://www.aftonbladet.se/nyheter/a/8PBO91/over-200-elever-franvarande-efter-vag-av-magsjuka",
+     "published_at": "2026-12-18T11:40:27+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Våg av magsjuka",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1ee76373-e21c-4d60-8f2c-186c7e8aee2e",
+     "published_at": "2026-12-18T11:49:42+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "f70694f2e4e2",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T13:46:02+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/b3633018-7ff1-3360-bcfa-669c85f0f727?format=auto&w=1000&s=d1b50e4e44cb9f9c5ed32c0a64d36ce9836e161d",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Tyskland vill utreda ett förbud mot AfD",
+    "summary": "Tysklands förbundsråd har röstat för att tillsätta en utredningsgrupp. Gruppen ska undersöka ett förbud mot partiet AfD.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Germany to investigate a ban on AfD",
+    "summary": "Germany's Bundesrat has voted to set up an investigation group. The group will look into a ban on the AfD party.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Tyska parlamentet vill utreda förbud mot AFD",
+     "url": "https://www.aftonbladet.se/nyheter/a/Wmq8GK/tyska-parlamentet-vill-utreda-forbud-mot-afd",
+     "published_at": "2026-12-18T13:46:02+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Tyska parlamentet vill utreda förbud mot AFD",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=26193dd3-0290-4bcf-944d-ba591d6838b2",
+     "published_at": "2026-12-18T14:29:02+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "0eac534fbcb9",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T13:47:48+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Ny ledamot tar över efter Martin Ådahl i finansutskottet",
+    "summary": "Hon tar över efter Martin Ådahl. Det gäller ledamotskapet i finansutskottet.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "New member takes over from Martin Ådahl in finance committee",
+    "summary": "She is taking over from Martin Ådahl. The seat is on the finance committee.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Hon tar över efter Martin Ådahl",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81313",
+     "published_at": "2026-12-18T13:47:48+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Hon ersätter Ådahl",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e362d2b2-702d-435d-be40-2be3b490d19f",
+     "published_at": "2026-12-18T14:16:17+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "dda8f525ce19",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-19T05:13:47+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/e255fc67-7fe3-34e6-b6ab-89353668f4e1?format=auto&w=1000&s=69a2158d02cfefaa912f8d0b35d4d8d460be2bb9",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Utredningen om misstänkta röstköp i Piteå och Luleå läggs ned",
+    "summary": "Åklagaren lägger ner utredningen om misstänkta röstköp i Piteå och Luleå. Utredningen inleddes i samband med valet i höstas. Åklagaren kan inte bevisa att röstköp har skett.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Probe into suspected vote buying in Piteå and Luleå is closed",
+    "summary": "The prosecutor is closing the investigation into suspected vote buying in Piteå and Luleå. The probe started in connection with the autumn election. The prosecutor cannot prove that vote buying took place.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Lägger ned utredning om misstänkta röstköp",
+     "url": "https://www.aftonbladet.se/nyheter/a/kM3BE9/lagger-ned-utredning-om-misstankta-rostkop",
+     "published_at": "2026-12-19T05:13:47+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Utredningen läggs ner",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=a9437f9c-f1fc-4a3b-8cb9-ac5b487cb0c4",
+     "published_at": "2026-12-19T05:39:04+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "f34a55154e0d",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T11:29:21+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/70085903-5e59-4073-884b-620a5b5c5bed.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Andersson skyller Vänsterpartiet för misslyckad regeringsbildning",
+    "summary": "S-ledaren Magdalena Andersson säger att Vänsterpartiets krav ledde till att förhandlingarna kraschade. Hon säger också att det inte är aktuellt att ompröva relationen till SD. En kommentar i Dagens Nyheter ser annorlunda på hennes roll.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Andersson blames Left Party for failed government talks",
+    "summary": "Social Democrat leader Magdalena Andersson says the Left Party's demands made the negotiations collapse. She also says that changing the party's relationship with the Sweden Democrats is not on the table. A commentary in Dagens Nyheter takes a different view of her role.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Magdalena Andersson: V-ledningens krav gjorde att förhandlingarna kraschade",
+     "url": "https://www.dn.se/sverige/magdalena-andersson-v-ledningens-krav-gjorde-att-forhandlingarna-kraschade",
+     "published_at": "2026-12-18T11:29:21+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Tomas Ramberg: Ingen självrannsakan hos Andersson",
+     "url": "https://www.dn.se/sverige/tomas-ramberg-ingen-sjalvrannsakan-hos-andersson",
+     "published_at": "2026-12-18T17:10:18+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e68ca0f604ef",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T14:27:27+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/9d522f8d-eadc-4929-9492-e4a7a9bf8a47.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Riksrevisionen granskar polisens e-legitimation Sverige-id",
+    "summary": "Riksrevisionen ska granska arbetet med Sverige-id, polisens nya e-legitimation. Philippe Jolly, projektledare för granskningen, säger att det finns tecken på risker för att målen ska bli svåra att nå.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "National Audit Office to review police e-ID Sverige-id",
+    "summary": "The National Audit Office will review the work on Sverige-id, the police's new e-identification. Philippe Jolly, project leader for the review, says there are signs that the goals may be hard to reach.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Riksrevisionen synar Sverige-id: Risk att missa målet",
+     "url": "https://www.dn.se/sverige/riksrevisionen-synar-sverige-id-risk-att-missa-malet",
+     "published_at": "2026-12-18T14:27:27+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Riksrevisionen synar Sverige-id: Risk att missa målet",
+     "url": "https://www.dn.se/ekonomi/riksrevisionen-synar-sverige-id-risk-att-missa-malet",
+     "published_at": "2026-12-18T14:27:27+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "fdfc844aee8c",
+   "scope": "national",
+   "topic": "tech",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T08:16:00+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/05fed3d8-291d-3509-96f3-f9e9503a5e66?format=auto&w=1000&s=85398baeffd6bdaaa9ded29166fe87decaf05a3b",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Synen på AI-utvecklingen går åt två håll",
+    "summary": "Synen på AI-utvecklingen går nu åt två motsatta håll, enligt artikeln. I USA tvingas Google ta bort vissa AI-funktioner. Resten av texten syns inte i underlaget.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Views on AI development are moving in two directions",
+    "summary": "Views on AI development now point in two opposite directions, according to the article. In the USA, Google is forced to remove some AI features. The rest of the article is not visible in the input.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "AI-förvirringen total på Rosenbad",
+     "url": "https://www.svd.se/a/bkzL6v/ingen-verkar-veta-vad-sverige-vill-med-ai",
+     "published_at": "2026-12-18T08:16:00+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "93e971f4e6b4",
+   "scope": "national",
+   "topic": "health",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T10:34:02+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/a6da289d-7c4c-3b10-aac8-2fe1cb067607?format=auto&w=1000&s=defa2eca0cef36e1377c3d2e705e365a273e4209",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Kravlös dans prövas i Stockholms beroendevård",
+    "summary": "I Stockholm prövas kravlös dans som komplement till behandling inom beroendevården. Underlaget innehåller inte mer information om upplägget.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Non-demanding dance tested in Stockholm addiction care",
+    "summary": "In Stockholm, non-demanding dance is being tested as a complement to treatment in addiction care. The input does not contain more details about the setup.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "”Sitta och få ett återfall, eller ta mig till dansen?”",
+     "url": "https://www.svd.se/a/8P6PRw/kamp-mot-alkohol-pa-balettakademin-kravlos-dans-del-av-beroendevard",
+     "published_at": "2026-12-18T10:34:02+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "13aa8eebe433",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T09:01:47+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/7202c44a-9a19-3535-9715-ecfafdaadce1",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Marie Jacquot i recension av Brahms rekviem",
+    "summary": "GP:s recension lyfter fram det uttrycksfulla i Marie Jacquots tolkning av Brahms rekviem. Recensionen är kort.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Marie Jacquot in review of Brahms Requiem",
+    "summary": "A GP review highlights the expressive qualities in Marie Jacquot's interpretation of Brahms's Requiem. The review is short.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Mustigt, märgfullt, magnifikt",
+     "url": "https://www.gp.se/kultur/scen/recension-ein-deutsches-requiem-med-marie-jacquot-och-gso.a5856903-a17c-5144-9b9f-d2e240284e7b",
+     "published_at": "2026-12-18T09:01:47+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "5dd0626ec927",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T10:59:56+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/7994a7f0-b7d5-3568-be03-6f603d2ce194",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Nya ölsorter i Systembolagets fasta sortiment",
+    "summary": "Systembolaget har fått nya ölsorter i sitt fasta sortiment. Robert Lagerström i GP har provat dem. Han hittar både smakrika öl och vattniga besvikelser.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "New beers added to Systembolaget's permanent range",
+    "summary": "Systembolaget has added new beers to its permanent range. Robert Lagerström at GP has tasted them. He finds both flavourful beers and watery disappointments.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Nya öl i Systembolagets fasta sortiment: ”Anonymt och tråkigt”",
+     "url": "https://www.gp.se/livsstil/tva-dagar/systembolagets-nya-ol-hojdare-och-bottennapp.c360686b-de71-5168-a03d-582c2993fed9",
+     "published_at": "2026-12-18T10:59:56+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "433a06c34bd0",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T12:54:14+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/b0212c98-6a19-319e-a82e-d211bf3cad47",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Gregory Porter bokad till Jacy’z",
+    "summary": "Soul- och jazzsångaren Gregory Porter är bokad till Jacy’z. Han uppträder på Big stage.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Gregory Porter booked for Jacy’z",
+    "summary": "Soul and jazz singer Gregory Porter is booked for Jacy’z. He will perform on the Big stage.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "”Drömbokning” till Jacy’z",
+     "url": "https://www.gp.se/kultur/gregory-porter-klar-for-konsert-pa-jacyz.86e875d5-581a-5d0b-9ae8-6d01a7f8afa1",
+     "published_at": "2026-12-18T12:54:14+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "54591ca89087",
+   "scope": "local",
+   "topic": "sports",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T19:38:40+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Marcus Forsman vann maraton inne på Ikea i England",
+    "summary": "Löpare från flera länder deltog i söndags i ett maraton inne på en Ikea i södra England. Svenska Marcus Forsman vann de 34 varven inne i varuhuset. Han har tidigare jobbat på Ikea i Göteborg.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Marcus Forsman won a marathon inside an Ikea in England",
+    "summary": "Runners from several countries took part on Sunday in a marathon inside an Ikea in southern England. Swedish runner Marcus Forsman won the 34 laps inside the store. He has worked at the Ikea in Gothenburg.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Marcus vann udda maratonutmaningen – inne på Ikea",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/marcus-vann-udda-maratonutmaningen-inne-pa-ikea",
+     "published_at": "2026-12-18T19:38:40+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "ea8a4b2be6ae",
+   "scope": "local",
+   "topic": "politics",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T20:09:42+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/2d094368-9213-3430-9469-4a89fa11d97c",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Sicilien inför bidrag för unga som bor kvar",
+    "summary": "Många unga på Sicilien flyttar från den italienska ön för att studera eller för att hitta bättre jobb. För att minska utflyttningen införs ett bidrag för unga som bor kvar.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Sicily introduces grant for young people who stay",
+    "summary": "Many young people in Sicily move away from the Italian island to study or to find better jobs. To reduce the move away, a grant is introduced for young people who stay.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Semesterfavoritens drag ska få unga att bo kvar",
+     "url": "https://www.gp.se/nyheter/varlden/sicilien-vill-fa-unga-att-bo-kvar-infor-bidrag.786d0d08-64cb-5a55-8e2e-dba9ef3d0234",
+     "published_at": "2026-12-18T20:09:42+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "473c14d3d7e9",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T22:50:04+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/7c1741ab-c100-3dbd-a939-eba50b39829c",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Nikolaus Copernicus-bok hittad i London efter 30 år",
+    "summary": "Boken ”Om himlakropparnas kretslopp” stals i Krakow för 30 år sedan. Nu har den hittats i London.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Nikolaus Copernicus book found in London after 30 years",
+    "summary": "The book \"Om himlakropparnas kretslopp\" was stolen in Kraków 30 years ago. It has now been found in London.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Nikolaus Copernicus-bok hittad i London efter 30 år",
+     "url": "https://www.gp.se/kultur/copernicus-bok-hittad-efter-30-ar.bcd70282-167c-50c6-9d4a-97043b53e2f7",
+     "published_at": "2026-12-18T22:50:04+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "3d908c13d6bf",
+   "scope": "local",
+   "topic": "sports",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-19T05:12:16+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/fb70d12b-48f5-37b5-9f62-3a1718658977",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Sabine Söndergaard kan ta över Göteborgsfotbollen",
+    "summary": "Efter 25 år kan Sabine Söndergaard ta över ansvaret för Göteborgsfotbollen. Hon talar om ett omöjligt uppdrag. Hon säger att det skulle vara jätteintressant.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Sabine Söndergaard may take over Gothenburg football",
+    "summary": "After 25 years, Sabine Söndergaard may take over responsibility for Gothenburg football. She talks about an impossible task. She says it would be very interesting.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Efter 25 år – Sabine Söndergaard kan ta över Göteborgsfotbollen",
+     "url": "https://www.gp.se/sport/fotboll/sabine-sondergaard-kan-ta-over-goteborgs-fotbollforbund.432a8c3e-cf31-5054-b358-88d1664d0610",
+     "published_at": "2026-12-19T05:12:16+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "5db9fc9e8658",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-19T05:26:14+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/48322ff8-47b7-3321-9617-b57e8accabcb",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Recension av Sabina Ddumbas vinterkväll på konserthuset",
+    "summary": "Göteborgs-Posten har recenserat en vinterkväll med Sabina Ddumba på konserthuset. Recensenten beskriver en timme som en fullständig knockout.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Review of Sabina Ddumba's winter evening at concert hall",
+    "summary": "Göteborgs-Posten has reviewed a winter evening with Sabina Ddumba at the concert hall. The critic describes an hour of complete knockout.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Så bra var Sabina Ddumbas vinterkväll på konserthuset",
+     "url": "https://www.gp.se/kultur/musik/konsertrecension/recension-vinterkvall-med-sabina-ddumba-konserthuset-18-december.b32555fa-adc8-5c7a-a4d0-207f9e535ef6",
+     "published_at": "2026-12-19T05:26:14+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "adb95a146588",
+   "scope": "national",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 0.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-18T08:08:43+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/155ab795-6bd2-323f-957f-d73e83d05f69?format=auto&w=1000&s=e52ea8033b7584413894e1fc168b1fe035a239ff",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Tips om julöl och årets krogar",
+    "summary": "Svenska Dagbladet skriver om en mörk öl som passar till julbordet. Dagens Nyheter tipsar om några krogar som Krogkommissionen har testat under året.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Tips on Christmas beer and restaurants of the year",
+    "summary": "Svenska Dagbladet writes about a dark beer that suits the Christmas buffet. Dagens Nyheter lists some restaurants that the Krogkommissionen has tested this year.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "”Årets bästa mörka lager till julbordet”",
+     "url": "https://www.svd.se/a/aGW4y5/basta-julolen-2026",
+     "published_at": "2026-12-18T08:08:43+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Tips på tre av årets bästa krogar",
+     "url": "https://www.dn.se/kultur/tips-pa-tre-av-arets-basta-krogar",
+     "published_at": "2026-12-18T14:07:02+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "b9190ab7a728",
+   "scope": "national",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T07:25:40+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/539950bd-86fc-4fec-bfab-bc4a85ad7cc4.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Musethica låter unga musiker spela klassisk musik för olika publik",
+    "summary": "Organisationen Musethica låter unga musiker spela klassiska konserter. Artikeln är från Jerusalem. Grundaren Avri Levitan säger att musikerna växer både mentalt och yrkesmässigt.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Musethica lets young musicians play classical music for varied audiences",
+    "summary": "The organisation Musethica lets young musicians play classical concerts. The article is from Jerusalem. Founder Avri Levitan says the musicians grow both mentally and professionally.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Musikprojektet Musethica bygger broar med klassisk musik",
+     "url": "https://www.dn.se/kultur/musikprojektet-musethica-bygger-broar-med-klassisk-musik",
+     "published_at": "2026-12-18T07:25:40+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "df961086c130",
+   "scope": "national",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T08:11:27+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/6cc207f5-de5c-4028-844d-35e247dc7bbc.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Veckans filmer: ”Dune 3” och en litauisk relationskomedi",
+    "summary": "Dање DN listar veckans filmer som går upp på biograferna. Fantasyfilmen ”Dune 3” avslutar trilogin. Även en litauisk komedi och ett spanskt far-dotter-drama finns med.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "This week's films: \"Dune 3\" and a Lithuanian relationship comedy",
+    "summary": "DN lists this week's films opening in cinemas. The fantasy film \"Dune 3\" ends the trilogy. A Lithuanian comedy and a Spanish father-daughter drama are also on the list.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Filmlistan vecka 51: ”Dune 3” knyter ihop säcken",
+     "url": "https://www.dn.se/kultur/filmlistan-vecka-51-dune-3-knyter-ihop-sacken",
+     "published_at": "2026-12-18T08:11:27+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "1b8908d5aba7",
+   "scope": "national",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-18T10:30:00+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/a430fdb2-e959-48d8-8d86-a6cfc7878513.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Vinterkonsert på Konserthuset med dirigenten Jessica Cottis",
+    "summary": "Dirigenten Jessica Cottis ledde publiken genom en vinterkonsert på Konserthuset. Publiken sjöng också med. Johanna Paulsson skrev om konserten i DN.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Winter concert at Konserthuset conducted by Jessica Cottis",
+    "summary": "Conductor Jessica Cottis led the audience through a winter concert at Konserthuset. The audience also sang along. Johanna Paulsson wrote about the concert in DN.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Publiken sjunger med i en gnistrande och elegant vinterkväll på Konserthuset",
+     "url": "https://www.dn.se/kultur/publiken-sjunger-med-i-en-gnistrande-och-elegant-vinterkvall-pa-konserthuset",
+     "published_at": "2026-12-18T10:30:00+00:00"
+    }
+   ],
+   "fallback": false
+  }
+ ]
+}

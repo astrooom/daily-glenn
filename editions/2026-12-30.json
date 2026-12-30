@@ -1,0 +1,2936 @@
+{
+ "edition_date": "2026-12-30",
+ "published_at": "2026-12-30T07:00:00+01:00",
+ "generated_at": "2026-12-30T04:32:45+00:00",
+ "window": {
+  "from": "2026-12-28T07:00:00+01:00",
+  "to": "2026-12-29T07:00:00+01:00",
+  "delay_hours": 24
+ },
+ "pipeline_version": "0.1.0",
+ "prompt_version": "2026-12-16.1",
+ "mode": "light",
+ "llm": {
+  "backend": "claude",
+  "model": "claude-haiku-5-5",
+  "calls": 6,
+  "candidates": 114,
+  "written": 57,
+  "chars_in": 107397,
+  "chars_out": 42131,
+  "input_tokens": 55312,
+  "output_tokens": 36839
+ },
+ "stories": [
+  {
+   "id": "3508478ebded",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 4.5,
+   "score_parts": {
+    "coverage": 5.0,
+    "impact": 4.0
+   },
+   "source_count": 6,
+   "single_source": false,
+   "first_published": "2026-12-28T07:15:14+00:00",
+   "image": {
+    "url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "USA bombar Kuba enligt Trump",
+    "summary": "USA har bombat Havanna, Kubas huvudstad, skriver president Donald Trump på Truth Social. Enligt Trump var målet militära anläggningar. Han säger att attacken syftade till att slå ut offensiva drönare och robotar.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "US bombs Cuba, Trump says",
+    "summary": "The United States has bombed Havana, the capital of Cuba, President Donald Trump wrote on Truth Social. He says the targets were military sites. Trump says the attack aimed to destroy offensive drones and missiles.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Trump: USA har attackerat Kuba",
+     "url": "https://www.gp.se/nyheter/varlden/usa-har-attackerat-kuba.f58ca321-03dd-5061-aaa4-ef2b6520ef2e",
+     "published_at": "2026-12-28T07:15:14+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "USA har attackerat Kuba",
+     "url": "https://www.expressen.se/nyheter/varlden/usa-har-attackerat-kuba",
+     "published_at": "2026-12-28T07:20:20+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Donald Trump: USA har bombat Kuba",
+     "url": "https://www.dn.se/varlden/donald-trump-usa-har-bombat-kuba",
+     "published_at": "2026-12-28T07:22:31+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Trump: USA har attackerat Kuba",
+     "url": "https://www.svd.se/a/ezPrQ9/trump-usa-har-attackerat-kuba",
+     "published_at": "2026-12-28T07:36:35+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Detta vet vi och detta vet vi inte om USA:s attack mot Kuba",
+     "url": "https://www.dn.se/varlden/detta-vet-vi-och-detta-vet-vi-inte-om-usas-attack-mot-kuba",
+     "published_at": "2026-12-28T09:32:23+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "USA har attackerat Kuba – detta har hänt",
+     "url": "https://www.svt.se/nyheter/utrikes/usa-har-attackerat-kuba-detta-har-hant",
+     "published_at": "2026-12-28T09:59:30+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Trump: Nya anfall om Kuba svarar på attacken",
+     "url": "https://www.aftonbladet.se/nyheter/a/Lo1bL4/trump-nya-anfall-om-kuba-svarar-pa-attacken",
+     "published_at": "2026-12-28T11:09:34+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Trump: Nya anfall om Kuba svarar på attacken",
+     "url": "https://www.svd.se/a/WmqGdg/trump-nya-anfall-om-kuba-svarar-pa-attacken",
+     "published_at": "2026-12-28T11:09:34+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Trump vill upprepa framgången i Venezuela",
+     "url": "https://www.aftonbladet.se/nyheter/a/JnE9d7/trump-vill-upprepa-framgangen-i-venezuela",
+     "published_at": "2026-12-28T13:05:13+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Trump vill upprepa framgången i Venezuela",
+     "url": "https://www.svd.se/a/z0rBo9/trump-vill-upprepa-framgangen-i-venezuela",
+     "published_at": "2026-12-28T13:05:13+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Michael Winiarski: Donald Trump agerar militärt utan tydlig plan",
+     "url": "https://www.dn.se/varlden/michael-winiarski-donald-trump-agerar-militart-utan-tydlig-plan",
+     "published_at": "2026-12-29T18:46:16+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "9c0b8c836524",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 4.0,
+   "score_parts": {
+    "coverage": 5.0,
+    "impact": 3.0
+   },
+   "source_count": 5,
+   "single_source": false,
+   "first_published": "2026-12-28T15:16:51+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/dc515cee-68c4-4555-b57f-c7c4ba123f8a.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Putin medger att rysk robot flög in i Finland",
+    "summary": "Rysslands president Vladimir Putin har medgett att en rysk kryssningsrobot flög in i finskt luftrum. Enligt Finlands president Alexander Stubbs kansli sa Putin att det berodde på ett tekniskt fel och bad om ursäkt. Roboten sköts ned av Finlands flygvapen.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Putin admits Russian cruise missile entered Finland",
+    "summary": "Russian President Vladimir Putin has admitted that a Russian cruise missile flew into Finnish airspace. According to the office of Finnish President Alexander Stubb, Putin said the cause was a technical fault and apologised. The missile was shot down by the Finnish Air Force.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Putin erkänner rysk kryssningsrobot i Finland",
+     "url": "https://www.aftonbladet.se/nyheter/a/yz7o7r/putin-erkanner-rysk-kryssningsrobot-i-finland",
+     "published_at": "2026-12-28T15:16:51+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Putin erkänner rysk kryssningsrobot i Finland",
+     "url": "https://www.svd.se/a/9BEaEd/putin-erkanner-rysk-kryssningsrobot-i-finland",
+     "published_at": "2026-12-28T15:16:52+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "President Stubb: Putin medger rysk robot över Finland",
+     "url": "https://www.dn.se/varlden/president-stubb-putin-medger-rysk-robot-over-finland",
+     "published_at": "2026-12-28T15:56:21+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Tankesmedja: Putins ursäkt ett förtäckt hot",
+     "url": "https://www.aftonbladet.se/nyheter/a/j3zW0A/tankesmedja-putins-ursakt-ett-fortackt-hot",
+     "published_at": "2026-12-29T07:15:31+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Tankesmedja: Putins ursäkt ett förtäckt hot",
+     "url": "https://www.svd.se/a/oM6rEa/tankesmedja-putins-ursakt-ett-fortackt-hot",
+     "published_at": "2026-12-29T07:15:31+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Tankesmedja: Putins ursäkt ett förtäckt hot",
+     "url": "https://www.tv4.se/artikel/tt-261229-ukrainaoroputinhot1-2b53afb8/tankesmedja-putins-ursakt-ett-fortackt-hot",
+     "published_at": "2026-12-29T07:15:32+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Gåtan kring Putins robot mot Finland",
+     "url": "https://www.expressen.se/nyheter/varlden/gatan-kring-putins-robot-mot-finland",
+     "published_at": "2026-12-29T08:15:15+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Experten efter Putins ursäkt till Stubb: ”Det låter rubbat”",
+     "url": "https://www.dn.se/varlden/experten-efter-putins-ursakt-till-stubb-det-later-rubbat",
+     "published_at": "2026-12-29T11:32:38+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "78567242f15b",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 4.0,
+   "score_parts": {
+    "coverage": 5.0,
+    "impact": 3.0
+   },
+   "source_count": 5,
+   "single_source": false,
+   "first_published": "2026-12-28T10:36:05+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/625ac37a-3dd0-35fa-bb64-ed620412ea4a",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Oppositionen vill att regeringen fördömer USA:s attack",
+    "summary": "V, MP och S vill att utrikesminister Ebba Busch (KD) tar tydligare avstånd från USA:s attack mot Kuba. Busch har uppmanat till snabb nedtrappning. S, MP och V menar att hennes linje riskerar fler brott mot folkrätten.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Opposition wants government to condemn US attack",
+    "summary": "The Left Party, the Green Party and the Social Democrats want Foreign Minister Ebba Busch (KD) to take clearer distance from the US attack on Cuba. Busch has called for a quick de-escalation. The three parties say her line risks more breaches of international law.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Busch uppmanas att fördöma USA:s attack mot Kuba",
+     "url": "https://www.expressen.se/nyheter/varlden/busch-uppmanas-att-fordoma-usas-attack-mot-kuba",
+     "published_at": "2026-12-28T10:36:05+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Efter USA:s attack mot Kuba: Tyst från regeringen",
+     "url": "https://www.gp.se/nyheter/sverige/efter-usa-s-attack-mot-kuba-tyst-fran-regeringen.14419d14-a379-59b9-ba71-2f877994e286",
+     "published_at": "2026-12-28T11:40:23+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Busch uppmanar till nedtrappning",
+     "url": "https://www.svd.se/a/lMzxkA/busch-uppmanar-till-nedtrappning",
+     "published_at": "2026-12-28T11:47:51+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Busch uppmanar till nedtrappning: ”Följer utvecklingen”",
+     "url": "https://www.dn.se/sverige/busch-uppmanar-till-nedtrappning-foljer-utvecklingen",
+     "published_at": "2026-12-28T12:40:16+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Internationella fördömanden mot USA:s attack",
+     "url": "https://www.svt.se/nyheter/utrikes/internationella-fordomanden-mot-usas-attack",
+     "published_at": "2026-12-28T15:36:48+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "S, MP och V: Buschs Kuba-linje riskerar fler folkrättsbrott",
+     "url": "https://www.dn.se/sverige/s-mp-och-v-buschs-kuba-linje-riskerar-fler-folkrattsbrott",
+     "published_at": "2026-12-29T16:36:59+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "7dbdd4e8c096",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 3.5,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 3.0
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-28T10:07:12+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/64a2d647-eceb-3259-b7d4-958adaf9b8ea?format=auto&w=1000&s=27f89cb74f7a0bb18301bb140a7f5311ea53c428",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Världen reagerar på USA:s attack mot Kuba",
+    "summary": "Statsminister Ulf Kristersson uppmanar alla parter att undvika eskalering. Tusentals människor demonstrerade i europeiska städer på måndagskvällen mot attacken. Utrikesminister Ebba Busch säger att attacken inte var i enlighet med folkrätten.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "World reacts to US attack on Cuba",
+    "summary": "Prime Minister Ulf Kristersson calls on all sides to avoid escalation. Thousands of people protested in European cities on Monday evening against the attack. Foreign Minister Ebba Busch says the attack was not in line with international law.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "”Kan få konsekvenser för Trumps popularitet”",
+     "url": "https://www.svd.se/a/z0rKW4/expert-usa-s-attack-mot-kuba-kan-fa-konsekvenser-for-trumps-popularitet",
+     "published_at": "2026-12-28T10:07:12+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Så reagerar omvärlden på attackerna mot Kuba",
+     "url": "https://www.gp.se/nyheter/varlden/det-sager-omvarldens-ledare-om-usa-s-attack-mot-kuba.9544c2bb-5c7f-5124-bd26-7dc1fc7ee995",
+     "published_at": "2026-12-28T13:26:14+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Kristersson om Kuba: Undvik eskalering",
+     "url": "https://www.aftonbladet.se/nyheter/a/WmqPlQ/kristersson-om-kuba-undvik-eskalering",
+     "published_at": "2026-12-28T14:47:30+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "”Ingen Trump kommer att befria Kuba”",
+     "url": "https://www.svd.se/a/aGWMd2/exilkuban-vill-tro-pa-framtiden-aven-efter-trumps-attack",
+     "published_at": "2026-12-28T18:25:38+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Tusentals demonstrerade mot USA:s attack i Kuba",
+     "url": "https://www.aftonbladet.se/nyheter/a/8PBa0x/tusentals-demonstrerade-mot-usa-s-attack-i-kuba",
+     "published_at": "2026-12-28T22:24:58+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Trump övervägde att döda kubanska ledare",
+     "url": "https://www.svd.se/a/1v7LBl/donald-trumps-radgivare-avradde-fran-storre-attack-mot-kuba",
+     "published_at": "2026-12-29T15:57:25+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Busch: Inte i enlighet med folkrätten",
+     "url": "https://www.aftonbladet.se/nyheter/a/8PByAW/busch-inte-i-enlighet-med-folkratten",
+     "published_at": "2026-12-29T18:24:12+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Busch: Inte i enlighet med folkrätten",
+     "url": "https://www.svd.se/a/4EzPAG/busch-inte-i-enlighet-med-folkratten",
+     "published_at": "2026-12-29T18:24:12+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Rösterna inifrån: ”Vill ha det bättre – men inte genom krig”",
+     "url": "https://www.tv4.se/artikel/5m9VMU4kSWSpFcnDhOHxRc/roesterna-inifran-vill-ha-det-baettre-men-inte-genom-krig",
+     "published_at": "2026-12-29T18:44:30+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Kuba nära att bli en amerikansk delstat",
+     "url": "https://www.svd.se/a/z0rBgq/angreppet-mot-kuba-aktualiserar-en-lang-historia-av-amerikanska-ansprak",
+     "published_at": "2026-12-29T19:02:48+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Efter USA:s attack: Kuba griper oppositionella",
+     "url": "https://www.aftonbladet.se/nyheter/a/lMzqRy/kuba-griper-oppositionella",
+     "published_at": "2026-12-29T23:33:11+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e53c5696d7d8",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.0
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-28T08:02:00+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/dd6cda64-1a5e-491d-9278-a23e6d9b5343.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Experter om USA:s motiv bakom attacken mot Kuba",
+    "summary": "Experter ser olika på syftet med attacken mot Kuba. Johan Huovinen vid Försvarshögskolan säger att Kuba inte utgör något militärt hot mot USA. Statsvetaren Fredrik Uggla tror att attacken är en del i att öka trycket på regimen.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Experts on US motives behind attack on Cuba",
+    "summary": "Experts disagree on the purpose of the attack on Cuba. Johan Huovinen at the Swedish Defence University says Cuba is not a military threat to the US. Political scientist Fredrik Uggla thinks the attack is meant to increase pressure on the regime.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Johan Huovinen om attacken: Kommer leda till förändring",
+     "url": "https://www.tv4.se/artikel/5BDEgW1oqwxwLEi16p3HvB/johan-huovinen-om-attacken-kommer-leda-till-foeraendring",
+     "published_at": "2026-12-28T08:02:00+00:00"
+    },
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Expert: Ett anfall för att öka trycket på regimen",
+     "url": "https://www.dn.se/varlden/expert-ett-anfall-for-att-oka-trycket-pa-regimen",
+     "published_at": "2026-12-28T08:22:44+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Expert: Kuba utgör noll militärt hot mot USA",
+     "url": "https://www.gp.se/nyheter/varlden/experten-om-usa-s-attack-mot-kuba-finns-inget-militart-hot.54271ac8-8e7e-540d-9c65-00aa248c60c3",
+     "published_at": "2026-12-28T09:55:59+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Experten om Trumps motiv: ”Framstår som orimligt”",
+     "url": "https://www.expressen.se/nyheter/varlden/experten-om-trumps-motiv-framstar-som-orimligt",
+     "published_at": "2026-12-28T13:02:20+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e239e132088e",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 4.0,
+    "impact": 2.0
+   },
+   "source_count": 4,
+   "single_source": false,
+   "first_published": "2026-12-28T18:15:07+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Trump delar bilder på vapen – experter tvivlar",
+    "summary": "President Donald Trump har delat bilder på vad han kallar kraftfulla vapen utvecklade i Havanna. Försvarsexperten Hans Liwång säger att vapnen inte skulle orsaka någon större militär skada. SVT har granskat tre falska klipp om Kuba som sprids i sociala medier.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Trump shares weapon images, experts doubt them",
+    "summary": "President Donald Trump has shared images of what he calls powerful weapons developed in Havana. Defence expert Hans Liwång says they would not cause much military damage. SVT has checked three fake clips about Cuba that are spreading on social media.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Expert om vapenbilderna: Militärt experimenterande",
+     "url": "https://www.aftonbladet.se/nyheter/a/z0roV1/expert-om-vapenbilderna-militart-experimenterande",
+     "published_at": "2026-12-28T18:15:07+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Expert om vapenbilderna: Militärt experimenterande",
+     "url": "https://www.svd.se/a/0v4agA/expert-om-vapenbilderna-militart-experimenterande",
+     "published_at": "2026-12-28T18:15:07+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Här är tre falska klipp som sprids om Kuba",
+     "url": "https://www.svt.se/nyheter/utrikes/har-ar-tre-falska-klipp-som-sprids-om-kuba",
+     "published_at": "2026-12-28T18:54:08+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Expert om vapenbilderna: Militärt experimenterande",
+     "url": "https://www.expressen.se/nyheter/varlden/expert-om-vapenbilderna-militart-experimenterande",
+     "published_at": "2026-12-28T19:05:57+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "d7f583d870ed",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 3.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-28T08:28:58+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/d79117a1-00bb-3dbc-a3f0-90059213ba2f?format=auto&w=1000&s=4052162c9bfbec4013d36833973bef81aaebcc65",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Det vi vet om USA:s attack mot Kuba",
+    "summary": "USA har bombat Kubas huvudstad Havanna, enligt president Donald Trump. Trump säger att militära anläggningar har träffats. Flera medier har samlat vad som är känt och vad som ännu är oklart.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "What we know about the US attack on Cuba",
+    "summary": "The United States has bombed Havana, the capital of Cuba, according to President Donald Trump. Trump says military sites were hit. Several media outlets have gathered what is known and what is still unclear.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Senaste nytt om USA:s attack mot Kuba",
+     "url": "https://www.svd.se/a/8PB03Q/senaste-nytt-om-usa-s-attack-mot-kuba",
+     "published_at": "2026-12-28T08:28:58+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Det vet vi om USA:s attack mot Kuba",
+     "url": "https://www.expressen.se/nyheter/varlden/det-vet-vi-om-usas-attack-mot-kuba",
+     "published_at": "2026-12-28T08:53:59+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Detta vet vi om USA:s attack mot Kuba",
+     "url": "https://www.aftonbladet.se/nyheter/a/j3zy59/detta-vet-vi-om-usa-s-attack-mot-kuba",
+     "published_at": "2026-12-28T13:02:44+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Detta vet vi om USA:s attack mot Kuba",
+     "url": "https://www.svd.se/a/oM6goR/detta-vet-vi-om-usa-s-attack-mot-kuba",
+     "published_at": "2026-12-28T13:02:45+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Detta vet vi om USA:s attack mot Kuba",
+     "url": "https://www.aftonbladet.se/nyheter/a/qORo2e/detta-vet-vi-om-usa-s-attack-mot-kuba",
+     "published_at": "2026-12-29T04:25:39+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Detta vet vi om USA:s attack mot Kuba",
+     "url": "https://www.svd.se/a/53naPO/detta-vet-vi-om-usa-s-attack-mot-kuba",
+     "published_at": "2026-12-29T04:25:40+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "904521060a4f",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 3.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-29T05:23:32+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Dousa lovar låg asylinvandring de kommande fyra åren",
+    "summary": "Den nya migrationsministern Benjamin Dousa (M) lovar en stram och låg asylinvandring de kommande fyra åren. Återvandringen ska öka, bland annat genom avtal med Rwanda. Han säger att Moderaterna står väldigt nära Sverigedemokraterna.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Dousa promises low asylum immigration for next four years",
+    "summary": "New Migration Minister Benjamin Dousa (M) promises strict and low asylum immigration for the next four years. Returns are to increase, partly through agreements with Rwanda. He says the Moderates stand very close to the Sweden Democrats.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Dousa lovar låg invandring: ”Vi står nära SD”",
+     "url": "https://www.aftonbladet.se/nyheter/a/z0rp5v/dousa-lovar-lag-invandring-vi-star-nara-sd",
+     "published_at": "2026-12-29T05:23:32+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Dousa lovar låg invandring: ”Vi står nära SD”",
+     "url": "https://www.svd.se/a/wd8l6M/dousa-lovar-lag-invandring-vi-star-nara-sd",
+     "published_at": "2026-12-29T05:23:33+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Dousa lovar låg invandring: ”Vi står nära SD”",
+     "url": "https://www.expressen.se/nyheter/politik/dousa-lovar-lag-invandring-vi-star-nara-sd",
+     "published_at": "2026-12-29T05:35:50+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "198ef2460bf5",
+   "scope": "local",
+   "topic": "business",
+   "base_score": 3.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 4.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T11:05:33+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Nya kreditregler hindrar äldre från att köpa medicin",
+    "summary": "Nya kreditregler gör att äldre med låg inkomst inte kan köpa viktiga läkemedel. Lennart Skoglund säger att man måste säkra att äldre får sin medicin. Hans 94-åriga mamma är drabbad.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "New credit rules stop elderly from buying medicine",
+    "summary": "New credit rules mean that elderly people with low incomes cannot buy important medicines. Lennart Skoglund says society must make sure elderly people get their medicine. His 94-year-old mother is affected.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Larmet: Lennarts mamma får inte köpa sin medicin",
+     "url": "https://www.expressen.se/ekonomi/pension/larmet-lennarts-mamma--far-inte-kopa-sin-medicin",
+     "published_at": "2026-12-28T11:05:33+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "ac45cc35a025",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-28T06:18:26+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Tonåring häktas efter dubbelmordet i Tallkrogen",
+    "summary": "En tonåring har häktats misstänkt för dubbelmordet i Tallkrogen i Stockholm, där en polisanställd kvinna och hennes son sköts ihjäl. Tonåringen nekar till brott. En tidigare gripen person har släppts.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Teenager remanded after double murder in Tallkrogen",
+    "summary": "A teenager has been remanded in custody on suspicion of the double murder in Tallkrogen in Stockholm, where a woman employed by the police and her son were shot dead. The teenager denies the crime. An earlier arrested person has been released.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Tredje person anhållen",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=daaf3926-7f94-4ef8-963f-83856a09ba5c",
+     "published_at": "2026-12-28T06:18:26+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Tredje person anhållen efter dubbelmordet i Tallkrogen",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81577",
+     "published_at": "2026-12-28T06:19:13+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Tredje gripne mannen i Tallkrogen släppt",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=962d3fd7-094f-4205-ab81-529ca22302dd",
+     "published_at": "2026-12-28T14:22:36+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "En gripen släppt efter mordet i Tallkrogen",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81612",
+     "published_at": "2026-12-28T14:23:56+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Tonåring häktas efter dubbelmordet i Tallkrogen",
+     "url": "https://www.tv4.se/artikel/21PWjZBZSsv7hziMVkEfFe/haektningsfoerhandlingar-efter-dubbelmordet-i-tallkrogen",
+     "published_at": "2026-12-29T12:53:45+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Tonåring häktas efter morden i Tallkrogen",
+     "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81647",
+     "published_at": "2026-12-29T12:59:20+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e19ba29ef8c5",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-28T07:11:00+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/a76cf7e0-9f74-35d6-8d64-67d57bb58ffe?format=auto&w=1000&s=e9cb32b2b39fad1c5e5661e937e226ef7fff1475",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Experter ser begränsad effekt på ekonomin efter attacken",
+    "summary": "Experter säger att attacken mot Kuba inte påverkar ekonomin i någon större grad. En försvarsexpert säger att Kuba inte har gjort något för att attackera USA. Flera experter kallar attacken omotiverad.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Experts see limited economic effect of attack",
+    "summary": "Experts say the attack on Cuba does not greatly affect the economy. A defence expert says Cuba has not done anything to attack the US. Several experts call the attack unmotivated.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "USA har attackerat Kuba",
+     "url": "https://www.aftonbladet.se/nyheter/a/aGWnR5/usa-har-attackerat-kuba",
+     "published_at": "2026-12-28T07:11:00+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Experter: Kuba-attacken påverkar inte ekonomin",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c7d8e76c-c855-42be-a2a5-0db7238a8fd1",
+     "published_at": "2026-12-28T08:20:01+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Experterna: USA:s attack mot Kuba är omotiverad",
+     "url": "https://www.aftonbladet.se/nyheter/a/Ebwr6o/experterna-usa-s-attack-mot-kuba-ar-omotiverad",
+     "published_at": "2026-12-28T08:23:52+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Sågar Trumps ord om hotet från Kuba: ”Som en garageverksamhet”",
+     "url": "https://www.tv4.se/artikel/7jPbwVn0Cka41KfipbH7QF/sagar-trumps-ord-om-hotet-fran-kuba-som-en-garageverksamhet",
+     "published_at": "2026-12-28T16:20:15+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "7eb53b59855c",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-28T11:45:54+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/18379a35-53b0-3aef-a82e-498980101a6a?format=auto&w=1000&s=9d6aebaba7db7673686d2493e6ce27210f1f8f1b",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Reaktioner och krav på sanktioner efter attacken",
+    "summary": "Flera politiker har reagerat starkt på USA:s attack mot Kuba. Vissa vill införa sanktioner. Expressen skriver att nya konton satsade pengar på anfallet.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Reactions and calls for sanctions after the attack",
+    "summary": "Several politicians have reacted strongly to the US attack on Cuba. Some want to introduce sanctions. Expressen reports that new accounts placed bets on the attack.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Starka reaktioner efter USA:s attack – vill införa sanktioner",
+     "url": "https://www.aftonbladet.se/nyheter/a/vkOBpj/busch-om-attacken",
+     "published_at": "2026-12-28T11:45:54+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "USA:s attack är ett svaghetstecken",
+     "url": "https://www.svd.se/a/M51exK/usa-s-attack-pa-kuba-ar-ett-svaghetstecken",
+     "published_at": "2026-12-28T14:43:05+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Uppmanar till lugn",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=27f8a846-349e-417e-a77c-726e8701ffa1",
+     "published_at": "2026-12-29T00:43:58+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Vann pengar på attackerna",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7e1116c8-83b7-4ea2-b313-b04dcbd32315",
+     "published_at": "2026-12-29T02:01:32+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "4e658164ad37",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-28T06:29:29+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Tredje person anhållen för dubbelmordet i Tallkrogen",
+    "summary": "Ytterligare en person har anhållits för dubbelmordet i Tallkrogen, enligt Åklagarmyndigheten. Två män i 18-årsåldern satt tidigare anhållna. Männen ska ha bankat på villadörren innan de öppnade eld, enligt polisens misstankar.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Third person arrested for Tallkrogen double murder",
+    "summary": "Another person has been arrested for the double murder in Tallkrogen, according to the Prosecution Authority. Two men aged 18 were arrested earlier. According to police suspicions, the men knocked on the villa door before opening fire.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Tredje person anhållen för dubbelmordet",
+     "url": "https://www.expressen.se/nyheter/sverige/tredje-person--anhallen-for--dubbelmordet",
+     "published_at": "2026-12-28T06:29:29+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Ytterligare en anhållen för dubbelmord",
+     "url": "https://www.aftonbladet.se/nyheter/a/KLpxq5/ytterligare-en-anhallen-for-dubbelmord",
+     "published_at": "2026-12-28T11:07:25+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Ytterligare en anhållen för dubbelmord",
+     "url": "https://www.svd.se/a/Oy35qV/ytterligare-en-anhallen-for-dubbelmord",
+     "published_at": "2026-12-28T11:07:25+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "6383eb7e0d34",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 3.0,
+    "impact": 2.0
+   },
+   "source_count": 3,
+   "single_source": false,
+   "first_published": "2026-12-28T15:14:19+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/beaeb5a5-10ff-4bb3-905e-b188d91c02f2.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Folkrättsexpert: Attacken mot Kuba är inte förenlig med folkrätten",
+    "summary": "Mark Klamberg, professor i folkrätt vid Stockholms universitet, säger att attacken inte är förenlig med folkrätten. Han menar att den i förlängningen kan gynna Ryssland. Attacken väcker också frågor om FN:s möjligheter att förhindra konflikter.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Law expert: Attack on Cuba is not compatible with international law",
+    "summary": "Mark Klamberg, professor of international law at Stockholm University, says the attack is not compatible with international law. He thinks it could in the long run benefit Russia. The attack also raises questions about the UN's ability to prevent conflicts.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Folkrättsexpert: USA:s attack mot Kuba kan gynna Ryssland",
+     "url": "https://www.dn.se/varlden/folkrattsexpert-usas-attack-mot-kuba-kan-gynna-ryssland",
+     "published_at": "2026-12-28T15:14:19+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Expert: USA struntar i folkrätten",
+     "url": "https://www.aftonbladet.se/nyheter/a/Br3pG0/expert-usa-struntar-i-folkratten",
+     "published_at": "2026-12-29T14:14:59+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Expert: USA struntar i folkrätten",
+     "url": "https://www.svd.se/a/Vx1VQ6/expert-usa-struntar-i-folkratten",
+     "published_at": "2026-12-29T14:14:59+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "16e605bfd6c3",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-28T16:38:52+00:00",
+   "image": null,
+   "sv": {
+    "headline": "UD kallar upp Rysslands ambassadör om kränkning i Finland",
+    "summary": "Utrikesdepartementet har kallat upp Rysslands ambassadör och markerat mot kränkningen av finskt luftrum. Finländska och ryska gränsmyndigheter väntas ha ett möte på tisdagen om den ryska roboten.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Russian ambassador summoned over violation in Finland",
+    "summary": "The Swedish Foreign Ministry has summoned Russia's ambassador and protested the violation of Finnish airspace. Finnish and Russian border authorities are expected to meet on Tuesday about the Russian missile.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Rysk ambassadör uppkallad om kränkning i Finland",
+     "url": "https://www.aftonbladet.se/nyheter/a/AR3a7M/rysk-ambassador-uppkallad-om-krankning-i-finland",
+     "published_at": "2026-12-28T16:38:52+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Rysk ambassadör uppkallad om kränkning i Finland",
+     "url": "https://www.svd.se/a/pMpadj/rysk-ambassador-uppkallad-om-krankning-i-finland",
+     "published_at": "2026-12-28T16:38:52+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Efter nedskjutna roboten: Finland och Ryssland möts",
+     "url": "https://www.aftonbladet.se/nyheter/a/kM3nkv/efter-nedskjutna-roboten-finland-och-ryssland-mots",
+     "published_at": "2026-12-29T11:23:45+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Efter nedskjutna roboten: Finland och Ryssland möts",
+     "url": "https://www.svd.se/a/JnEm06/efter-nedskjutna-roboten-finland-och-ryssland-mots",
+     "published_at": "2026-12-29T11:23:46+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e901991087ae",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-28T12:35:33+00:00",
+   "image": null,
+   "sv": {
+    "headline": "UD uppmanar svenskar på Kuba att visa försiktighet",
+    "summary": "Utrikesdepartementet uppmanar svenskar på plats på Kuba att vara försiktiga. Enligt tidningarna finns omkring 100 svenskar i landet. Uppmaningen görs med anledning av säkerhetsläget.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Foreign Ministry urges Swedes in Cuba to be careful",
+    "summary": "The Swedish Foreign Ministry urges Swedes in Cuba to be careful. According to the newspapers, about 100 Swedes are in the country. The call is made because of the security situation.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Omkring 100 svenskar på Kuba: UD:s uppmaning",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1a909cbd-2336-4aaa-b4a4-763c962df889",
+     "published_at": "2026-12-28T12:35:33+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "UD: Hundratal svenskar i Kuba",
+     "url": "https://www.aftonbladet.se/nyheter/a/Xo6krn/ud-hundratal-svenskar-i-kuba",
+     "published_at": "2026-12-28T13:42:20+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e2b516cbd440",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-28T16:40:46+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/4eccbee2-8fa0-3d58-900f-4fc79135d892?format=auto&w=1000&s=4421795cf37bf0e2858761a00671f06294cc7da5",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Uppgifter: Polisen fick varning före dubbelmordet i Tallkrogen",
+    "summary": "Enligt Expressen varnade Stockholmspolisen för en ny skjutning före dubbelmordet i Tallkrogen. Enligt Aftonbladet visste polisen att något var på gång, men inte när eller mot vem. Socialtjänsten var också orolig för sonen som sköts ihjäl tillsammans med sin mamma.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Reports: Police had warning before double murder in Tallkrogen",
+    "summary": "According to Expressen, Stockholm police warned of a new shooting before the double murder in Tallkrogen. According to Aftonbladet, police knew something was about to happen, but not when or against whom. Social services had also been worried about the son who was shot dead together with his mother.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Polisens varning före dubbelmordet",
+     "url": "https://www.expressen.se/nyheter/sverige/polisens-varning-fore-dubbelmordet",
+     "published_at": "2026-12-28T16:40:46+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Uppgifter: Polisen visste att något var på gång",
+     "url": "https://www.aftonbladet.se/nyheter/a/qORoeg/mordet-i-tallkrogen-polisen-visste-att-nagot-var-pa-gang",
+     "published_at": "2026-12-28T19:44:19+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "c246ff76f9fc",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-28T17:29:20+00:00",
+   "image": null,
+   "sv": {
+    "headline": "2026 har 53 veckor, vilket kan ge konflikter för föräldrar",
+    "summary": "Året 2026 har en extra vecka, vecka 53. För separerade föräldrar som delar barnens boende efter jämna och udda veckor kan det bli problem. Enligt TV4 bör föräldrar med dom eller bindande avtal som utgångspunkt följa det.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "2026 has 53 weeks, which may cause conflicts for parents",
+    "summary": "The year 2026 has an extra week, week 53. For separated parents who share the children's home by odd and even weeks, this can cause problems. According to TV4, parents with a court order or a binding agreement should as a starting point follow it.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Extraveckan skapar kaos hos barnfamiljer",
+     "url": "https://amelia.expressen.se/extraveckan-skapar-kaos-hos-barnfamiljer",
+     "published_at": "2026-12-28T17:29:20+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "2026 har 53 veckor – kan bädda för familjekonflikter",
+     "url": "https://www.tv4.se/artikel/44qx8ChkPXsan1tF52guIo/2026-har-53-veckor-kan-baedda-foer-familjekonflikter",
+     "published_at": "2026-12-29T09:22:08+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "6739f70ce389",
+   "scope": "national",
+   "topic": "tech",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-28T17:32:14+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/a71d747c-0076-35a5-b3d9-240f8e056196?format=auto&w=1000&s=8d28f3fea2dceda9f22e6dc497dae0b8f19f216f",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Transportstyrelsen godkänner Teslas förarassistans i Sverige",
+    "summary": "Transportstyrelsen har godkänt Teslas förarassistansfunktion i Sverige. Expressen kallar funktionen självkörning. De korta texterna säger inte mer om vad godkännandet innebär i praktiken.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Swedish Transport Agency approves Tesla driver assistance in Sweden",
+    "summary": "The Swedish Transport Agency has approved Tesla's driver assistance function for use in Sweden. Expressen calls the function self-driving. The short reports do not say more about what the approval means in practice.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Självkörande bilar i Sverige",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f4603daf-5f96-439b-b7bb-056bfd7e0c69",
+     "published_at": "2026-12-28T17:32:14+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Grönt ljus för Teslas självkörning i Sverige",
+     "url": "https://www.svd.se/a/kM3nJ6/gront-ljus-for-teslas-sjalvkorning-i-sverige",
+     "published_at": "2026-12-29T10:56:48+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "856272bb42ad",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-28T21:33:39+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/323ea3f8-d7c8-43d3-9ddb-5b516b0dfd82.jpeg?io=1&width=1000",
+    "credit": "Dagens Nyheter"
+   },
+   "sv": {
+    "headline": "Putin medgav misstag i samtal med Finlands president Stubb",
+    "summary": "Enligt Dagens Nyheter ringde Putin upp Finlands president Alexander Stubb och medgav att en rysk kryssningsrobot hade skjutits ner. Stubb säger till SVT att det är ovanligt att en större makt medger ett misstag. Krönikören menar att Putin vill lugna läget.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Putin admitted error in call with Finnish president Stubb",
+    "summary": "According to Dagens Nyheter, Putin called Finnish President Alexander Stubb and admitted that a Russian cruise missile had been shot down. Stubb tells SVT that it is unusual for a major power to admit a mistake. The columnist writes that Putin wants to calm the situation.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dn",
+     "outlet": "Dagens Nyheter",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "Anna-Lena Laurén: Putin vill inte ha någon eskalering med Finland",
+     "url": "https://www.dn.se/varlden/anna-lena-lauren-putin-vill-inte-ha-nagon-eskalering-med-finland",
+     "published_at": "2026-12-28T21:33:39+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Finlands president Stubb till SVT: Vår makt ligger i att förmedla budskap",
+     "url": "https://www.svt.se/nyheter/utrikes/finlands-president-stubb-till-svt-var-makt-ligger-i-att-formedla-budskap",
+     "published_at": "2026-12-29T17:18:31+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "5745bab782fb",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-29T00:42:45+00:00",
+   "image": {
+    "url": "https://images.stream.schibsted.media/users/ab_/images/7da98a7d89fd7448d92abec683871898.jpg?t[]=1000x563q80",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "USA attackerar mål i Iran vid Hormuzsundet",
+    "summary": "Expressen rapporterar att USA har attackerat i Iran, i Hormuzsundet. Aftonbladet skriver att Iran har släppt bilder på en drönarfabrik som svar till Trump. De korta texterna innehåller inga fler detaljer.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "US attacks targets in Iran near the Strait of Hormuz",
+    "summary": "Expressen reports that the US has attacked in Iran, in the Strait of Hormuz. Aftonbladet writes that Iran has released pictures of a drone factory in response to Trump. The short reports contain no further details.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "USA attackerar i Iran",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
+     "published_at": "2026-12-29T00:42:45+00:00"
+    },
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Iran släpper bilder på drönarfabrik",
+     "url": "https://tv.aftonbladet.se/video/413191/haer-visar-iran-upp-sin-droenarfabrik",
+     "published_at": "2026-12-29T06:31:42+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "5ef3c508f732",
+   "scope": "national",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 4.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T09:21:45+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/cc5f7543-bee6-39ee-aef3-b3df9f8bf9c2?format=auto&w=1000&s=59a27039ca479fda5ac07874d2dd7e049dac4436",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Rubio i kontakt med Kuba efter USA:s attack",
+    "summary": "Enligt Aftonbladet är Rubio i kontakt med Kuba efter en attack från USA. Tidningen skriver att 32 bomber släpptes över Havanna.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Rubio in contact with Cuba after US attack",
+    "summary": "According to Aftonbladet, Rubio is in contact with Cuba after an attack by the United States. The newspaper writes that 32 bombs were dropped over Havana.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Rubio i kontakt med Kuba efter USA:s attack",
+     "url": "https://www.aftonbladet.se/nyheter/a/g30m0L/rubio-i-kontakt-med-kuba-efter-usa-s-attack",
+     "published_at": "2026-12-28T09:21:45+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "c62f0d0ca2fc",
+   "scope": "local",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T07:15:14+00:00",
+   "image": {
+    "url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Trump uppger att USA har attackerat Kuba",
+    "summary": "USA:s president Donald Trump säger att USA har attackerat Havanna på Kuba. Han håller en presskonferens efter attackerna. Han varnar Kuba för att göra det han kallar det dummaste.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Trump says US has attacked Cuba",
+    "summary": "US President Donald Trump says the United States has attacked Havana in Cuba. He spoke at a press conference after the attacks. He warned Cuba not to do what he called the dumbest thing.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Trump: USA har attackerat Kuba",
+     "url": "https://www.gp.se/nyheter/varlden/usa-har-attackerat-kuba.f58ca321-03dd-5061-aaa4-ef2b6520ef2e",
+     "published_at": "2026-12-28T07:15:14+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Trump varnar Kuba: ”Det dummaste de kan göra”",
+     "url": "https://www.gp.se/nyheter/varlden/trump-forsvarar-kuba-attack-kallar-det-en-felfri-bedrift.595b69a2-87f7-5c9d-9dba-b483246f8901",
+     "published_at": "2026-12-28T15:18:17+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "99d5250e1eaf",
+   "scope": "local",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T11:57:09+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/539f6e03-cb79-3a0e-b601-76a91dffd546",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Kuba bryter diplomatiska förbindelser med USA",
+    "summary": "Kubas utrikesminister Bruno Rodríguez meddelar att Kuba bryter de diplomatiska förbindelserna med USA. Det kommer efter en amerikansk attack mot en militäranläggning och ett varv i Havannas hamn på måndagen. Enligt en genomgång är Kuba det åttonde landet som USA har attackerat i år.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Cuba breaks diplomatic relations with US",
+    "summary": "Cuban Foreign Minister Bruno Rodríguez announces that Cuba is breaking diplomatic relations with the United States. This follows a US attack on a military facility and a shipyard in Havana harbour on Monday. According to an overview, Cuba is the eighth country the US has attacked this year.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Vittnesmål från Kuba: Rökpelare och sirener",
+     "url": "https://www.gp.se/nyheter/varlden/kubanska-medier-bekraftar-usa-s-attack-i-havanna.f181760c-fce8-5f96-9276-6e3b3bcc332a",
+     "published_at": "2026-12-28T11:57:09+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Kuba bryter diplomatiska förbindelser med USA",
+     "url": "https://www.gp.se/nyheter/varlden/kubas-utrikesminister-bryter-diplomatiska-forbindelser-med-usa.5f81805f-4e1b-5c2c-a466-de5d2f7d2d36",
+     "published_at": "2026-12-28T14:15:37+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Så gick det för länderna som USA attackerat",
+     "url": "https://www.gp.se/nyheter/varlden/sa-gick-det-sen-for-landerna-som-usa-attackerat-under-2026.5520147f-807c-533a-a5fa-90c813ab4f65",
+     "published_at": "2026-12-29T16:41:15+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "1988911b5435",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T16:28:04+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/ad5ff653-b116-3769-b55a-e08702c2c66d",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Byggprojekt i Göteborg ger längre körtider för blåljus",
+    "summary": "De stora byggprojekten i Göteborg ställer högre krav på ambulans och räddningstjänst. Personalen får högre krav på sig, och körtiderna blir längre.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Gothenburg building projects lengthen emergency response times",
+    "summary": "The large building projects in Gothenburg place higher demands on ambulance and rescue services. Staff face higher demands, and driving times become longer.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Så påverkas blåljus av byggboomen i Göteborg",
+     "url": "https://www.gp.se/nyheter/goteborg/sa-paverkas-blaljus-av-byggena-nastan-permanenta-problem.62c4bafa-7a01-5cbb-a4a5-3aa161a1e386",
+     "published_at": "2026-12-28T16:28:04+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "46fd2aafbbf4",
+   "scope": "local",
+   "topic": "politics",
+   "base_score": 2.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T19:09:44+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/677a5fae-092b-3f33-8e03-f08939448736",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Nya mejl visar hur regler sattes åt sidan i Kungälv",
+    "summary": "Tidigare okända mejl ger ny bild av den misstänkta muthärvan i Kungälv. GP har kunnat se hur regler sattes åt sidan i samband med en markaffär.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "New emails show how rules were set aside in Kungälv",
+    "summary": "Previously unknown emails give a new view of the suspected bribery case in Kungälv. GP has seen how rules were set aside in connection with a land deal.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Mejlen avslöjar: Så rundades reglerna i Kungälvs muthärva",
+     "url": "https://www.gp.se/nyheter/gp-granskar/avslojar-rundade-regler-for-misstankta-mutaffaren.a763fbf6-1b26-5f10-b889-a15aca31974b",
+     "published_at": "2026-12-28T19:09:44+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "fdd5feb8a075",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-28T18:19:41+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Minskning av torsk i Öresund kan hota balansen",
+    "summary": "Det finns färre torsk i Öresund. Torsken bidrar till ålgräsängar, som är en viktig livsmiljö för djur i havet. Enligt Aftonbladet och SvD hotar minskningen en redan bräcklig balans.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Fewer cod in Öresund may threaten the balance",
+    "summary": "There are fewer cod in the Öresund strait. Cod help keep eelgrass meadows healthy, and these meadows are an important habitat. According to Aftonbladet and SvD, the decline threatens a fragile balance.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Minskning av torsk i Öresund hotar bräcklig balans",
+     "url": "https://www.aftonbladet.se/nyheter/a/vkOo8m/minskning-av-torsk-i-oresund-hotar-bracklig-balans",
+     "published_at": "2026-12-28T18:19:41+00:00"
+    },
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Minskning av torsk i Öresund hotar bräcklig balans",
+     "url": "https://www.svd.se/a/M510mR/minskning-av-torsk-i-oresund-hotar-bracklig-balans",
+     "published_at": "2026-12-28T18:19:42+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "5edd9d6d38b8",
+   "scope": "national",
+   "topic": "business",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-29T05:15:11+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Ekonomen ger tips inför en tuff månad efter jul",
+    "summary": "Efter julen är nästa lön långt borta för många. Ekonomen ger tips inför januari, som är en av årets fattigaste perioder. Enligt artikeln har det historiskt sett varit värre.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Economist gives tips for a tough month after Christmas",
+    "summary": "After Christmas, the next salary feels far away for many. An economist gives tips for January, one of the poorest periods of the year. According to the article, it has historically been worse.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Ekonomen: Sparknepet som flest missar i januari",
+     "url": "https://www.svd.se/a/yz7A1g/ekonomen-sparknepet-som-flest-missar-i-januari",
+     "published_at": "2026-12-29T05:15:11+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Ekonomen: Sparknepet som flest missar i januari",
+     "url": "https://www.expressen.se/ekonomi/privatekonomi/ekonomen-sparknepet-som-flest-missar-i-januari",
+     "published_at": "2026-12-29T05:26:19+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "ee10d969537e",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-29T05:43:53+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/c3c0087e-73bf-3f9c-a1b0-d5daec850831?format=auto&w=1000&s=3c9c3f9d08653e675e4419dbf9f57f2a14d44154",
+    "credit": "Aftonbladet"
+   },
+   "sv": {
+    "headline": "Uppgifter: Tonåringar erbjöds 250 000 kronor för mord",
+    "summary": "Enligt TV4 och Aftonbladet erbjöds tonåringar 250 000 kronor för ett mord. Uppgifterna kopplas till Foxtrot-nätverket.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Reports: Teenagers offered 250,000 kronor for a murder",
+    "summary": "According to TV4 and Aftonbladet, teenagers were offered 250,000 kronor to commit a murder. The reports link the case to the Foxtrot network.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ab",
+     "outlet": "Aftonbladet",
+     "short": "AB",
+     "badge_color": "red",
+     "title": "Uppgift: Erbjöds en kvarts miljon för mordet",
+     "url": "https://www.aftonbladet.se/nyheter/a/Ebw82o/misstankta-tonaringarna-erbjods-en-kvarts-miljon-for-dubbelmordet",
+     "published_at": "2026-12-29T05:43:53+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Uppgifter: Tonåringar erbjöds 250 000 för mordet",
+     "url": "https://www.tv4.se/artikel/3rOwOGgA83MyKCb8dwVAdJ/uppgifter-tonaringar-erbjoeds-250-000-foer-mordet",
+     "published_at": "2026-12-29T06:55:14+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "cf368416aa86",
+   "scope": "national",
+   "topic": "health",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 3.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T11:21:54+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Läkare varnar för fyrverkeriskador inför nyårshelgen",
+    "summary": "Tullverket har i år beslagtagit över 55 000 illegala fyrverkerier och smällare. Enligt Socialstyrelsen ökade antalet vårdade för fyrverkeriskador från 86 till 121 mellan 2024 och 2025. Överläkaren Per Nordmark vid Norrlands universitetssjukhus varnar för skador som kan få kraftiga konsekvenser.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Doctors warn about fireworks injuries ahead of New Year",
+    "summary": "Swedish Customs has so far this year seized over 55,000 illegal fireworks and firecrackers. According to the National Board of Health and Welfare, the number of people treated for fireworks injuries rose from 86 to 121 between 2024 and 2025. Senior physician Per Nordmark at Norrland University Hospital warns that the injuries can have serious consequences.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Läkarnas skarpa varning inför nyårshelgen: Det ska du inte göra",
+     "url": "https://www.tv4.se/artikel/5zWH5MmpOixVNFD0ebkpIc/vardens-varning-infoer-nyarshelgen-det-ska-du-inte-goera",
+     "published_at": "2026-12-28T11:21:54+00:00"
+    },
+    {
+     "feed_id": "tv4",
+     "outlet": "TV4 Nyheterna",
+     "short": "TV4",
+     "badge_color": "purple",
+     "title": "Fler skadas av fyrverkerier – når barn via näthandel",
+     "url": "https://www.tv4.se/artikel/tt-261229-fyrverkeriregler1-ae3c7653/fler-skadas-av-fyrverkerier-kopplas-till-nathandel",
+     "published_at": "2026-12-29T08:04:03+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "14220c9c470a",
+   "scope": "local",
+   "topic": "politics",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T09:55:59+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/b48ba798-b273-3149-a1af-4968859c6520",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Expert ifrågasätter USA:s hotbild mot Kuba",
+    "summary": "Johan Huovinen är lärare i militär strategi vid Försvarshögskolan. Han säger att Kuba inte utgör något militärt hot mot USA. Han ifrågasätter den hotbild som USA har målat upp.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Expert questions US threat picture against Cuba",
+    "summary": "Johan Huovinen teaches military strategy at the Swedish Defence University. He says Cuba poses no military threat to the United States. He questions the threat picture painted by the US.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Expert: Kuba utgör noll militärt hot mot USA",
+     "url": "https://www.gp.se/nyheter/varlden/experten-om-usa-s-attack-mot-kuba-finns-inget-militart-hot.54271ac8-8e7e-540d-9c65-00aa248c60c3",
+     "published_at": "2026-12-28T09:55:59+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "a8fe57d20cb1",
+   "scope": "local",
+   "topic": "politics",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T11:11:13+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/e4947ff1-8821-340b-b66d-661f009c2cbb",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Expert: USA:s attack mot Kuba bryter mot folkrätten",
+    "summary": "En expert säger att attacken bryter mot internationell rätt. Enligt experten riskerar den att öppna dörren för Ryssland och Kina. Flera världsledare kritiserar attackerna.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Expert: US attack on Cuba breaks international law",
+    "summary": "An expert says the attack breaks international law. According to the expert, it risks opening the door for Russia and China. Several world leaders criticise the attacks.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Experten: ”Attacken bryter mot internationell rätt”",
+     "url": "https://www.gp.se/nyheter/varlden/experten-usa-s-attack-mot-kuba-bryter-mot-internationell-ratt.3cce42ab-3a66-5838-a782-b983149a8e63",
+     "published_at": "2026-12-28T11:11:13+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Så reagerar omvärlden på attackerna mot Kuba",
+     "url": "https://www.gp.se/nyheter/varlden/det-sager-omvarldens-ledare-om-usa-s-attack-mot-kuba.9544c2bb-5c7f-5124-bd26-7dc1fc7ee995",
+     "published_at": "2026-12-28T13:26:14+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "81c031f527d6",
+   "scope": "local",
+   "topic": "politics",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T11:40:23+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/625ac37a-3dd0-35fa-bb64-ed620412ea4a",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "V och MP vill att Busch fördömer USA:s attack",
+    "summary": "Vänsterpartiet och Miljöpartiet vill att utrikesminister Ebba Busch (KD) fördömer USA:s attack mot Kuba. Artikeln säger att regeringen har varit tyst efter attacken.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Left and Greens want Busch to condemn US attack",
+    "summary": "The Left Party and the Green Party want Foreign Minister Ebba Busch (KD) to condemn the US attack on Cuba. The article says the government has been silent since the attack.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Efter USA:s attack mot Kuba: Tyst från regeringen",
+     "url": "https://www.gp.se/nyheter/sverige/efter-usa-s-attack-mot-kuba-tyst-fran-regeringen.14419d14-a379-59b9-ba71-2f877994e286",
+     "published_at": "2026-12-28T11:40:23+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "0ff950b31f79",
+   "scope": "local",
+   "topic": "politics",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T14:52:34+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Kubansk göteborgare hyllar attacken mot Kuba",
+    "summary": "Lilly Diana är kubansk och bor i Göteborg. Hon oroar sig för familjen som är kvar på Kuba, men hyllar attacken i Havanna. Hon hoppas på en förändring i landet och säger att attackerna bör riktas mot militären, inte folket.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Cuban woman in Gothenburg welcomes attack on Cuba",
+    "summary": "Lilly Diana is Cuban and lives in Gothenburg. She is worried about family who remain in Cuba, but she welcomes the attack in Havana. She hopes for change in the country and says the attacks should target the military, not the people.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Trots oro för familjen – Lilly från Göteborg jublar över Kubaattacken",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/trots-oro-for-familjen-lilly-fran-goteborg-jublar-over-kubaattacken",
+     "published_at": "2026-12-28T14:52:34+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "3164bf27c35e",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T19:26:38+00:00",
+   "image": {
+    "url": "https://static.bonniernews.se/ba/aee7f13c-6331-44e5-a0f2-fbed9a417b37.jpeg?io=1&width=1000",
+    "credit": "DN Göteborg"
+   },
+   "sv": {
+    "headline": "Anställd avskedad och fyra avstängda i Kungsbacka hemtjänst",
+    "summary": "En fast anställd i ett hemtjänstbolag i Kungsbacka har avskedats. Fyra andra har stängts av efter en misstänkt sexualbrottsanmälan.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "One dismissed and four suspended at home care firm in Kungsbacka",
+    "summary": "A permanent employee at a home care company in Kungsbacka has been dismissed. Four others have been suspended after a suspected sex crime was reported.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "dngbg",
+     "outlet": "DN Göteborg",
+     "short": "DN",
+     "badge_color": "red",
+     "title": "En avskedad och fyra avstängda i hemtjänsten efter misstänkt sexbrott",
+     "url": "https://www.dn.se/sverige/en-avskedad-och-fyra-avstangda-i-hemtjansten-efter-misstankt-sexbrott",
+     "published_at": "2026-12-28T19:26:38+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "d0ae1f45fe54",
+   "scope": "local",
+   "topic": "politics",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T20:08:52+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/10c7503a-8dc4-3a2b-9ba7-095d432409e5",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Hundratals samlades i protest mot USA:s attack",
+    "summary": "Hundratals människor samlades i protest mot en attack av USA. Organisatören vill att Sveriges regering tar avstånd från attacken.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Hundreds gather in protest against US attack",
+    "summary": "Hundreds of people gathered in protest against an attack by the United States. The organiser wants the Swedish government to condemn the attack.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Hundratals samlades i protest mot USA:s attack",
+     "url": "https://www.gp.se/nyheter/goteborg/hundratals-samlades-pa-gustaf-adolfs-torg-till-stod-for-kuba.f3b2b452-6d2f-5cff-be53-8d38cb9ce6a1",
+     "published_at": "2026-12-28T20:08:52+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "8f492d9c2050",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T21:01:07+00:00",
+   "image": {
+    "url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Polisen fick 30 larm om fyrverkerier under en kväll",
+    "summary": "En fyrverkeritårta sprängdes vid ett flerfamiljshus i Göteborg. Polisen varnar inför nyåret och säger åt folk att vara nyktra och använda skyddsglasögon och handskar.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Police received 30 calls about fireworks in one evening",
+    "summary": "A firework cake exploded outside an apartment building in Gothenburg. Police warn ahead of New Year and tell people to stay sober and use safety glasses and gloves.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Fyrverkeritårta sprängd vid flerfamiljshus i Göteborg",
+     "url": "https://www.gp.se/nyheter/vastsverige/fyrverkeritarta-sprangd-vid-flerfamiljshus-polisen-ett-otyg.28943ce0-91e4-58bc-bd15-79d788111c7c",
+     "published_at": "2026-12-28T21:01:07+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "30 larm om fyrverkerier – polisen varnar inför nyår",
+     "url": "https://www.gp.se/nyheter/goteborg/polisens-uppmaning-infor-nyarsraketerna.34f6fe18-386e-5786-874e-d86901ba18d8",
+     "published_at": "2026-12-29T10:12:34+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "02c7a7faa5db",
+   "scope": "local",
+   "topic": "tech",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-29T04:30:08+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Onsala rymdobservatorium firar 50 år med teleskopet",
+    "summary": "Det har gått 50 år sedan 20-metersteleskopet, kallat Golfbollen, invigdes på Onsala rymdobservatorium. 2026 är det också 40 år sedan en stor upptäckt om att jordens kontinenter rör sig.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Onsala Space Observatory marks 50 years of its telescope",
+    "summary": "It has been 50 years since the 20-metre telescope, called the Golf Ball, opened at Onsala Space Observatory. 2026 is also 40 years since a major discovery that the continents of the Earth move.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svtvast",
+     "outlet": "SVT Nyheter Väst",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Dubbelt jubileum på Onsala rymdobservatorium – 40 år efter historiska upptäckten",
+     "url": "https://www.svt.se/nyheter/lokalt/vast/dubbelt-jubileum-pa-onsala-rymdobservatorium-40-ar-efter-historiska-upptackten",
+     "published_at": "2026-12-29T04:30:08+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "85d79798b7c9",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 2.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-29T04:46:10+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/c29ad0f1-5919-389a-9ab4-824f38157d2a",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Gratis skor ska delas ut till 40 000 personer i regionen",
+    "summary": "Regionen satsar på gratis skor till 40 000 personer. Tidningen GP visar vilka modeller som erbjuds.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Free shoes to be handed out to 40,000 people in the region",
+    "summary": "The region is investing in free shoes for 40,000 people. GP shows which models are offered.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Gratis skor ska delas ut – till 40 000 personer",
+     "url": "https://www.gp.se/politik/40-000-personer-far-fria-arbetsskor-i-vgr-sa-ser-de-ut.d0d0e5d5-71de-5653-af62-ef418b49e39f",
+     "published_at": "2026-12-29T04:46:10+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "0b3a0df5449d",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-28T13:21:43+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Två män döms till fängelse för sexuella övergrepp mot barn",
+    "summary": "En man i 70-årsåldern döms till fyra års fängelse för grov våldtäkt mot ett barn. Övergreppet ska ha skett i Västmanland i somras. En man i 60-årsåldern döms också till fängelse för att ha utnyttjat sin dotter sexuellt, enligt Expressen. Han nekar till brotten.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Two men sentenced to prison for sexual abuse of children",
+    "summary": "A man in his 70s is sentenced to four years in prison for aggravated rape of a child. The abuse is said to have happened in Västmanland last summer. A man in his 60s is also sentenced to prison for sexually abusing his daughter, according to Expressen. He denies the crimes.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Man döms till fyra års fängelse för våldtäkt mot barn",
+     "url": "https://www.svt.se/nyheter/lokalt/vastmanland/man-doms-till-fyra-ars-fangelse-for-valdtakt-mot-barn-u149wg",
+     "published_at": "2026-12-28T13:21:43+00:00"
+    },
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Pappa utnyttjade sin dotter sexuellt – döms till fängelse",
+     "url": "https://www.expressen.se/nyheter/sverige/pappa-utnyttjade-sin-dotter-sexuellt-doms-till-fangelse",
+     "published_at": "2026-12-29T18:09:15+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "c0f65624fae5",
+   "scope": "national",
+   "topic": "society",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 2,
+   "single_source": false,
+   "first_published": "2026-12-29T03:13:36+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Större sökinsats i Nyköping efter larm om person i vattnet",
+    "summary": "En större räddningsinsats pågick i natt i Nyköping efter ett larm om att en person observerats i vattnet. Sökningen avslutades vid 05-tiden utan fynd, enligt SVT.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Large search in Nyköping after alarm about person in water",
+    "summary": "A large rescue operation was under way overnight in Nyköping after an alarm about a person seen in the water. The search ended at about 5 a.m. without any finding, according to SVT.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "ex",
+     "outlet": "Expressen",
+     "short": "EX",
+     "badge_color": "purple",
+     "title": "Drunkningslarm",
+     "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7e04308b-b129-4bb9-b949-38bb1b72afdf",
+     "published_at": "2026-12-29T03:13:36+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Drunkningslarm i Nyköping",
+     "url": "https://www.svt.se/nyheter/lokalt/sormland/drunkningslarm-i-nykoping",
+     "published_at": "2026-12-29T04:14:08+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "0fdb8d2336a2",
+   "scope": "national",
+   "topic": "tech",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T13:38:13+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Dataintrång hos it-leverantör till Kinda och Nyköping",
+    "summary": "Kinda kommun uppger att en tidigare leverantör av ett företagsregister har drabbats av ett dataintrång. Nyköpings kommun skriver att företags- och kontaktuppgifter kan ha exponerats. Systemet är tillsvidare stängt av säkerhetsskäl.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Data breach at IT supplier to Kinda and Nyköping municipalities",
+    "summary": "Kinda municipality says a former supplier of a company register was hit by a data breach. Nyköping municipality writes that company and contact details may have been exposed. The system is closed for now for security reasons.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Kinda kommun drabbat av dataintrång",
+     "url": "https://www.svt.se/nyheter/lokalt/ost/kinda-kommun-drabbat-av-dataintrang",
+     "published_at": "2026-12-28T13:38:13+00:00"
+    },
+    {
+     "feed_id": "svt",
+     "outlet": "SVT Nyheter",
+     "short": "svt",
+     "badge_color": "red",
+     "title": "Dataintrång hos it-leverantör till Nyköpings kommun",
+     "url": "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun",
+     "published_at": "2026-12-28T14:54:39+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "2deb8e004b37",
+   "scope": "national",
+   "topic": "business",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 1.0,
+    "impact": 2.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T11:46:35+00:00",
+   "image": {
+    "url": "https://akamai.vgc.no/v2/images/c2055f9b-5164-304c-af8a-b82fc4411414?format=auto&w=1000&s=a69795763dd1f12213ddb4c3ff2cee6d5d1b0605",
+    "credit": "Svenska Dagbladet"
+   },
+   "sv": {
+    "headline": "Renoveringsvåg kan vänta på villamarknaden",
+    "summary": "När många villor successivt kommer ut på marknaden väntar ett omfattande renoveringsarbete. Det skriver Svenska Dagbladet.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Renovation wave may await the house market",
+    "summary": "As many houses gradually come onto the market, a large renovation effort is expected. Svenska Dagbladet writes about this.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "svd",
+     "outlet": "Svenska Dagbladet",
+     "short": "SvD",
+     "badge_color": "blue",
+     "title": "Renoveringsvåg väntar på villamarknaden",
+     "url": "https://www.svd.se/a/mM16X4/renoveringsvag-vantar-pa-villamarknaden-men-skarpta-bolaneregler-paverkar",
+     "published_at": "2026-12-28T11:46:35+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "59e013cd9d3e",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T06:00:00+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/914adad6-d37c-3ea0-a9ef-08d41aa05889",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Här är årets alla nyord",
+    "summary": "Göteborgs-Posten har listat årets nyord. Artikeln tar upp orden larpa, mogga och matbrus.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Here are all of this year's new words",
+    "summary": "Göteborgs-Posten has listed this year's new words. The article covers the words larpa, mogga and matbrus.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Här är årets alla nyord",
+     "url": "https://www.gp.se/kultur/krig-politik-och-skepticism-mot-ai-praglar-arets-nyord-2026.009704d4-24dc-58d3-b99f-14e72add7ed3",
+     "published_at": "2026-12-28T06:00:00+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "11b69632687b",
+   "scope": "local",
+   "topic": "sports",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T09:23:06+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/9ab202c1-554c-3d1b-88d3-dc308e0b4feb",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Öis-profil spelar fotboll norr om polcirkeln",
+    "summary": "En spelare från Öis spelar nu fotboll norr om polcirkeln. Han har hittat rätt efter ett turbulent år. Han säger att det är väldigt speciellt.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Öis player plays football north of the Arctic Circle",
+    "summary": "A player from Öis now plays football north of the Arctic Circle. He has found his place after a turbulent year. He says it is very special.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Spelar fotboll norr om polcirkeln: ”Väldigt speciellt”",
+     "url": "https://www.gp.se/sport/fotboll/isak-dahlqvist-har-hittat-ratt-pa-andra-sidan-polcirkeln.a3f9a6a7-9220-54ed-ae47-759fe5f0b4f1",
+     "published_at": "2026-12-28T09:23:06+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "4fe5d4ba19d5",
+   "scope": "local",
+   "topic": "sports",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T09:58:40+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/fd0f4e32-ff87-3ae5-bd07-1d662b26c2bd",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Frölunda: Lasse Johansson borta under lång tid",
+    "summary": "Frölunda meddelar att målvakten Lasse Johansson blir borta under lång tid. Han fick en motståndare över sig i en match.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Frölunda: Lasse Johansson out for a long time",
+    "summary": "Frölunda says goalkeeper Lasse Johansson will be out for a long time. An opponent fell on him during a match.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Frölundas tunga besked: Stjärnmålvkaten borta länge",
+     "url": "https://www.gp.se/sport/ishockey/frolunda/frolundas-small-lasse-johansson-borta-6-8-veckor.3f08f7d4-71af-56b9-9b89-b9254188b43e",
+     "published_at": "2026-12-28T09:58:40+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "8270364081a1",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T18:52:54+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/717995d0-ea1e-35c2-97a9-825a5517114d",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Man i Göteborg misstänkt för attack mot bror med kniv",
+    "summary": "En man i Göteborg attackerade sin bror med en kökskniv. Brodern blev attackerad när han var på väg hem från baren.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Man in Gothenburg attacks brother with kitchen knife",
+    "summary": "A man in Gothenburg attacked his brother with a kitchen knife. The brother was attacked on his way home from a bar.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Man i Göteborg attackerade sin bror med kökskniv",
+     "url": "https://www.gp.se/krim/man-attackerade-sin-bror-med-kokskniv-far-sankt-straff.23d95c5d-2e10-5d6d-b880-6f08c2140055",
+     "published_at": "2026-12-28T18:52:54+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "3a4d56005f4e",
+   "scope": "local",
+   "topic": "tech",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T20:15:41+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/cceb89d4-e654-3d3b-8c2a-a0af0eb4579a",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Forskare testar stenpulver för att göra mer snö",
+    "summary": "I försök i Pyrenéerna gav lite stenpulver 27 procent mer snövolym med samma mängd vatten. Forskarna ska nu undersöka hur länge snön ligger kvar.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Researchers test rock powder to make more snow",
+    "summary": "In trials in the Pyrenees, a little rock powder gave 27 percent more snow volume from the same amount of water. The researchers will now study how long the snow stays and let skiers try it.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Så ska forskare rädda vintern",
+     "url": "https://www.gp.se/klimat/kan-stenpulver-ge-skidorterna-mer-sno.63b0a811-c725-5767-aad7-9b09b792a4b8",
+     "published_at": "2026-12-28T20:15:41+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "a63f4e451eb6",
+   "scope": "local",
+   "topic": "society",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-29T04:47:25+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/0f492f64-bc9e-3653-9a7a-df3582126f96",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Man döms för ofredande av servitris i Göteborg",
+    "summary": "En man i Göteborg döms för sexuellt ofredande av en 17-årig servitris. Han ska betala 38 500 kronor.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Man convicted of harassing waitress in Gothenburg",
+    "summary": "A man in Gothenburg has been convicted of sexual harassment of a 17-year-old waitress. He must pay 38,500 kronor.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Tog servitris på rumpan – får betala 38 500 kronor",
+     "url": "https://www.gp.se/ekonomi/tog-servitris-pa-rumpan-far-betala-38-500-kronor.89400556-8924-5be1-b36a-ca2acee4c8d2",
+     "published_at": "2026-12-29T04:47:25+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "e6712bfb01aa",
+   "scope": "local",
+   "topic": "sports",
+   "base_score": 1.5,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 1.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-29T04:53:48+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/7d63c164-71ae-33e0-9516-c34596d532a9",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Hockeyspelaren Måns Carlsson pausar karriären",
+    "summary": "Hockeyspelaren Måns Carlsson har pausat sin karriär på obestämd tid. Pausen beror på en kronisk tarmsjukdom.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Hockey player Måns Carlsson pauses his career",
+    "summary": "Hockey player Måns Carlsson has paused his career for an unknown length of time. The pause is due to a chronic bowel disease.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Hockeyspelaren Måns Carlsson fick stopp i stomin: Kräktes upp sin avföring",
+     "url": "https://www.gp.se/sport/ishockey/mans-carlssons-hockeykarriar-pausad-berattar-om-helvetesveckorna.1c645ee1-c55f-5941-8932-068fcb27f5eb",
+     "published_at": "2026-12-29T04:53:48+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "01b3688db558",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 0.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T06:02:37+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/b2ff58b7-c208-322b-8b9e-b86241d55f0e",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Författaren Sarenbrant om de tuffa åren",
+    "summary": "Succéförfattaren Sarenbrant pratar om en svår period i sitt liv. Han talar också om sin deckarhjärna.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Author Sarenbrant on the hard years",
+    "summary": "Bestselling author Sarenbrant talks about a difficult period in his life. He also talks about his crime-writing mind.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Underhållande men lite tomprat av Sarenbrant",
+     "url": "https://www.gp.se/kultur/recensioner-kn/underhallande-men-lite-tomt-med-sofie-sarenbrant.b018ae89-ffec-5ff6-bb87-96cb761c6996",
+     "published_at": "2026-12-28T06:02:37+00:00"
+    },
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Underhållande men lite tomprat av Sarenbrant",
+     "url": "https://www.gp.se/kultur/underhallande-men-lite-tomt-med-sofie-sarenbrant.b018ae89-ffec-5ff6-bb87-96cb761c6996",
+     "published_at": "2026-12-28T06:02:37+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "20ddd4d64b0e",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 0.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T09:18:19+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/5a0636d9-c2ed-3d18-a854-d9f18c820d23",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Åtta öl att välja till nyårsmiddagen",
+    "summary": "Robert Lagerström matchar öl med rätter från gratinerad hummer till crème brûlée. Han föreslår öl i stället för champagne på nyår.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Eight beers to choose for New Year's dinner",
+    "summary": "Robert Lagerström pairs beers with dishes, from gratinated lobster to crème brûlée. He suggests beer instead of champagne for New Year's Eve.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Skippa champagnen på nyår – här är åtta lika festliga öl: ”Burk går bort”",
+     "url": "https://www.gp.se/livsstil/tva-dagar/skala-i-ol-pa-nyar-atta-tips-till-hela-festmenyn.799b373c-3c3f-518a-9e39-beabfdada030",
+     "published_at": "2026-12-28T09:18:19+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "285710c9b91f",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 0.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T11:16:33+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/df05a046-81e9-319e-b63c-00e2868f8b9b",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "GP tipsar om ny musik från Frank Ocean",
+    "summary": "GP:s Anna Rosenström tipsar om två musikaliska mellandagsklappar. Hon beskriver det nya från Frank Ocean som hjärtskärande.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "GP recommends new music from Frank Ocean",
+    "summary": "GP's Anna Rosenström recommends two musical between-Christmas releases. She describes the new Frank Ocean material as heartbreaking.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Nya Frank Ocean är fullkomligt hjärtskärande",
+     "url": "https://www.gp.se/kultur/kulturkronika/rosalia-och-frank-ocean-ger-oss-tva-ljuvliga-musikaliska-mellandagsklappar.3ee10ecc-ec73-5327-8951-d16cee9a3544",
+     "published_at": "2026-12-28T11:16:33+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "60a51d2a9932",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 0.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T13:19:22+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/5560eb03-eb9e-3b43-a94e-08fb44f23297",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "GP tipsar om tio reportage",
+    "summary": "GP har valt ut tio reportage som läsarna inte bör missa. Bland dem finns en mystisk gitarr, spionerande glasögon och en man som levde vid Delsjön.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "GP recommends ten reports",
+    "summary": "GP has picked ten reports that readers should not miss. They include a mysterious guitar, spying glasses and a man who lived by Delsjön.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "GP:s favoriter: Tio reportage du inte får missa",
+     "url": "https://www.gp.se/nyheter/goteborg/redaktionens-favoriter-10-reportage-du-inte-far-missa.e0fd2283-ddcc-544b-9bd9-f21ead09965f",
+     "published_at": "2026-12-28T13:19:22+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "d68f9e664902",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 0.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T14:35:44+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/463be24b-964e-3180-93ae-8baf7e710a5b",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "SVT visar influencerns förlossning i Mammor",
+    "summary": "SVT visar en influencers förlossning i serien Mammor. Första namnet är klart för säsong 2 av serien.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "SVT shows influencer's childbirth in Mammor",
+    "summary": "SVT shows an influencer's childbirth in the series Mammor. The first name for season 2 of the series is now confirmed.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "Influencerns förlossning visas av SVT",
+     "url": "https://www.gp.se/kultur/influencern-hanna-happys-forlossning-visas-av-svt.1d83f260-1502-53de-b22e-cff5fef7b9c6",
+     "published_at": "2026-12-28T14:35:44+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "6f5802810e14",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 0.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-28T16:59:04+00:00",
+   "image": {
+    "url": "https://vcdn.polarismedia.no/a1d5452d-d298-3b99-b0f7-7b4710a339eb",
+    "credit": "Göteborgs-Posten"
+   },
+   "sv": {
+    "headline": "Valter Nilsson vill ha hårdare träning inför ny film",
+    "summary": "Komikern Valter Nilsson är beredd att träna hårt. Målet är att kunna visa benen i shorts i hela nästa film.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Valter Nilsson plans hard training for his next film",
+    "summary": "Comedian Valter Nilsson is ready to train hard. The goal is to wear shorts for the whole of his next film.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gp",
+     "outlet": "Göteborgs-Posten",
+     "short": "GP",
+     "badge_color": "blue",
+     "title": "”Vad måste jag göra för att få Valter Nilssons lår?”",
+     "url": "https://www.gp.se/kultur/bjorn-gustafsson-vad-maste-jag-gora-for-att-fa-valter-nilssons-lar.19b1a8bb-423f-579a-a17e-7b5e096173e7",
+     "published_at": "2026-12-28T16:59:04+00:00"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "id": "236da270abad",
+   "scope": "local",
+   "topic": "culture",
+   "base_score": 1.0,
+   "score_parts": {
+    "coverage": 2.0,
+    "impact": 0.0
+   },
+   "source_count": 1,
+   "single_source": true,
+   "first_published": "2026-12-29T05:00:00+00:00",
+   "image": null,
+   "sv": {
+    "headline": "Maritta Söderström skadad i olycka påväg till Kanarieöarna",
+    "summary": "Maritta Söderström, känd från Ullared, var på väg på solsemester till Gran Canaria. Resan inleddes med en allvarlig olycka och hon fördes till sjukhus med ambulans.",
+    "framing": ""
+   },
+   "en": {
+    "headline": "Maritta Söderström hurt in accident on way to Canary Islands",
+    "summary": "Maritta Söderström, known from Ullared, was travelling on a sun holiday to Gran Canaria. The trip started with a serious accident and she was taken to hospital by ambulance.",
+    "framing": ""
+   },
+   "sources": [
+    {
+     "feed_id": "gt",
+     "outlet": "Expressen GT",
+     "short": "GT",
+     "badge_color": "purple",
+     "title": "Ullared-Maritta i svår olycka – förd till sjukhus med ambulans",
+     "url": "https://www.expressen.se/noje/ullared-maritta-i-svar-olycka-ford-till-sjukhus-med-ambulans-",
+     "published_at": "2026-12-29T05:00:00+00:00"
+    }
+   ],
+   "fallback": false
+  }
+ ]
+}
